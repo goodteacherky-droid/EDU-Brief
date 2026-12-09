@@ -1,0 +1,1563 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T10:15+09:00",
+ "replayed_at": null,
+ "mode": "partial",
+ "site": {
+  "title": "교육·사회 데일리 브리핑",
+  "subtitle": "국내·해외 교육과 사회 이슈를 매일 아침 정리합니다"
+ },
+ "overview": [],
+ "stats": {
+  "articles": 420,
+  "sources": 365,
+  "issues": 330,
+  "domestic": 260,
+  "global": 160,
+  "by_lean": {
+   "중도": 25,
+   "보수": 6,
+   "미분류": 328,
+   "진보": 4,
+   "해당없음": 2
+  },
+  "by_type": {
+   "교육전문지": 10,
+   "언론": 353,
+   "연구·국제기구": 2
+  },
+  "by_country": {
+   "한국": 56,
+   "미국": 9,
+   "영국": 4
+  }
+ },
+ "failures": [
+  {
+   "source": "The Guardian",
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/education/rss"
+  },
+  {
+   "source": "The Guardian",
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/society/rss"
+  }
+ ],
+ "llm_errors": [
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqGW8Mp5eJKJu6VpqJez, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqGahPHSu7yrNSNM7Zqh, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqGaoiHx8EShYh6Wi4LG, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqGap3PXf93rBRHw6DWK, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqGapNUwNFh62dwj5Vuz, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChqGapnGxjYdCQsiVxARt, path: /v1/messages, type: authentication_error)"
+ ],
+ "top": [
+  {
+   "key": "2026-12-09-d22",
+   "region": "domestic",
+   "field": "교육정책",
+   "title": "안민석 교육감, 학교 주변 안전관리 현장 점검",
+   "summary": [
+    "안민석 경기도교육감, 초등학교 현장 찾아 통학로 안전 점검",
+    "안민석 경기도교육감, 학교 주변 안전관리 현장 점검",
+    "안민석 경기교육감, 학교 안전 현장 점검…\"학교보안관 제도 검토해야\""
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 70.3,
+   "score_parts": {
+    "확산도": 45.0,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3,
+    "주요 기관": 12
+   },
+   "streak_days": 1,
+   "source_count": 16,
+   "leans": [
+    "중도"
+   ],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "중부일보",
+     "lean": "중도",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaNmY3T3U0X3pELWZ2YkFlc29WVXduaERmY0FnLUI1ZGlHQjFhOU5uNXdHWTdWdlhzZ3RjazhTUGZiSmhwY1RjczJpR1hpUXNub0pueWFfSTQxMzZlTG11Y1ZyT1BTVEZyc0tXOS1kYw?oc=5",
+     "title": "[화보] 경기도교육청-경기남부청, 학생 안전 확보 학교 주변 현장점검"
+    },
+    {
+     "source": "뉴시스",
+     "lean": "중도",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tT3pkMVEzazE2dlR0TFljeUkzMmVUdVV1LW5hbjNSSVRicGNtUkJRc0FUZ2xvcHAxV3JiLUwwMGcwcE1scnhmZ0U5NkdKYUM1ZnZaZ3NFejMyQ1dPY0RzWkhKbnV0dw?oc=5",
+     "title": "학교 안전시설 점검하는 안민석 경기교육감-이종원 경기남부경찰청장"
+    },
+    {
+     "source": "www.mediatoday.asia",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BZzNBUE4waTZiM1kzNXNPaEdYYzVlYjZvVUhRN2tUVzlMT0thMklUa2hRb0JkenJKVlQxVkhUaC1QcmJ1cjdMTVNB?oc=5",
+     "title": "안민석 경기도교육감, 학교 주변 안전관리 현장 점검"
+    },
+    {
+     "source": "성남포커스",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXY4TTUwd2JSd21vbi1Ddm9YWGRQZmQ0dEh4aFMtcm02TVgtUzdMYWJGUlY4Vl9PMzhHSjBNbnFGT3UxcDRUU0FyYjNhTDlzNG0yWFBfNENESzByYWZRZHNRTmg4UTVjeVpTWF9BaTV5YXBWSmgyelIzTnU4SVJkSENnUmRLY2lwTW5OZnZZU0FTUQ?oc=5",
+     "title": "안민석 경기도교육감, 학교 주변 안전관리 현장 점검"
+    },
+    {
+     "source": "서울신문",
+     "lean": "중도",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zV1JMb1ZSNVN0VGNReWh3VDN5WHpsbnZ4VlpsRGw3Z0xJdmJxOWRzTGFvME5nd0lmc2NLQXNESnhmaF9kR3B1RjNTOVFWMmFGWkJoRjhWaFo2c1NfdUR3a3h1b0kxMFMyNzNObFVSRQ?oc=5",
+     "title": "경기도교육청-경기남부경찰, 출입문·CCTV 등 학교 주변 안전관리 현장 점검"
+    },
+    {
+     "source": "비욘드포스트",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rWTdrOThlamk5MUk4UlpWTEV5Q1U5OHROMVRRVjQtZnlNdldsRkppWjdyNHBJS21iOWxuOTFDVWNqRkdRT3lfWFRMbFNhcWl0cE5XdUkxX2ttSGdQVzJ6V3M3eXpib2wzejg0blV0WEVrcHVKd0NBUngzOXE?oc=5",
+     "title": "안민석 경기도교육감 “학생들의 모든 순간이 안전해야”…학교 안전관리 강화"
+    },
+    {
+     "source": "데일리중앙",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ONG9SVG1ZNmhXX1owZ1pfVlgwdVM3aDZ5ZWVIVEhReWRCZWlNSXAwQ1RnUFVXbnVIUThLWFFzUi1tcl9MZm1RenFDWjdEN0VuQTU3NjY2QTV1czVhSXNyS1RPaURSdW9PY2NFYQ?oc=5",
+     "title": "경기도교육청, 학교 주변 안전관리 현장 점검"
+    },
+    {
+     "source": "로이슈",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sOEM4VUFxQ2NkLUxrQmR2bGFub3VmaFBDaHYwOHJxNkVCck1HdVdLZWVIWjhhMXdpdmJCM29GaG1xZ1l5QmMzN0FZN2kzcHFfaS1jWm5KTncwUkF0Z2xoQ1VoMm0tQXpzSzA3ZG9IMDBOR1RDYVhIZU9n?oc=5",
+     "title": "경기도교육청, 경찰과 학교 안전 인력 보완 방안 모색… 통학로 합동점검"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-09-d70",
+   "region": "domestic",
+   "field": "교육정책",
+   "title": "경기도교육청-경기남부청, 높아진 학교 불안감 ",
+   "summary": [
+    "경기도교육청-경기남부청, 높아진 학교 불안감 합동 안전점검 나서",
+    "경기도교육청·경기남부경찰청, 학교 안팎 안전시설 합동점검",
+    "경기도교육청·경기남부경찰청, 학교·통학로 합동 안전점검"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 67.9,
+   "score_parts": {
+    "확산도": 42.6,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3,
+    "주요 기관": 12
+   },
+   "streak_days": 1,
+   "source_count": 7,
+   "leans": [
+    "진보"
+   ],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "안전신문",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qMkZQTV9yUGdzckFOdXpscTVrZXM0OURIcUxXNnZ0Y2hHQ1h6bW5BV3JpRUlTVzd6ZV9KZmdCUGkyVjdLUkI1YnhOVncyREZWMFIxbDR4TVBUYnZxTGd1Q191Y2tJTVprdEZuMFB0R3A?oc=5",
+     "title": "경기도교육청·경기남부경찰청, 학교 안전점검… 보안관 도입 검토"
+    },
+    {
+     "source": "프레시안",
+     "lean": "진보",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xc2dZMXJMcmVyLUZzc0JnbjZJNTZsaTlqa1JFc0xVQmFtMHNfeVFTVGVGMTRSV1Bxd2FSamlfN0xEczZmLXBuNGR3dTUwR0ZaQ21URUFNZ3hOVmU0TjU5Q3RYOHlSbUp2REhV?oc=5",
+     "title": "경기남부경찰청·경기교육청, 학교주변 안전 합동 점검"
+    },
+    {
+     "source": "더팩트",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qTElUemg2S0dXeVdZVkNKVWV1eXNfWWFhc1c2cjFINGJHRUFkT1NsZDZEZ29acjNQbEtmSC10WHMyazdRTmlrNFY1OFQ3YnVfZXloVjhLWldyM3fSAVZBVV95cUxPUExyTXotQ2hhbm4xWEZhS2FYTHJRWHJsSlFMaklRRGVsOXF2emZyM0NJZU1ENnppNzlnWV9LOEx3X0h6a3F6SjZSWVdIUjVmZENoMWQzUQ?oc=5",
+     "title": "경기도교육청·경기남부경찰청, 학교·통학로 합동 안전점검"
+    },
+    {
+     "source": "내외뉴스통신",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZVWFuYndrSWFodlVsd1BMbnRWbFBBTjFTZlQwQ0RJYXJLUHRVQ2Qzd1BVSXV3WEpadXctNFFaUzlsMTVjVTdnNmRXNnQ2X0ZLRmNfSVphellEY3Y4WE5wc0J6QldLdDd0X2ZqMm9pTHnSAXBBVV95cUxPWVVhbmJ3a0lhaHZVbHdQTG50VmxQQU4xU2ZUMENESWFyS1B0VUNkM3dQVUl1d1hKWnV3LTRRWlM5bDE1Y1U3ZzZkVzZ0Nl9GS0ZjX0laYXpZRGN2OFhOcHNCekJXS3Q3dF9majJvaUx5?oc=5",
+     "title": "경기도교육청·경기남부경찰청, 학교 안팎 안전시설 합동점검"
+    },
+    {
+     "source": "디스커버리뉴스(DISCOVERYNEWS)",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CejgtYWczX2hTWVpNQkRaOVNYSHg0SDJ3YVV3OWxmdGZxS3h2UEJvcE9VSVVUX1VrRlRneXNYbi16c3pjalhzVVg0aWZEeDR6cDFnczVnbXozcVROU0VUb3RoeEJlT24yTnVLWDZTWTNFQQ?oc=5",
+     "title": "경기도교육청·경기남부경찰청, 학교 안전관리 협력 강화"
+    },
+    {
+     "source": "주간한국",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VT09yZ1BxRFotRTY4N05yczY2NEpXTXVkZ29PUWxhNnJyTV9hLUZjamI4dFhwZkRLaXVRVmpLNWFJVzUzMUh1TGhScEtDVVZ6OVQ2alRQeC1ILTdfWHNZdk5OVTkxSG5WUnZXTGZNTVDSAXRBVV95cUxQWk8yMTl1dEQtS09ZQXBKVkRoNld1dG9rbHJ5LVVwM2RoVUk1aExlUVRZRnhTcFlHejJMeUJET0ZJZ1ZSSy1ObVNtY0lpQlVMT0pVMExwWTRidExEU21GelBtTFhGYXd2YjY0MlNySUVWXzNDag?oc=5",
+     "title": "경기도교육청·경기남부경찰청, 용인 신봉초 합동 안전점검"
+    },
+    {
+     "source": "NSP통신",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzMjZHeUFWSHhXRmxPZ1RtNVduN3A1VDRhTHhZbVMwOTA2TlE4U01mbDdHOUpmeFhtaktjbHpYS3dVQTFWUTBQUUtFdjFwb0lGbnYxbWdGOTVpWkR3ekNJMw?oc=5",
+     "title": "경기도교육청-경기남부청, 높아진 학교 불안감 합동 안전점검 나서"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-09-g06",
+   "region": "global",
+   "field": "교육정책",
+   "title": "Minns bans smart glasses ",
+   "summary": [
+    "NSW public schools to ban smart glasses from 2027",
+    "‘Covert surveillance risk’: smart glasses to be banned in NSW public schools",
+    "NSW Public Schools to Ban Smart Glasses From 2027"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 53.2,
+   "score_parts": {
+    "확산도": 39.9,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3
+   },
+   "streak_days": 1,
+   "source_count": 6,
+   "leans": [],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "Mirage News",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEZidHh2Wm9nek1rOWxXSFZqaThsMWstOGJ0enVxR09wcnF0S3llTlFnWlFqZlBOeGJpdnJObjVjbXduOFM4UjdqT0lPUDdEdS1FeTE4eVB4VGhVVnQyc05pR1FVb2VtRFZYM3FyM0loenNLNE9UVmxhYUFIS0NndHQ4ZmNlM0k?oc=5",
+     "title": "NSW Public Schools to Ban Smart Glasses From 2027"
+    },
+    {
+     "source": "The National Tribune",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "영국",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVmQ3NlhONm5hUXpNX3VURFExOGVlaGdqYTVZclhWa0Z1cy1LNmstV3ROV0dfYWU1bHJVZUtnNjh6X1MwQ05heW9RdmliaXBsVk9fdnlLd1RhbFc1TmRhZk9WMkI0WEdBcEl5TXU2UEdfZTRsRjlwNjljQXZjMTlJSi1CM3UxMWJHR2pYa2RWUlRrcjl0eGU4akh3?oc=5",
+     "title": "Smart glasses to be banned in NSW public schools from 2027"
+    },
+    {
+     "source": "The Educator K/12",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0szcHpRM1hUQWpSN1ZvM2dJbGpCWlRiNVcxNmM5Qm00Wm9YUzU5OHVKRF9tNnZCV2oyUXZvZGFKTHp4TGMtTWZzZWJCR1JucTVaZmhpLWNybnZNU0h5SmNYQUhFZUxLQXhjZUtqTFE1RkQyRDVNcVZRSnR0MWFLRm9CZWdwN2ViN1Y5MEtMWkVRUUZVVElZSWJEZ2Juek42SjlkR0YyRFhuSHp1S2VBa21B?oc=5",
+     "title": "'Insidious technology': Smart glasses to be banned in NSW schools"
+    },
+    {
+     "source": "Education Matters Magazine",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmVLazAwNVJVX0h3Z0luZzIwZWNRRUpTOGlsRTQwS0dmSThmc0d4aUJReXVVQ05WSVoyZzF3NkVfQ0xnZkkyeUVMOU1WRU5GMThsRHpSSjA0ZVUzaXpJRWZVZlM4WkpGZF9nT3ZrSk5OcE12V0U2SzNZQk9US0E2dU5EdnlNeV9JMjhRSEp3?oc=5",
+     "title": "NSW public schools to ban smart glasses from 2027"
+    },
+    {
+     "source": "EducationHQ",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa25lbkZCZHdRQWNLMWk2MVE4LXI0RnNOYm5WMGxIRXJRci1hUzF2U25SRllEYTd0cG9uQkFEV3Fma0lDQ01VWllDZ2FqNzM5QnFTU3F1ajVmQ2t0a3g1NTVuUGlSZTZWamdhaGxfQWxpSU1rbktUWEhBT05PY2U3alhwdktEUjZ3OHRHZWpvVUVaUk16M0pwWnp2OGtDRU5EUlhSbA?oc=5",
+     "title": "‘Covert surveillance risk’: smart glasses to be banned in NSW public schools"
+    },
+    {
+     "source": "The Daily Telegraph",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPMlNFTXAyWVd6SjFYdGNHWWdsZnNTU0Y4SVRpZXplZzI1R0xGYnREMUh4QkpWN0x4MUk2UFEtY3ZzOW56N2duOUppLUxHajIwYVBsamhmR1ByV1A0VmNwYVJqa1doUjFEb1Q1UklYYjhuN2htX2tMd21zeEpFLXlaS1hfRjlRZkF6Z3RqUWc0MXZGbnB4RlZFallyQnE0TFA5cEZvN05RLVN6MXdBdmlBZUN2UXE4MGhtS3JlMy1VSGNNemRpa2FOeHU2eEFXa1E0Q0JNOERidmM2UURaU29TWVRlcFpOcTkyQWFSU0xuOE5ndU14aDlkODVFSnR2M0VaQ0VUSk4yaXp3ZkxQMTJkaVhoSGlPbmNWUUpTZEx0NlFpWFpuemc?oc=5",
+     "title": "Minns bans smart glasses in public schools"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "field": "교육정책",
+   "issues": [
+    {
+     "key": "2026-12-09-d77",
+     "region": "domestic",
+     "field": "교육정책",
+     "title": "교육부, AI 기반 진로·학업설계 상담 시스템",
+     "summary": [
+      "교육부, 인공지능 “진로쌤”으로 더 촘촘해지는 학교 진로·학업설계 상담",
+      "교육부, AI 기반 진로·학업설계 상담 시스템 ‘진로쌤’ 운영",
+      "교육부, AI 기반 진로상담 '진로쌤' 개시…학생 맞춤형 학업설계 지원"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 65.2,
+     "score_parts": {
+      "확산도": 39.9,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 6,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "전자신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Gdmh4Nnc1X19ycHhLcTJwa1Y0c3lYSjdpQUJ1QndUTWEtSGkzNFpmby1XMzRGWlllSjJrdGdyTERwNlBhYURvWTcxTFBuZw?oc=5",
+       "title": "교육부, AI 기반 진로상담 '진로쌤' 개시…학생 맞춤형 학업설계 지원"
+      },
+      {
+       "source": "한국방송뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UbENNM2NCaXdpZFI5VUYzMnlwVDcwVU1jOEhielJDYm9DX3RoTTdfZTRtV1ZOcnlhZ2xVcWJfdTc0Zjh6c2Y1X2E0ZjNuUlREZ2c3SGlsT2dlNzg5U0E?oc=5",
+       "title": "인공지능 \"진로쌤\"으로 더 촘촘해지는 학교 진로·학업설계 상담"
+      },
+      {
+       "source": "미디어투데이",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SM0dmaHZibHFrVi1rS1QxYW1tSGdFd2xWYWxlR3hNd0hKUzQ0Z2EyN3p3Mk8zRGZVbVZuZ01MMjdyM3EzRm9qV3h3?oc=5",
+       "title": "교육부, 인공지능 “진로쌤”으로 더 촘촘해지는 학교 진로·학업설계 상담"
+      },
+      {
+       "source": "코리아 이슈저널",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pOXpDY1RWVHFuMk5yV2ZqMGUwbUt4QnpoTF91MUNxS0MtX0JRM0Z6OC0xQlVPbmxvbUhXbE96b2pTX0RMQmw2amhLZEcxTkl1cHVJV25OU1dxTlRKZU95eU11NWpncF9yNmRlRS02UDNSRG14VXBqYVZfMTE?oc=5",
+       "title": "교육부, 인공지능 “진로쌤”으로 더 촘촘해지는 학교 진로·학업설계 상담"
+      },
+      {
+       "source": "베이비뉴스",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVUG9tcno0NTNBN0pIYnNqRUlwc0dQel9rT1NHUThVdnRVcGYzcUZqc3hfMmFoYXVjSktheGZLeEdWZWdsekhpenlkbk1udGw5ekpSYXEwT0h0QmNxUVpLSk1qMDFVaXc1SDFnNA?oc=5",
+       "title": "교육부, AI 기반 진로·학업설계 상담 시스템 ‘진로쌤’ 운영"
+      },
+      {
+       "source": "한국강사신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82NTNROHBIOW1ZNUk5OFB6eWdqQ29mRXUwMU1GTkNIdWNlSG1zMkhtQkUyTFBqMXNKcTVaNks4Q0VOYjZYb0NOUkR6a1E1bnVDY2Vna2FFSm4wcGJDVXp1anZTaUtMTnI2UVpObkJTZ3M?oc=5",
+       "title": "고교생 맞춤형 진로·학업설계 상담 강화… 교육부, AI 기반 ‘진로쌤’ 도입"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-g35",
+     "region": "global",
+     "field": "교육정책",
+     "title": "Man Utd fans cancel Carri",
+     "summary": [
+      "Man Utd supporters confirm NO Carrington protest ahead of RB Leipzig clash after local special needs school forced to shut",
+      "Man Utd fans cancel Carrington protest after special needs school closure |",
+      "Special needs school shuts over Man Utd protest fears"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Yahoo",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "영국",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUFd6cWNlUkFpbGJXY001bUx4X25YYTJIMzNHNnhndnFmNkFodFVwZFpLeEcxbVNtLWpwaEhNWmE0Q2ZFeG4wOEcwVnBYVUx3My0ydGtiUmxMV1NfWjAxOE1DcWV3Rlg1NVF2MGhyU0hHbUtLR1JUenRzOVpid3RHNkRBVlpqN0RHSVNHMVpR?oc=5",
+       "title": "Special needs school shuts over Man Utd protest fears"
+      },
+      {
+       "source": "LiveScore",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "영국",
+       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPS2JRZDFGUWNRU0owQ3pqSEExUEdEQ195N2tNY2RBZ1lYMUdDNEtxUm11Y0phNHRhSWY2RGRESUpzT09OT2s4OWZFRTNkaWhNZEJ2WHBkQ0l3Q0FPTnZoZ0RKOVVvc3g1NWIxZ0xxbTFzcFd0SHI0VWJRMHBZSDZRUEtwMWUtVW1aY1QxU1hBVnJyOHF3Si1qRlpNOW4wOERfcDJySGNOTXdqTjhfMTU1TUNhUWstTlJBRFR4MTdhX25vMTI4OTFVenVmLXRXMDVpcndaNkdMVVpjRnhqU2ZYcGhJSkFoOEQ3dTB2VTZaRHptUHNPMWpmQUx6M1Z0M2JqMnpUVU5ZZ1pkLTBPdG04RXlGZ1E?oc=5",
+       "title": "Man Utd supporters confirm NO Carrington protest ahead of RB Leipzig clash after local special needs school forced to shut"
+      },
+      {
+       "source": "The Eagle Online",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "영국",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSVJaRk5oMlVIcTY5MXhPTFoxSml4akxBcUdLTDhRUjJ4amtZVkJqV1Q1eHN2cEVIQjhtYWlYUUhCVXBmeGltbXZmREl5WDIxMVIxcUIzdmMyWGp5WDhpRldQYk9jRjNoYkdGQ1E4SFRZWWRDbl94czRsRUtaN19VaFZqY2V6QTczbUpzUzFoWlpleUtKV21aLVhva1ZGdzNWN09YbUhkVQ?oc=5",
+       "title": "Man Utd fans cancel Carrington protest after special needs school closure |"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-g14",
+     "region": "global",
+     "field": "교육정책",
+     "title": "‘Creepy’: Huge ban to hit",
+     "summary": [
+      "‘Creepy’: Huge ban to hit hundreds of schools"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "The Australian",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcllPbXNxZGF1ZGk1Mlc5N0xVUFNuUDJOTWNpbEUzNjFKSnJHUUNVTm4xRzBPaW0ybGZ2NC1kM1JJNXJtN2ItaGEtWWF2UkozWmxyY05wUzJTX3VBemJMQ3pmLTZhNEtadkRTSjJtbnQ2Q1pNM2hSYXdrWWtfMzBmVExVbm03WWpFQUY5VHh4UXZFZUNJc1RfVXpVYkFOY1FoZzV4Q0wyMGhGY0hkMUpxUkZXZG1hRk92d0F0TGkxTFhjdURkMTdsUjJ1dEU4Qk9KZ3YyOEJDUk1SR01vX2RQZk93RTRVZU0zRTI3bTN3dnlhd3dqV19saQ?oc=5",
+       "title": "‘Creepy’: Huge ban to hit hundreds of schools"
+      },
+      {
+       "source": "News.com.au",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPb2pCNlJyc3gtRVd0aEZsRnVwVmQ1MGhuT2dIb0NNOEZzNmpnSUN6Nnh6NG1vaTRKUU1zbFJBZmlQRjJtMS1ZMGFhZ0xRZTNoelQtNGNNYlZsenRabHg1NVNVZ1pxLWM3ckJZN2ZPc3k4SzhrTC16bW1mYk1Ua0hvX01aTmJkNzlpekZSNmtYUzI2dXNObW9rODlnUHpFbWVjNldJVFo3RWI3elpaVXhMbTFDeENnZGF0VmNDWU9HLUV1LTE4ZjhhQU1IWmR0dE4yUDlqSUFyZ1dBVFpqUHRoQU96MnBaVUF0Q2Y3S0NiSTR5VTTSAfgBQVVfeXFMTUJwSkU3R3J3Z0NQaGN3RTRMSVJEcmpiN0lRSkRPdF9TTGZXZERla0c1dE0zQXNOSHZLQkdtNHhnX0k3RTdidlpnQ3lSWXBRQUl1T21TdGFFNDRjb1RaaUxjMHlyZGdjS3R2Yjdrd2hPb0pWOE5aRWpQWlJkMzloNjBRWFJvY3ZKLWhQanQ1VGRDZDROX1lkU29HNmdGWmVDM25IMlBiUWpQaHNUZzZOZmNQMFlSMW5LTGJfMGV4VklEa2dyc01YcWtWQm5WNS11cHlweFh1Q3BhdDFOTGxKMDY3MFpRTE83UGVrdDg0bjU0bENFYnN0a2c?oc=5",
+       "title": "‘Creepy’: Huge ban to hit hundreds of schools"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-g22",
+     "region": "global",
+     "field": "교육정책",
+     "title": "Salem School Division Ann",
+     "summary": [
+      "Salem School Division Announces 2027 Teachers of the Year",
+      "Lafourche Parish School District names Ashley Gaudet, Andre Soudelier New Teachers of the Year for 2026-27"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "The Lafourche Gazette",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNUklKUWtkUzlmbkRvV3M3S1g4TWZORGdVRjk0NnNEa0dyQ2ZnelluS1F2MlVpTHBfZ0wyLUEtQW85LU1MWlJYX2taS09FdUg0N1Bwb1RKRUM2U2ZxYkQ1VklscDVJSEl6UjVVbjNTdzFNVWZDODRjT0VoLVhYQ1d0M2tnb2NQVm9qdVF6ZGtqRTJxMTFWaWhBM0I0bEJMMk8wcWVSbHlJVjJCNFlYanc3Mi1qc296T2JDZklhNTZpaTIyNExBQ3k2NHJXcEtlTXBlQkNkb29ycDBWMk9VdDVjdm9xTjVjOU9LTFRVR0U2NjhkM3dQakNVd3FUQ3B1ZzR4N3l1LU5tM01RNldpNGo2NkR4YWlJQjlIRW1RS0tpVQ?oc=5",
+       "title": "Lafourche Parish School District names Ashley Gaudet, Andre Soudelier New Teachers of the Year for 2026-27"
+      },
+      {
+       "source": "Salem, VA (.gov)",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83amlTM2VsVk55NHotamd3ZlV4WXJSa2dmajFXa3RUQ1N0OTl3dlF1bDQxSWFNRHNvcHdNRE1FNmxEUDJHR2J3Zm1pNzBEendFQVlGTm9LQl9Ua0Zk?oc=5",
+       "title": "Salem School Division Announces 2027 Teachers of the Year"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "학생인권·생활지도",
+   "issues": [
+    {
+     "key": "2026-12-09-d63",
+     "region": "domestic",
+     "field": "학생인권·생활지도",
+     "title": "학생 지키려다 아동학대 신고당한 교감…충남교육",
+     "summary": [
+      "학생 지키려다 아동학대 신고당한 교감…충남교육감, ‘교권 보호’ 직접 나섰다"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "녹색경제신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SZ240OERraXd6S2phcmpuazMtb2NQMzdPRXg0aVh6UTIwQlQxd3R0MG1WQW9PcWpzUTZqcXdpM2tJX3l0RjFZaUJzRHBTcWtURmdTYmZvUUxmdXdWYkR1cVBXS19ralgt?oc=5",
+       "title": "학생 지키려다 아동학대 신고당한 교감…충남교육감, ‘교권 보호’ 직접 나섰다"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-d176",
+     "region": "domestic",
+     "field": "학생인권·생활지도",
+     "title": "진천 학부모단체, 교권존중 ‘상호존중 캠페인’",
+     "summary": [
+      "진천 학부모단체, 교권존중 ‘상호존중 캠페인’ 전개"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "내외뉴스통신",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zLVlwbUJGd2JRejg2Q21aeDVTLVlpRjR6MFVMTWh6dTdKaXljaDV3TEJOUzFCV3RDck5fWFBtYl9FVmZvTG1VbEI4Q3ZSamNxMkdUUzI4S1NxSm9VQXJmZ2RsNHJLZnRqaHlTctIBcEFVX3lxTE5pOEhWaW9oekxpTy15cWJvVVJxdk9VaXc2WTlKLUcwMmdtLWNvUm9oYnVhbXMxT25oam1oRER6Nzh3RVAtNEhCMWtoOFVwa28tT2VRSDAtUHJBMml1Xy03TklXVTctSHNqaXo4cWZuRDY?oc=5",
+       "title": "진천 학부모단체, 교권존중 ‘상호존중 캠페인’ 전개"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "AI·에듀테크",
+   "issues": [
+    {
+     "key": "2026-12-09-d59",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "충남도의회, 교사 보호 실효성 높일 ‘충남형 ",
+     "summary": [
+      "충남도의회, 교권 보호 강화 '충남형 교육인권' 모색",
+      "충남도의회, 충남형 교육인권 제도 마련…교권 보호와 학생인권 상생 모색",
+      "충남도의회, 교사 보호 강화 위한 ‘충남형 교육인권’ 제도 모색"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 58.3,
+     "score_parts": {
+      "확산도": 45.0,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 8,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "아산데일리",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WN0FyR3l2ZUpNMHNWOUNVLUk5V25RRzZmRURhaFZ1VmhTZ0xzTElzSWRwU2UxVWxxZ2RpSnY2eEd5NnVyNllmWV9qbE90My1vLW5j?oc=5",
+       "title": "충남도의회, 교사 보호 실효성 높일 '충남형 교육인권' 논의"
+      },
+      {
+       "source": "뉴스충청인",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00ZUpQbE45UExqUk5GMGM3cDlET0VaTXBrSDItcVVrZDRxeXNqcXAtUGVCREU1WTZEcmVqZGVHcHgtVmFUVGc?oc=5",
+       "title": "충남도의회, 충남형 교육인권 제도 마련…교권 보호와 학생인권 상생 모색"
+      },
+      {
+       "source": "뉴데일리 충청세종",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTVkk0cjlZOEp3ZTBBSUZLZ183aGhBUFhuNTduUXZzeXQ0b2NtUmpwNFJHZlhJaU5OQTVkbGI1UmdiNlIxekZIczIyUU9tWFprakQ3ODE3Qk0zcU5JYjVYbWlZR2V6LVhpRnRqWm1QZXZ3dTk4a2FsNnYzdmZhZnPSAX9BVV95cUxQU1ZJNHI5WThKd2UwQUlGS2dfN2hoQVBYbjU3blF2c3l0NG9jbVJqcDRSR2ZYSWlOTkE1ZGxiNVJnYjZSMXpGSHMyMlFPbVhaa2pENzgxN0JNM3FOSWI1WG1pWUdlei1YaUZ0alptUGV2d3U5OGthbDZ2M3ZmYWZz?oc=5",
+       "title": "충남도의회, 교권 보호 강화 '충남형 교육인권' 모색"
+      },
+      {
+       "source": "포인트데일리",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40dEFTUm5UelpGNVN6SXh1NFhaN0JUSkltNmdDTlZwZjZuSHFKZ1lGNFRMQjJOVV9CN3pPZmpqSkFQdllPRnJyemdJRGRiN1hKcjZJTEx1NjNXQ2lsdkhtMGFDXzRRMG9HZEl2enBiVlHSAXRBVV95cUxPZVhiYU9VRUY2N1Z2cnF1X0NCSzBZdXRmY1BnT2pEM2hIZVQ5Wmp5LUtLV0Q0TE5CTldpQjh1aGpuR2Y4V05hcW54LUFrai1ENzdNR1MyRFpVUTZXTWF5OXdmWEVXcUp1V3M3X1BXZ1lGZlZ6Vg?oc=5",
+       "title": "충남도의회, 교사 교육활동 보호 강화… ‘충남형 교육인권’ 제도 모색"
+      },
+      {
+       "source": "뉴스홈(newshome)",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZbDlQcWU0WHE4dzFzUkJfYUJHdUkxRUFaZTQ5c0NKck9QOUFvSjdpNGVlUE5xdzI5ZVVsZDdaM21wMUxvSkRMSHA2aTVNYTI0LXlxdkZLaEJ5T3lrNklUNXRzRGk2cU1KamRmWTVn?oc=5",
+       "title": "충남도의회, 교사 보호 강화 위한 ‘충남형 교육인권’ 제도 모색"
+      },
+      {
+       "source": "아시아투데이",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQZXBSZC1fMzZYTm5XVnVuNEdVMHloZlBxdFFsTDlBQ1dST1NsZ0RQaDEwdEpUVTcxOFZFdUhOUG5jSzRrMkNqc2JpUVRxT1ZsNEEtWGV4dWFINEUweU1VTUdPdkcxRWI1R0h6S1l3?oc=5",
+       "title": "충남도의회, 교권·학생인권 상호 존중하는 ‘충남형 교육인권’ 모색"
+      },
+      {
+       "source": "서울일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HeUpCdGViX1pwdkVLVnVTVkJJaEdiR1dhNUhYR2N6djVDaloxaElUaGxqLXZLdmNvYVN6YXMwUTY5a29KNkJVb3g3U3h1dVA0YUtKY092LWpZR1lZaXppMjZKWHhyQXhkcW1yXzhOWdIBb0FVX3lxTE9HeUpCdGViX1pwdkVLVnVTVkJJaEdiR1dhNUhYR2N6djVDaloxaElUaGxqLXZLdmNvYVN6YXMwUTY5a29KNkJVb3g3U3h1dVA0YUtKY092LWpZR1lZaXppMjZKWHhyQXhkcW1yXzhOWQ?oc=5",
+       "title": "충남도의회, 교사 보호 강화 ‘충남형 교육인권’ 모색"
+      },
+      {
+       "source": "시대일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44WlYwOVVZM2VzOFFpWFRMWkVtd3lIamk5aEI3UWFvcGRseXo5SmdBaWJramRUbF91dnBFV3Fzd1RPcGJsYTJkYWRBRG9yd0k1M0tFS2pvM2syMmtTMTlheFlaWE9WQ3PSAWdBVV95cUxOOFpWMDlVWTNlczhRaVhUTFpFbXd5SGppOWhCN1Fhb3BkbHl6OUpnQWlia2pkVGxfdXZwRVdxc3dUT3BibGEyZGFkQURvcndJNTNLRUtqbzNrMjJrUzE5YXhZWlhPVkNz?oc=5",
+       "title": "충남도의회, 교사 보호 실효성 높일 ‘충남형 교육인권’ 모색:시대일보"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-d03",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "[기획] 정명근 화성시장, 서해안 관광벨트 구",
+     "summary": [
+      "[인사] 교육부",
+      "[기획] 정명근 화성시장, 서해안 관광벨트 구축…역사교육·AI 안전망 강화"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 47.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": false,
+     "sources": [
+      {
+       "source": "에듀프레스",
+       "lean": "중도",
+       "type": "교육전문지",
+       "country": "한국",
+       "url": "https://www.edupress.kr/news/articleView.html?idxno=30724",
+       "title": "[인사] 교육부"
+      },
+      {
+       "source": "글로벌이코노믹",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDFhMVBzRWNlaHNhQ2FUUl94ZEk0QzBKclNiUmJKbWF3cnhaMHpXOTFlaUhIdVAtcFV0a1VXUGY4ekV2QnVDMElkMk8xa0l6VVJnQ2ZoT2RXRWw3UlRyUFQ4Q1VvV1JEMjd0ZENrOTllYzFuZnBTTzc5NFEtWjhFcmx0MV8?oc=5",
+       "title": "[기획] 정명근 화성시장, 서해안 관광벨트 구축…역사교육·AI 안전망 강화"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-d20",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "경콘진 ‘AI 콘텐츠 캠퍼스’, 전문가 150",
+     "summary": [
+      "경콘진, AI 콘텐츠 전문인력 150명 육성…교육 저변 확대",
+      "경콘진 ‘AI 콘텐츠 캠퍼스’, 전문가 150명 육성부터 청소년·도민 교육까지 AI 인재의 길 열어",
+      "경콘진 ‘AI 콘텐츠 캠퍼스’, 올 한 해 도민 AI 교육 접근성 강화 등 결실"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "https://www.kgdm.kr/",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqRmlXbEZCR0gxbWxYazFsaEFHT051eF9KMWlKdW5EeGc5MktvUm40R3BDeFRLZVJ6U2JQUTk5cGhIX0kzY1ZmcGxzRGNGNXZkMm9ja1hpYUc1bVFsNFctSUVvempodw?oc=5",
+       "title": "경콘진, AI 콘텐츠 전문인력 150명 육성…교육 저변 확대"
+      },
+      {
+       "source": "쿠키뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vYkdUbjZic1g0WHZxV2xmZ2wyOHoyaTFlVi1pbG5Za3Q2ZTh4VTFDa1lvUjVTSThSa2kyVUE5UTRKbTA0UmdGOHhCUThyREVWRUkxVUV5bnlqUjk4a1BIemEzMA?oc=5",
+       "title": "경콘진 ‘AI 콘텐츠 캠퍼스’, 올 한 해 도민 AI 교육 접근성 강화 등 결실"
+      },
+      {
+       "source": "서울뉴스통신",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oTGxJaGNMX3o5YlFYRVhwUXo4Y1F0S05MUmZ5dFlKbkRGQUF2UHJGQVhPaFc0Y1Y3NF9nMDd5aWl0NG1adkk0MHhzdEhITlBuNk5mSS1LNEEzZkgtZlZIbG9Obk5Ia3JEMElz?oc=5",
+       "title": "경콘진 ‘AI 콘텐츠 캠퍼스’, 전문가 150명 육성부터 청소년·도민 교육까지 AI 인재의 길 열어"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-d56",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "경남특수교육원, AI·디지털 역량 강화",
+     "summary": [
+      "경남특수교육원, AI·디지털 역량 강화",
+      "대전시교육청, 유치원 방과후과정 담당자 특수교육 역량 강화 첫발",
+      "대전시교육청, 유치원 방과후과정 담당자 특수교육 연수…통합교육 역량 강화"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "뉴스밴드",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSGI0bnpHWXVQckNid3MwOFE2eG5XUDN4SGc3OXh0czFCM2tiOEtsLWRCbmU2NTFNS0FnX1RObVF3TUdzTlY3NEdqWmMxSDNiVmJVRy00WmJMWWtLSDcwVDladWdaUzky?oc=5",
+       "title": "대전시교육청, 유치원 방과후과정 담당자 특수교육 역량 강화 첫발"
+      },
+      {
+       "source": "뉴스충청인",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85UFlPbXJpV0xBZDdUd1ZjSlJBQXJKNTQ4VlZEaEJBX0JOTjZfNFVEV20ybnpLMU01WlpvYi0zbU9NLUtNeXc?oc=5",
+       "title": "대전시교육청, 유치원 방과후과정 담당자 특수교육 연수…통합교육 역량 강화"
+      },
+      {
+       "source": "경남매일",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XZ3ZtYXVTN1NCdnByUlNCZnp0b1MwQkZMZmt1dDhULVBzSThFdEZ5Wk9YX1ZHeGQ0SG5QakJhbGNNN18xVlEtSU1DOEtXaVF6NlR3WDhiSmRQUUU4SG1rdUd2dUlvQ2VOc3c?oc=5",
+       "title": "경남특수교육원, AI·디지털 역량 강화"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "사회정서·청소년",
+   "issues": [
+    {
+     "key": "2026-12-09-d38",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "중구민 마음건강 20년 지기 ‘중구정신건강복지",
+     "summary": [
+      "중구민 마음건강 20년 지기 ‘중구정신건강복지센터’, 복지부 평가서 3회 연속 ‘최우수’ 쾌거",
+      "중구정신건강복지센터, 평가 3회 연속 최우수…96.8점"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "중구신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CMC1JWDVnVHRMVWpRVG5GR0QyWC1WQi1mbHJ0QWFkYzNteXlHWVVNeDdxOXI2Mm5oY0lzMVBOcmVUb1MwaldlVXQwcy1WYUU1VkpmdnZKczVDZjBvZnJtdElBZU1HVC1aWloweA?oc=5",
+       "title": "중구정신건강복지센터, 평가 3회 연속 최우수…96.8점"
+      },
+      {
+       "source": "뉴스파이어",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SWExXb2xvS2JHclVvYmZYVFhnY29iUVd0Q0tveEt4V3o1VFFMbzc0Z1l5X01VZGVmeV9nT0RyeEtrLUJKUm9KX1MtcnRVUkFMUllzNElKN2RfMEV2MFRSQkp0NFhvQlNUR0twVG9lWQ?oc=5",
+       "title": "중구민 마음건강 20년 지기 ‘중구정신건강복지센터’, 복지부 평가서 3회 연속 ‘최우수’ 쾌거"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-d85",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "경기도의회 장승희 의원, 학생 정신건강 지원 ",
+     "summary": [
+      "경기도의회 장승희 의원, '마음 아픈 학생' 학교가 먼저 찾아 전문기관 잇는다…정신건강 지원 조례 발의",
+      "경기도의회 장승희 의원, 학생 정신건강 지원 및 심리 상담 연계 조례안 대표발의"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "경기타임스 e",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YekVMN2JNY241QkNQMDJFUjBiU1h0SWNYQ0FsQ1V5cjBjME45X0taMnV6eG1GUHF0ekhsZlJ5N2tkYUQ0eVd5NHJiRnZyQy1EckpYOG9KUV9XM296bGpBQ0RTODRpZV9zSEtnYQ?oc=5",
+       "title": "경기도의회 장승희 의원, '마음 아픈 학생' 학교가 먼저 찾아 전문기관 잇는다…정신건강 지원 조례 발의"
+      },
+      {
+       "source": "경인종합일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwb0pVMnFKVnJhcWxBWjdoZUwyZFRlanRsYW1fYUxwclhhLTJlQl8xZlVoRUw2NUZtaXdhUWNCQmZPZVIydUFpU1AydldRVkNHNnlqNVhJYWttNXQ3WTBpZlNVVUVGNWk0Wjg5VFZsWdIBckFVX3lxTE9Nd1lCelQta3JHZEltQ05jSlY2ZTFqMFRpMEZmbDl1RUxEOWVVNnVnR1pkeS02ZFMwYnlYY0hINW1MeVo3dE1UN1MwYnN2cDlQVnkwMGdJRU1kYVR6VWZPUFI3MVZIV1JPdnJJQXJETjR2dw?oc=5",
+       "title": "경기도의회 장승희 의원, 학생 정신건강 지원 및 심리 상담 연계 조례안 대표발의"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-d123",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "쓰리알이노베이션, 국제 학술대회서 ADHD 증",
+     "summary": [
+      "쓰리알이노베이션, 국제 청소년 정신건강 학술대회서 ADHD 연구 발표",
+      "쓰리알이노베이션, 국제 학술대회서 ADHD 증상 예측·청소년 우울 조기 발견 연구 발표"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "뉴스와이어",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IU1dWRUkyaFVVallUZXBkWm1ja19Sb043MkthME5DaHN2eHBzRFAtQU54a3YxT1p4dGhYbjlaeTduYnE5LUdja3JpNTJLaXBJRlNtekg5Z1B0c2VIQU5J?oc=5",
+       "title": "쓰리알이노베이션, 국제 청소년 정신건강 학술대회서 ADHD 연구 발표"
+      },
+      {
+       "source": "중소벤처기업신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nUnhfRkdYMl9BVzJWT3l4NDZWT29OUk1xUG5PNGJNQi13c0dOdUJ4RGtHeUtPSDF0Xy1YT3RDblNVazE3bDc5c1hXMkxLRXhMMUducmpwaUhPcWY1ZGhkcFlTSFZ5OXc?oc=5",
+       "title": "쓰리알이노베이션, 국제 학술대회서 ADHD 증상 예측·청소년 우울 조기 발견 연구 발표"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-09-d10",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "\"보건·영양·상담·사서교사 신규 자격 단계적으",
+     "summary": [
+      "\"보건·영양·상담·사서교사 신규 자격 단계적으로 끝내자\"…'비교과교사 일몰제' 공론화 요구 나왔다"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "전북미래교육신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1Q3JTUGtrMHB0Qm1mdW5oMi1OVGhHY3BxUFlmNlJGWWV6QTk4dzgzcHJpT1U2VXJ2QXNaUTVlVk1vTUJqLU1SbmV5OUNFYmtPRjhtZnl4X0h2SkF2NkYxZA?oc=5",
+       "title": "\"보건·영양·상담·사서교사 신규 자격 단계적으로 끝내자\"…'비교과교사 일몰제' 공론화 요구 나왔다"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "특수교육·포용",
+   "issues": [
+    {
+     "key": "2026-12-09-d31",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "경기도 장애인생활체육지도자 3명, 역량강화 포",
+     "summary": [
+      "경기도 장애인생활체육지도자 3명, 역량강화 포럼서 연수원장상 수상"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "인천일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSMmZkZXpQbUYyNld4QXlsZVE5X2NlM2xzNlA1SmxxQW14ZEJCZVVHSUF0ZlM0LWpOMnBibVFqaXpsdDU3ZW9jN3FJdW1FRkxBLVJLUmZLeEl5LVczNTI3WGd4M2lLS3NVNmV3MmNjNA?oc=5",
+       "title": "경기도 장애인생활체육지도자 3명, 역량강화 포럼서 연수원장상 수상"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "key": "2026-12-09-d22",
+   "label": "안민석 교육감, 학교 주변 안전관리 현장 점검",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d70",
+   "label": "경기도교육청-경기남부청, 높아진 학교 불안감 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d77",
+   "label": "교육부, AI 기반 진로·학업설계 상담 시스템",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d29",
+   "label": "경기도교육청, ‘2026 초등 문해력 향상 역",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d59",
+   "label": "충남도의회, 교사 보호 실효성 높일 ‘충남형 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d93",
+   "label": "AI가 고등학생 진로·과목 선택·대학 진학 설",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d128",
+   "label": "교육부, 학교 안전 강화 대책 발표…전문인력·",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g06",
+   "label": "Minns bans smart glasses ",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d03",
+   "label": "[기획] 정명근 화성시장, 서해안 관광벨트 구",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d58",
+   "label": "안민석 경기교육감, 경찰과 학교 현장 안전 점",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d91",
+   "label": "경기도교육청, 소년법 개정 등 제도 개선에 힘",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d115",
+   "label": "인천시교육청, 2026학년도 초등 수업 혁신 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d20",
+   "label": "경콘진 ‘AI 콘텐츠 캠퍼스’, 전문가 150",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d56",
+   "label": "경남특수교육원, AI·디지털 역량 강화",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d61",
+   "label": "대구대 백상수 교수, 국제특수교육학회 이사 선",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d116",
+   "label": "농어촌·특수교육서 ‘마음 수업’… 인천 학교들",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d118",
+   "label": "충남도의회, '교육현장 바로 세우기: 충남형 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d151",
+   "label": "특수교육·통합교육 수준, 대전 최고·서울 최하",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g35",
+   "label": "Man Utd fans cancel Carri",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d25",
+   "label": "교육부, 보육 현장 발전 이끈 유공자 48명 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d32",
+   "label": "경기도교육청 ‘필수경비 6,097억 본예산 미",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d36",
+   "label": "학교 출입시설부터 통학로 CCTV까지…경기교육",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d39",
+   "label": "구미 봉곡초등학교, 교육부 ‘Wee 프로젝트 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d42",
+   "label": "화성의 독립정신, 미래세대의 배움으로… 화성특",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d48",
+   "label": "안민석 경기도교육청 교육감, 국내 유일 DMZ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d68",
+   "label": "교육부·경찰청 서울당곡초 합동점검… 출입 관리",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d72",
+   "label": "동네 어린이집이 육아 거점…구미 ‘육아쉼표’ ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d73",
+   "label": "경기도교육청·경기남부경찰청, 안전한 교육환경·",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d88",
+   "label": "교육부, `2026 보육사업 발전 유공자 포상",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d89",
+   "label": "경기도교육청, 학년별 초등 문해력 지원자료 확",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d90",
+   "label": "교육부 부정행위 대책 발표에 교사 90% \"민",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d95",
+   "label": "조계종 교육부, 간화선 교재 ‘선요’ 한글 역",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d112",
+   "label": "중국 교육부, 《초·중·고등학생 인공지능 소양",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d113",
+   "label": "교육부는 학교 문 열라는데… 흉기 난동 뒤 운",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d127",
+   "label": "경기도교육청, 협약형 특성화고 운영위원회 개최",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d134",
+   "label": "경기도교육청율곡연수원, 경기교육 핵심정책 안착",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d156",
+   "label": "[취재노트] 책임 외면하는 교육부, 부담만 떠",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d166",
+   "label": "영남대 김재윤 교수, 교육부 학술연구지원사업 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d168",
+   "label": "단국대 의대교수들 골프장서 6300만원 펑펑.",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d171",
+   "label": "조리종사자 1명이 107명 급식…경기도교육청,",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d175",
+   "label": "경기도교육청, 협약형 특성화고 육성 통해 경기",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d178",
+   "label": "교육부 '사회정서교육 우수사례' 강화중 대상,",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d183",
+   "label": "“학생들에게 이어지는 도전과 열정”…경기도교육",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d06",
+   "label": "거제시육아종합지원센터, 예비 초등학교 부모 대",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d16",
+   "label": "김포교육지원청, 학교폭력 대응 ‘처벌 넘어 관",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d28",
+   "label": "당진교육지원청, 2026년 학교폭력 책임교사 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d38",
+   "label": "중구민 마음건강 20년 지기 ‘중구정신건강복지",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d49",
+   "label": "조용식 울산교육감, 중학교 학부모 50명과 진",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d57",
+   "label": "인천강화교육지원청, 강화군과 함께 도서·접경 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d85",
+   "label": "경기도의회 장승희 의원, 학생 정신건강 지원 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d86",
+   "label": "[100분 토론]",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d98",
+   "label": "경북여성정책개발원, 4년 연속 한국ESG대상 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d102",
+   "label": "처벌·통제 넘어 공감과 소통으로…대구시교육청,",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d107",
+   "label": "신라대, 예비교원 AI 교육성과 공유하는 ‘2",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d109",
+   "label": "대전시의회 교육위, 학교폭력·학교 신설부터 교",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d123",
+   "label": "쓰리알이노베이션, 국제 학술대회서 ADHD 증",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d124",
+   "label": "인천 사회정서교육 전국서 성과…대상·최우수상 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d140",
+   "label": "완도교육지원청, 학교폭력 연수에 담당 교원 마",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d155",
+   "label": "서울교육청, ‘모두를 위한 기본교육’ 온라인 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g14",
+   "label": "‘Creepy’: Huge ban to hit",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g22",
+   "label": "Salem School Division Ann",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g43",
+   "label": "Two Cobb schools unite to",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g64",
+   "label": "Call for social media ban",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g94",
+   "label": "OPINION: Here’s what Warr",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g110",
+   "label": "Only 25% of adolescent gi",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g116",
+   "label": "Ukraine's Cabinet approve",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-g127",
+   "label": "Will NJ bill fix busing f",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d00",
+   "label": "[고성근 칼럼] 가르쳤다는 것과 배웠다는 것은",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d01",
+   "label": "전남광주교사노조 제5대 위원장에 이민관 “교사",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d02",
+   "label": "고양교육지원청, 2027학년도 학교 예산 자율",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d04",
+   "label": "한 푼 안 들이고 오피스텔 사들여 155억 전",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d05",
+   "label": "'스스로 묻고 답 찾은' 회덕초, IB 발표회",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d07",
+   "label": "'경북 유·초·특수교사' 1차 합격 419명…",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d08",
+   "label": "학교폭력 증거, 디지털포렌식 활용 시 적법한 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d09",
+   "label": "학교민원 대응 예산 5.5% 줄었다…처리기한 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d10",
+   "label": "\"보건·영양·상담·사서교사 신규 자격 단계적으",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d11",
+   "label": "금호타이어, 서울토성초에 494그루 '교실숲'",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d12",
+   "label": "노안초등학교, 유치원부터 전교생까지 함께하는 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d13",
+   "label": "초등학교 1학년부터 영어를 필수 과목으로 지정",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-09-d14",
+   "label": "\"교실 속 문해력 해법 찾는다\"…경기 초등교사",
+   "region": "domestic",
+   "streak_days": 1
+  }
+ ]
+}
