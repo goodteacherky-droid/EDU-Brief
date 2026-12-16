@@ -1,0 +1,1625 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T07:34+09:00",
+ "replayed_at": null,
+ "mode": "partial",
+ "site": {
+  "title": "교육·사회 데일리 브리핑",
+  "subtitle": "국내·해외 교육과 사회 이슈를 매일 아침 정리합니다"
+ },
+ "overview": [],
+ "stats": {
+  "articles": 420,
+  "sources": 370,
+  "issues": 292,
+  "domestic": 260,
+  "global": 160,
+  "by_lean": {
+   "미분류": 331,
+   "보수": 6,
+   "중도": 26,
+   "해당없음": 2,
+   "진보": 5
+  },
+  "by_type": {
+   "언론": 362,
+   "교육전문지": 6,
+   "공공기관": 1,
+   "연구·국제기구": 1
+  },
+  "by_country": {
+   "한국": 48,
+   "미국": 25,
+   "영국": 10,
+   "싱가포르·아시아": 9
+  }
+ },
+ "failures": [
+  {
+   "source": "The Guardian",
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/education/rss"
+  },
+  {
+   "source": "The Guardian",
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/society/rss"
+  }
+ ],
+ "llm_errors": [
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci6CjCAirTk3uqnJbJ3J3, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci6ComCgpU3VoCMpy5Wxg, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci6CongDyEsuYu779U61Z, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci6ConyakpSZaMHPsf8rx, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci6CooGhKqq75dDL63gdr, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci6CooaK4aNaySTLMTQQ1, path: /v1/messages, type: authentication_error)",
+  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci6CtLJ87NRHn9zwUYC3q, path: /v1/messages, type: authentication_error)"
+ ],
+ "top": [
+  {
+   "key": "2026-12-17-d53",
+   "region": "domestic",
+   "field": "교육정책",
+   "title": "경기도교육청, 2027년 3월 조직개편…남·북",
+   "summary": [
+    "경기도교육청, 내년 3월 조직개편…남·북부청사 교육·행정국 체계로 전환",
+    "경기도교육청, ‘교권보호국’ 신설·남북부 청사 역할 재편…내년 3월 조직개편 시행",
+    "경기도교육청 교권보호국 내년 3월 신설···“교육활동 전념하도록 환경 조성”"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 75.3,
+   "score_parts": {
+    "확산도": 45.0,
+    "논조 폭": 5.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3,
+    "주요 기관": 12
+   },
+   "streak_days": 1,
+   "source_count": 9,
+   "leans": [
+    "진보",
+    "중도"
+   ],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "일간경기",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iWHFHd1ZvRng4Vk9LeHROYWFDOFhVRXl0cGhhM1dsRGVqZUdjOHFUVDlNR3Z4NkN4LXY2SnlyRnBTX3VVVXVESlF5RTVuUTlyNl9xdEs0MVhGYS1saTJ1SmtSNFhlQXJi?oc=5",
+     "title": "경기도교육청 2027년 조직개편…교권보호국 신설·지역 지원 강화"
+    },
+    {
+     "source": "현대일보",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtRWV3YzdvTGNhS0FlVl9LTGZUZmNKSjhVU0xWS19rSkg1Q1k5Rlo3a1dGSlZqRS04QnA3aGtzdEZNa1ZTQTh3bFcyWUhYZFJ4TlExeXhrMWNQSVVnb0pwOXF3aDFNRF9NVm4zSF9B?oc=5",
+     "title": "경기도교육청, 2027년 3월 조직개편…지역 중심 학교 지원체계 강화"
+    },
+    {
+     "source": "비욘드포스트",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kVjR5cFZYQTZTbTJJS1c1dW9CZ3JMSmVYdXZEV2hKakhvWkxwUzdjQVJvNHE3MUF2X29hcF8tYzZMNTY1T0piUWVoMktHblBsX2w1VmlSd1d6dFVCMnpvRWtESU5ieVhNTHBXSHN6S2ZzcEtDNERQX0NQdW4?oc=5",
+     "title": "경기도교육청, 내년 3월 조직개편…지역 중심 책임행정 강화"
+    },
+    {
+     "source": "아주경제",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aT0lSY2dZZlpiLUFYa0o2REVudGg4NE9qYVpOOV9EQWRlQ1VPU21nYmU3YlMzWnJOMEVzcFJrb2ExMHNFLVUyaDFlc0NXLUZTVXVDeHFGcVdhUdIBWEFVX3lxTE16eXg2Y3RyX01aSTVmdXpjN2RZZUVWZTY2RVhYVGhvUWdLbi14SGxtVDFKMFZlVFk5RXh2TVdTVkxnb21GdkFLTzYxV0lpZDBKcFJOVGNCSTc?oc=5",
+     "title": "안민석표 경기교육 조직개편 본격화...교권보호국 신설·지역 교육자치 강화"
+    },
+    {
+     "source": "이데일리",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjJOYlphdlNpRmpzV3diWW9nXzZ4QmxzTmxRRlFQVGJFVHFrT3ktTW5EaFRXQ3JCcTM3SDRLanlEZDBYcllZamVrXzFUeHJtSFk3Vlh5b3NGbUxZUC1TaUluRlNkSGloTlI3THE4MkdWZzN4bEpHcFFpRTdOV1ZXTQ?oc=5",
+     "title": "내년부터 진짜 '교권보호국' 출범, 경기도교육청 조직개편"
+    },
+    {
+     "source": "경기일보",
+     "lean": "중도",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xV2hlTlZKaVZpS1M3TDlzdDlGQ3czY2IwTnVyTmR1dkRtUzNBTndtQk1rbHQ3dkh1cTFwTUFicFAxMlQtSjJ0akNJX214UVU5VzFMMUxVRnQ5Mm8?oc=5",
+     "title": "경기도교육청, ‘교권보호국’ 신설·남북부 청사 역할 재편…내년 3월 조직개편 시행"
+    },
+    {
+     "source": "경기신문",
+     "lean": "중도",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3cmVMZ09Ldi1EelVVQ05NTjc1TEZrUFNWTzVwU1VNVVJDUFY3V2p1TTNWcnROWXVCMFFQWWNPYVRlSUI5ZmlEQWFUX19icVR1T0NmUFZqc0d1bkxENU9LWDJ3?oc=5",
+     "title": "경기도교육청, 내년 3월 조직개편…남·북부청사 교육·행정국 체계로 전환"
+    },
+    {
+     "source": "월드장애인사랑뉴스",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42UklYSVg5SmxfaUMxNjB0cmJyRWNvV3hWbjBEb1lybWpQbXM4Q2RrZUVmTHdPTXhyWlVnam5kckRJaHJOcUpPNG9VbGEtS2ItdXp4enBVVGw3aVdDOGZBRUYxQXBpV19hQWxLRGpSZw?oc=5",
+     "title": "경기도교육청, 2027년 3월 조직개편…남·북부청사 학교 지원 강화·교권보호국 신설"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-17-d09",
+   "region": "domestic",
+   "field": "교육정책",
+   "title": "경기도교육청, 내년 3월 조직개편 본격화 및 ",
+   "summary": [
+    "‘경기교육 청렴을 잇다, 조직문화를 바꾸다’ 경기도교육청, 2026년 청렴조직문화 우수사례 경진대회 개최",
+    "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화",
+    "‘경기교육 청렴을 잇다, 조직문화를 바꾸다’ 경기도교육청, 2026년 청렴조직문화 우수사례 경진대회"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 70.3,
+   "score_parts": {
+    "확산도": 45.0,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3,
+    "주요 기관": 12
+   },
+   "streak_days": 1,
+   "source_count": 11,
+   "leans": [],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "분당신문",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwNUNXbnhKUi1SWXFGTGRFT0xobDUxck1kUXVGdElJbUJXdVFJZVcwa1BaZkYyeHJ4QTI3cTBJVER1QnpudVc1WW9WSQ?oc=5",
+     "title": "경기도교육청 ‘사람 중심 AI 시대 교육’ 비전 제시 … 2027 경기교육 기본계획(안) 발표"
+    },
+    {
+     "source": "열린뉴스통신",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzX2tWLWlKZ2JBVGJXeXp3N3RHZ2NTRkV4RThxQWhFcGxsQzViVW1lZFRxZVczZlpldTU4Y2tPUjZNY25xb09PeTc0b1AyNlNtTDhhM0E4N2VibWxXTkU2NFVtbzVnZw?oc=5",
+     "title": "경기도교육청 2027 경기교육 기본계획 발표"
+    },
+    {
+     "source": "경기평화신문",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9seUhvQkp0eC05ZGZ5TjlmSjZvc1VlS2NNbFVHT2EwOWY0Z2NWVGhsbUNpWng5NHEydE1hS0lMVklmQzJ0ellRZjZR?oc=5",
+     "title": "‘경기교육 대전환, 크게 제대로!’ 경기도교육청, 내년 3월 조직개편 본격화"
+    },
+    {
+     "source": "글로벌경제신문",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ndXAtVV92R0QwMTZLUmhPUGhwQ3RfckpkY2lzU3BLMnJSVEY1ckY2bFRhS0NPNDNCSGllOFNlVzJqQXhCZG1fbTQwU2tCRks4RDhfQnI0dThSQTk1RnlSckdTZVpmcW5CcU1EcdIBcEFVX3lxTFBpSm90eWVrNENkdks5ME1GUGNZX2lENVZQeG5IcG81MEl2amh1T3JWb2UxaDd5aEFVelhFNF9jOVJOLUVTUmFMLWdaYUlqYmlOMU1OZ2RQSmZ5Q0hMZnFNc3VVZ1pncXVHNTRHNEt0ZEQ?oc=5",
+     "title": "경기도교육청, ‘경기교육 대전환'...내년 3월 조직개편 본격화"
+    },
+    {
+     "source": "뉴데일리 경기",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqODZaLTM3S2hRaFZMR19aaFg2TzZDNzMxZUNJWWJGVkxPUHJBLTV0T3llckphSmNmaHVMZHp3bjVValNzOWxEUXNYcDBDUllIWjVkZHNsRmZyY1VFV0VsdXlUd2V4TEk1ZFdqMUF6OTU4YlBlbXpxLVR30gF_QVVfeXFMT1laM3hqWV9xbWcwMEpmVjZZYlNKMzNacVZVTExnejdORk05czNYUmJJcjdEZHg2dVRJUXEtZmhhQUJyaTIwQkFPWUlOVlJxVHV1dXN6RU0wQkZjVVlhOHF6bHl0THFkSU4yMi13OGZ4VUZVay1EYTFFMVFFenhycw?oc=5",
+     "title": "안민석 '경기교육대전환'… 내년 3월 도교육청 대대적 조직개편"
+    },
+    {
+     "source": "매일일보",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BT1FFM01UYzNuWU53SHRZQkdzUXFnTzIxR2JHQUtTV216MzBld1k4NlRrQ0JNallMNDVsOXJuMmk1VnRwWmZyOHdwa284ZDBHZXNCd0dacUZWSTRCSHJ5T1ROMlo?oc=5",
+     "title": "경기도교육청, 내년 3월 조직개편 작업 구체화"
+    },
+    {
+     "source": "경남포스트",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wZ25lSmFhczFmbjE4aFdJbUZNYklQR1JVTGNuaUp4QnBWMXVOa2JJTnIwZmY0NjUxS2xGRDJaYVlCa3l2VG9KOVluYWRfU3Bk?oc=5",
+     "title": "‘경기교육 청렴을 잇다, 조직문화를 바꾸다’ 경기도교육청, 2026년 청렴조직문화 우수사례 경진대회"
+    },
+    {
+     "source": "뉴스핌",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6bDhRM2wwZUVqZ0N5RVVXd0dpei0xWDJwVXFjc0JydkVITF9xSVh3MXV5ZFRzbkJCMTB0ekdmWFFKWlJlMUhvZlFyVGdXWnBWNHY4dVhJTXpNaUR4?oc=5",
+     "title": "경기도교육청, '청렴조직문화 우수사례 경진대회' 10건 선정"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-17-g02",
+   "region": "global",
+   "field": "교육정책",
+   "title": "EXCLUSIVE: Google to pay ",
+   "summary": [
+    "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+    "Google Will Let Schools Opt Out of Using AI Search Features as Part of Record $1 Billion Settlement",
+    "Google says it will let schools using its search tool opt out of AI following a $1B settlement"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 63.3,
+   "score_parts": {
+    "확산도": 45.0,
+    "논조 폭": 5.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3
+   },
+   "streak_days": 1,
+   "source_count": 38,
+   "leans": [
+    "진보",
+    "중도"
+   ],
+   "official": false,
+   "title_only": false,
+   "sources": [
+    {
+     "source": "The New York Times",
+     "lean": "중도",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+     "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I."
+    },
+    {
+     "source": "TechCrunch",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaS1NdEtuMC1jNG1hUnhfX3VYSGVjQTcxMWJVUlRWcGNjMVZmLVBGT3V0S1hQMGE3bEY2alZRVjRfX3cwR2h3ZHJZTXdDMUJ3SjhMUFpRTXJrRGVXeTNpY1IwX2JMQUR1ZG91SmU4UWc2am9mdWZUSFhpbEg5WExVVDdNXzJPTldFM0l0ZTRVQUtaS3dhUGJEdXRvUkdBNHdnRnFrUWZLNlMwdw?oc=5",
+     "title": "Google will let schools switch off AI in Search after $1B FTC settlement"
+    },
+    {
+     "source": "Forbes",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "영국",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVAyOHFqM2pJOHVLUEtSNnlVdmp3WXY0bEIweWZzVmxreUUydDV6M2EtSFV4UUMtQlFhMW1yeFFkZ0RIWGtBUWZjOVhjaWRFUFZxZ2dZMlYwOXVHM0Q1Tzc5bHNoY09rS25vclVKakpCOEpNck9GX2xGVk10R2lvQUc1dDNTQjVZcEtLQVlNeHBoNXFXeGZGS001cndxMG5tYnBKRUdZcU5DRWJwV0c5V21Wc0JFazZBZmFHa0ZJSFFPb2M?oc=5",
+     "title": "Google Will Let Schools Switch Off AI In Search. Now For The Hard Part"
+    },
+    {
+     "source": "Ars Technica",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQekh2ZEUxQ0ZqdlJzc0JkUmhlZUpTa0FtOVF5eXl1eHYyX1VZYThrT01zd1pXMHRiSkF0X01VX0tNZUlZeU5ZdUpDUkVHUWpWZ0RhOGMyYjdlcmxxX0ZGYnFOSW1oVGNtbWI2c0R2eVhvekZXZ05uQU9JSFRnSy1FeWNSeGhsdUJ1cjllRVZxT0VEakZ1TnZLVjNmaFU1dF9fZzBwT256dmpPbFJtV3Vjb1Fn?oc=5",
+     "title": "Google’s hard stance on AI search in schools just cost it $1 billion"
+    },
+    {
+     "source": "PBS",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDZhTXR2cjZ2elBCNE9QLVE1Q1NRSVowYVdBQVhseDFYZnBYU3pCdlZUSjU1b3JjUTZjOHRSRWpRWFVkRjFRVEFnUUNsbXVEVDNQMmhzd2tVQU05OTYtRU5mXzRxbmR3MlFGU3dVU2NuaGUtMDY0X1RiNHlpWGZpaVllYUl0eEVqaUpoUE5BNThNOWl2MndaRm1xVEVzM0hhTi1QZlRBdkdkQzZITHFiNzRucVRJLVUzVHp0RE9pdjR0RWx5RVVkbVZrdUM?oc=5",
+     "title": "Google says it will allow schools using its search tool to opt out of AI in an FTC settlement"
+    },
+    {
+     "source": "CNBC",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0EtVmVHSFVIUmFiTUc4d3ZWcElsTXFXU2EtZXo4N3RVbVluN2RRUWpscWhQZzl2anVLVWRXeE5oeTJwdUZ5X0o4Y181bEw5blo3dE9Fd1BFTlpwclhIellXRjRGbF9FbFh3QWV4SnJvd2VKMEN4VW5HQVM2UjA1UGRpZnNSaVc1WVVPOEJOaVdxcmxRYmo4MmtpTDJfRlBjY3AxVDROMF9hTE1IcWfSAbMBQVVfeXFMTUpHOFZKZHplNkJ1T0piS3EwT1U1SmNzOGV5NExrZ3AyY21wa0dmcVdfLUpRMUZyNVJBRmV2cDFoM2NqZ0RBaUt6OHgxeE5HQkpadU9NYWJ2YmhhYUFEXzJlanJIR21GaWdlZW9BSjRwcC16Q1JHdE54Q2F5TFNRS3hlYmRBVmp4NlhvT09tNWYxM0hFcGxuWUVlLVNyRWdTUUNvaklkQmJNblVQSW9lc2xYZnM?oc=5",
+     "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
+    },
+    {
+     "source": "Daily Sabah",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "영국",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmFUQXRqNnROci1DWkdfVUlCMHFaQUF3UXNEVklKNlFoVExEQnMwdkd2ZWxIb3FONkVBRDMyTTJyMUcxeE42ZVJHVW5RbDRvZlk4QUpSSTktV0R6MThYNjBlRjRwaEJ0WHM0R3A1Y1pDcXQ5Q0J5bDVUM3d0QXpuUW81ZHh3d2lfcjhPV0RsNDEzbkZlTEFqcXBRekh3dExadGNXc3ljVdIBrAFBVV95cUxOM3QyU2JXUHRpQ2ZhMTNhQm5GMk1sV1B6cmVqNGhUczhqRDVESTRUNUlzaktXUkwwSFJFUkZzMk10UnpBN0MxSkRhZ3hKZVhsVkNBc0xIWlIyQ3RPUzIxaC1zNFJaa24ydXQ4S0JuNmRkSFYySnFVdjlYb213LXk2UFhGNloyc1d4VmRvOV9hN3gteldmdkdEZnpfWGlMVVBUemZ3U1hGUmkzY3RB?oc=5",
+     "title": "Google to let schools disable AI in search after FTC settlement | Daily Sabah"
+    },
+    {
+     "source": "Anadolu Ajansı",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "싱가포르·아시아",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUdlTHdhUTRtV194TERoS0Y4OVBscl8xMExnRlBjeXFNQVFUNDU4NXpQTDI2YlpEeTQyN25PeUJnSlYxNkd0S1d5TkYwekJLOE5nZGJMbmxHX3RmVHB1eF9COWZ6cjR3VUdhQm9HRmdvV016WnZBS2d3VU9rNk1paU9BRUt6RlktelIzUndlbnpWYmNqN2NLeDhmLTI0dWxqVmIyNDNBUEY?oc=5",
+     "title": "Google to pay $1B, offer schools AI-free search in FTC settlement"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "field": "교육정책",
+   "issues": [
+    {
+     "key": "2026-12-17-d63",
+     "region": "domestic",
+     "field": "교육정책",
+     "title": "경기도교육청, ‘학생맞춤통합지원 콘퍼런스’ 개",
+     "summary": [
+      "경기도교육청, 학생맞춤통합지원 첫해 성과 공유…학교·지역사회 협력 강화 방안 모색",
+      "‘2026년 학생맞춤통합지원 콘퍼런스’...경기도교육청 \"학교-교육지원청-지역사회 협력체계 다져\"",
+      "경기도교육청, ‘2026년 학생맞춤통합지원 콘퍼런스’ 개최 > 뉴스"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 70.3,
+     "score_parts": {
+      "확산도": 45.0,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 8,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "위클리오늘",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoZkdJeHpuQnJhR1Ziems0d243Z2lGS2tNQXNxSUVmX1BfcWktc0d3dDZRTlhGRGt6MHUtYjJ6MFJ1NlBlY1JkTUYyV09jQWlTWEZNOTQ5Mk9fa2xLdWlTdXNqTWlZNGlmVzhYYXFB?oc=5",
+       "title": "[위클리오늘] 경기도교육청, 학생지원 현장 의견 정책에 반영"
+      },
+      {
+       "source": "글로벌경제신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RNGVvcnV4eGR2M19sTW9LWXlIajJELTRvSFZmanNCNThnbVR0d0p0aEF0SHdMRWZBeUgwSkRseERILTBzTFVMSFZQcVlGUG5pVWNDc2J4T2h5ODdNa25qRTBJRUE2TWd1dlVSbdIBcEFVX3lxTE4xRU9DcDZrcmJMMmIxNnVOaFF2RU12ZUwxeXlVdUVsWUlXTnNyQmxob2NnNlRLZ1VrU3pqLWo0YzBrNXcwQW9BVko2d1dkUXFVd0hxQV8tbWJ1Wk1VamQ1SmVYdDlFTzM1QnI4LUhwdHI?oc=5",
+       "title": "‘2026년 학생맞춤통합지원 콘퍼런스’...경기도교육청 \"학교-교육지원청-지역사회 협력체계 다져\""
+      },
+      {
+       "source": "디스커버리뉴스(DISCOVERYNEWS)",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2cFBNRTgydGx5THl0dHFfQ09RcUc5aER0a21oWFNNcEV1dnhPbzI5ckdqMHBweVZodGpJajFoN0IyQTNGemFDNkRma1BteEtNdDNoX25fX2dnTEVPZGxtZ3hpYm5BOW9OVms1cXlUaV96QQ?oc=5",
+       "title": "경기도교육청, 학생맞춤통합지원 현장 의견 내년 정책 반영"
+      },
+      {
+       "source": "Queen 이코노미퀸",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55Sk83S2V2a1FtV1lvdFpIemVCX1Q5aV8taXM0dXF1Mmd2TkVHV2dwY2M0a3dTZzRIS0pjZmVJQ3BsMTlxdTFLdTk3OVVZTDdZaUlaUksyNXR4SEVNdG1Fbjh0ZDQ3OXNC?oc=5",
+       "title": "경기도교육청, 학생맞춤통합지원 첫해 성과 공유…학교·지역사회 협력 강화 방안 모색"
+      },
+      {
+       "source": "신문고뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56WE45eE5zSzQtTlhrZmV0MGR4dzBmMDYyM0k4X0ZZdXJJbWpHdUNVR3VBSmpKV3QySVlRd3dxRGlqWFhuX084?oc=5",
+       "title": "경기도교육청, 2026 학생맞춤통합지원 콘퍼런스 개최…학교·지역사회 협력 강화"
+      },
+      {
+       "source": "시사오늘",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxS2lheE5CamhzTFAwQXUtVU1Oc2wyUVd0Z1paRU10TjRMV0J1ZHVzUG16b1BRaFNVTzFCQW5KODVHZktoRTFNRGFxZ0tUaVBMcFp3ODlHb3BLVXprZjdoNS1HeUxLMWpFdDJJ?oc=5",
+       "title": "경기도교육청, ‘학생맞춤통합지원 콘퍼런스’ 개최"
+      },
+      {
+       "source": "더코리아",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QNUl0amM1RTcySEFyTWxDd0xjY09mNjhLcC1nQUM1Y2hvdEplLXlrc3ZVbUNQb0ZOUGFZemhBOG12TTlZaVBKRm5ZNA?oc=5",
+       "title": "경기도교육청, ‘2026년 학생맞춤통합지원 콘퍼런스’ 개최 > 뉴스"
+      },
+      {
+       "source": "컨슈머타임스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrTGc4MjZvdkxaZm85MzRHMkdkbnFnTUJYaVpKX3FQdnRkUDRNWXJBYzUwY3l2dVVuSWFpa1htOTM4a1FtYTE1a0V4aU55bW9wamxZNFV1cUZLT2tGUnljQnNtaDlaTXdfeWc?oc=5",
+       "title": "경기도교육청, 학생맞춤통합지원 콘퍼런스 및 고3 건강체험 운영"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-g12",
+     "region": "global",
+     "field": "교육정책",
+     "title": "AI is changing life on co",
+     "summary": [
+      "AI is changing life on college campuses, adding to concerns about student mental health"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Orange County Register",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "싱가포르·아시아",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFVaRkdZbC1MbnJnYVZHeEstOGFLUkZHUHV0dTlOMGpxQmZPYkl4SHZNOVlmLXo2WGxjTGlXSTBTYWZocVJvT3BuX0NyT2ZCbXhhRU9IUHdEU0ZiWF9XejllYzZjY2k0QXVfdmdSdTBsZm9BbmpUVDlwcnRaemZsbDRONTNWRW5m?oc=5",
+       "title": "AI is changing life on college campuses, adding to concerns about student mental health"
+      },
+      {
+       "source": "Sentinel Colorado",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd016NlZxMGNveVFzSnZPQ3QxSWlMcldOMk9ZYl9ybHdDdFZrbzVuekxaY3N4cWNRM1h6V09vd0FDODJsMnVNN1BTc0Z1d3VRV1VnUmIzb1hPeS04U2Nocy1Ya2ZTa2R2MEwzZm9JR1Z4UWlUMUYxX0ZtYTdoNHBvdWQ3TlBocHF5cE5KbTdzblBodC15a2JzRUg3N2NYai1wZVhZSk45MFZPM0h1Tk8yNXlxdHpTLU5kOFUwRnZxWDZFQjhCekNtTUFn?oc=5",
+       "title": "AI is changing life on college campuses, adding to concerns about student mental health"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-g32",
+     "region": "global",
+     "field": "교육정책",
+     "title": "Carolina in the Capitol",
+     "summary": [
+      "Carolina in the Capitol",
+      "Polk County Schools partners with Western Carolina to develop future educators"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "The Tryon Daily Bulletin",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXdNdzZRMXpXdDZqbXh1aTczRlpudkJ1LXpxc1c2LW9qQnRnOUhfazRPRFVqaUpLcXBNNUtHWHJrZFoxcmhtQ2NzbmV2NlNsWGNXOUZwbjBCcjU5ZHBvM3lSaXJobzN0Y1ZfMmZER1pEVEZ0UjNNLVlIX0tzV1dNMm4xSk1iNlBaQ29nRC0xQ0NRbExEUER1Q2tReGlCUDE1SHFKN1NmRHBqM2pCTFhyanROTlBtZExnQ3htQnZn?oc=5",
+       "title": "Polk County Schools partners with Western Carolina to develop future educators"
+      },
+      {
+       "source": "American Council of Trustees and Alumni",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0REhlUnNISTRTWjNfN0dIMGdlaWZfSGkwczNIUmVxSE9tVU11eHJ3bEJfUFFMYnN1Z3haN2I2S2lHNGNqWjVaX0JXcnNhemRmV0psa29uc1otYmpBY0Y5ckl1SnRlZw?oc=5",
+       "title": "Carolina in the Capitol"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-g58",
+     "region": "global",
+     "field": "교육정책",
+     "title": "MV Schools – King Foundat",
+     "summary": [
+      "Fiesta Sports Foundation awards record $1.75 million to Arizona teachers, schools",
+      "MV Schools – King Foundation"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Arizona Digital Free Press",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblRocEcwaVBSbXlfYU5zOGNyYnJFa041Y0RJRF84VDNja0pVeW9jNDlKM2JTajBTY1RRTlk2Wk1pN3pMYlBOUEtNd2RpVnBWWWJSNDZseXRkUUZXUUJiV0JtbS05Mmppc1VWdHJrNm40d2tNMzRWWE9scFpDU0lUUEVZcVcxc2prSTJIUlJ6R1BkRDA4N1k0czRGcTJQZ095MWhEMmRrNE9Da0xKMGZENjRBU0thWW8?oc=5",
+       "title": "Fiesta Sports Foundation awards record $1.75 million to Arizona teachers, schools"
+      },
+      {
+       "source": "Harrison County Times Reporter",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "싱가포르·아시아",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uUjlPZFNZNEMwNi1xNy10RnFTbzQxOWxhQlZyOC0ySUltSlluWGxwWl84TFY0em0xelpmM2wzQ1kwUElvbndmQnU2ZVRRUW9YMnJfN2IySnRickFTMDh1U19YZmhvMFN6blhhTjFwYnU0YlZuM3BJSWZWSEY?oc=5",
+       "title": "MV Schools – King Foundation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "학생인권·생활지도",
+   "issues": [
+    {
+     "key": "2026-12-17-d39",
+     "region": "domestic",
+     "field": "학생인권·생활지도",
+     "title": "교권과 학생인권, 대립인가 상생인가…대전 고교",
+     "summary": [
+      "교권과 학생인권, 대립인가 상생인가…대전 고교생들, 소통공감 토론",
+      "대전 고교생들 ‘교권과 학생인권’ 놓고 열띤 토론"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "충청매일",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aejFqOVVMUHdYdEZ6LS1hakhJbGJfdWtQUHd5blBxaFFiVHF3OGlMR1NmVHZxb1VnVEFCeVhvVG1haUJUcVJQcnZiSDJqcEFrQ051WGFUR2VxUlNfX3NPYWR0RnlxTkQzekE?oc=5",
+       "title": "대전 고교생들 ‘교권과 학생인권’ 놓고 열띤 토론"
+      },
+      {
+       "source": "뉴데일리 충청세종",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wQko5aWRBMlJiNlhSNjRxMnZfZHdPdENRd2ZhaE5mYmFBdGQwZWJCdmpvZWFqa3AyT2ZLX1ljRkF0X2lBTE9NbUlCTmhxalFrWDd5REZ2MWVTcTJEUlc5V1E5dHdhck1fRUFuZU9oNTlMNnM1dUdYdjNR0gF_QVVfeXFMTktOTDF2d3RySFVLWFliOU1xaDV6TzVaNTR1N29fT1FveXdnWHF6YW1sTGU2dlhycHZVRGZ6MEh6aFNLc3ppOEFEbVl2Q081SFZudHBNRGI1QVA5ejRtZ3hxZk93bTJLTzFYOU5WSHFmdzh2MzlGQzVNRzZ1cFl3WQ?oc=5",
+       "title": "교권과 학생인권, 대립인가 상생인가…대전 고교생들, 소통공감 토론"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-d164",
+     "region": "domestic",
+     "field": "학생인권·생활지도",
+     "title": "교권 침해 경험 교사 절반이 넘는데…심의 신청",
+     "summary": [
+      "교권 침해 경험 교사 절반이 넘는데…심의 신청은 7.4%뿐"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "경기신문",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41cklwTWY3ODg3bTNnRnF6OUhFWDIteDJLcDFvMUZSd1Aya3VYWndoQ3FSRGI1TFhHQTRtRFpGaTRRNWtiNThKeFJlVjZ0bkFTeWFNR1N1bEhEaGI2R1c5WnZn?oc=5",
+       "title": "교권 침해 경험 교사 절반이 넘는데…심의 신청은 7.4%뿐"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "AI·에듀테크",
+   "issues": [
+    {
+     "key": "2026-12-17-d19",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "가평교육지원청, 특수교육 학부모와 소통",
+     "summary": [
+      "가평교육지원청, 특수교육 학부모와 소통",
+      "포천교육지원청, 특수교육 학부모 타운홀…14명 의견 청취",
+      "포천교육지원청, 2026 특수교육 학부모 타운홀 미팅 개최"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "포천좋은신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNRzVyd20xb2ZXZEpTWl94R3NyOXVncWwwZWE3OGtlaGpkU0ZVcUk4bEhUejZZQllDT0dEQ2tjeVpocTlRNm5RVkZPMkRULWpqTmVpaE1kWG5IdEJqUUVzZ0RWVjAzdw?oc=5",
+       "title": "포천교육지원청, 2026 특수교육 학부모 타운홀 미팅 개최"
+      },
+      {
+       "source": "국제뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ISzFYYkF5OHNZRjlTUS1BdGtxM0thLXh5ZkN3YVNUYjBXMjA5SXJoZkFkU2R5TmNRTGxmRngzcVVIbThZcmxRQThSSElOZnRJZVlnSGphZE9vR3Ftdk9QVmw4WjQ2ZFZtcVhPWl9R?oc=5",
+       "title": "포천교육지원청, 특수교육 학부모 타운홀…14명 의견 청취"
+      },
+      {
+       "source": "경기인저널",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85c09MdFVYdUNWTkNpLXlWUjFUYU5LbUswdzJSTG1tel91cjU4T0drd3liaWo3eVlmMFJMZ0dVRTlRV3NOT1RYUEcwc3NaaDJ4OWE4bXVHbEc4SjhVN0s1bU1Eelk?oc=5",
+       "title": "가평교육지원청, 특수교육 학부모와 소통"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-d68",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "AI 시대 경기교육…'생각하고 경험하는 힘' ",
+     "summary": [
+      "AI 시대 경기교육…'생각하고 경험하는 힘' 키운다"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 39.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "SK브로드밴드 회사소개",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRVXh4N3JnUmsyc0piY2psMUR2Q3JDemtodWszOHR4WlF2dlBIQUdLNEN5U1J5dDFxYzVuUEpFZzE4TnB1elN3VWxVNUJ5Q3QtYmJwaDM3d2t6ZUdmNjd4SERSQlRQRS1PU1F2aW5IX2Q?oc=5",
+       "title": "AI 시대 경기교육…'생각하고 경험하는 힘' 키운다"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-d129",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "[기획] AI 시대, 교육의 새로운 기준을 세",
+     "summary": [
+      "[기획] AI 시대, 교육의 새로운 기준을 세우는 안민석표 경기교육"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 39.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "글로벌이코노믹",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDRLTWNIdnhuZE9hb01DNVRhcjJaVWt6UHdMb00yQUhhVlRlSC1pN0J5YlpEa01CVmVHMGlhTm56Z2I2Z1RJcTZqa01sUm5qZThVa0RUQ2U5X2lMdEhpcWJHV1U5SFh3ZWd5T2h5Qk0wNWxpYWlGeTNmdGcyNHU0d3hMSVA?oc=5",
+       "title": "[기획] AI 시대, 교육의 새로운 기준을 세우는 안민석표 경기교육"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-d40",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "‘지시와 보조’냐 ‘협력과 지원’이냐…특수교육",
+     "summary": [
+      "‘지시와 보조’냐 ‘협력과 지원’이냐…특수교육 현장 갈등",
+      "특수교육 현장 ‘지시냐 협력이냐’…노조 간 이견"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "삼다일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XNzFuYkJSdnhsVUxwVWNsWTJzd29tMkFVbzQzb0RQbHZzSGZDRFp2d29ITE5rVTViUWY5TEdwQTRYR29ndzRicGIyVGRGSmhURHViSWNQd19kd09MRmx2ZzVCTUNGWlhsc1VVdw?oc=5",
+       "title": "특수교육 현장 ‘지시냐 협력이냐’…노조 간 이견"
+      },
+      {
+       "source": "뉴스제주",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BVnNZc05VdGN0RjZ5b1VWYmt0LWw5elkxVXNvcVZMRTZHenZsQVEwSE9qdjM5czQzWGJrY2tUTlBydkRIWGxVOVNIQkpaV09yQVRFOUZudkhjSHMtZWtQclduVWJiazEyNXNr?oc=5",
+       "title": "‘지시와 보조’냐 ‘협력과 지원’이냐…특수교육 현장 갈등"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "사회정서·청소년",
+   "issues": [
+    {
+     "key": "2026-12-17-d135",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "서울대병원 김붕년 교수, 대한청소년정신의학회 ",
+     "summary": [
+      "서울대병원 김붕년 교수, 대한청소년정신의학회 신임 회장 취임",
+      "[동정] 서울대 김붕년 교수, 청소년정신의학회 회장 취임"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "메디칼업저버",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qY01kOWMzYmg5ZkhLQkwxNnJZR19EUXhLN2pBdk1nSlN4S3dSUGJvRmlVLTVCeEp6bHRqMFBHRkRhYWJtRklpdGs3UXdZNVFWUjZfc1pSOEZ0SlIwZjk2N21jSnN0ZVU3ekI0?oc=5",
+       "title": "[동정] 서울대 김붕년 교수, 청소년정신의학회 회장 취임"
+      },
+      {
+       "source": "https://www.medicalworldnews.co.kr/",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPM3JXVVFUaHV1S2ZEMmw0Z0dtZGJnUm9FZm1wMWVKalJ3WlUzb2h3MjVkMnNJU0k3aXcyVkZrTjkyTWx2ajZWTVZwSWpyeEVpckhYaFdBazRLV0hNU1FmSW5oaVpQZ09WWTlqTTlUQVM?oc=5",
+       "title": "서울대병원 김붕년 교수, 대한청소년정신의학회 신임 회장 취임"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-d29",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "김윤희 강남구의원 “무역사절단 실적 기반 증액",
+     "summary": [
+      "김윤희 강남구의원 “무역사절단 실적 기반 증액 검증·학원가 청소년 정신건강 수요 반영해야”"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "시정일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ibzQzZll1SFMtSXh3cllqdDdCOXJYOFRQcVRVZFNTTzVVaXRRSVhTZjBsNWJqek93UlF2eXN6bHFMbDBmU21PN3pzSDFEcVJrQlBTcVBjbF93Z0U1YnNKOXpiQ3MzZS16dnpB?oc=5",
+       "title": "김윤희 강남구의원 “무역사절단 실적 기반 증액 검증·학원가 청소년 정신건강 수요 반영해야”"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-d96",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "버뱅크 한인 고교생, 연방 상원 청소년 프로그",
+     "summary": [
+      "버뱅크 한인 고교생, 연방 상원 청소년 프로그램 가주 대표 선발"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "KNEWSLA",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhNUI1N3ZlRzlNSFdhQ0FsaWNnaVdqYnhUYTk0ckhwLVhtQ3kwUlN2ZlFfRDF3UlhZX2RzWFAyVlc0R0V0Uk5rbUxISFJzRjFfcHJ1NzVfaXlOaHM?oc=5",
+       "title": "버뱅크 한인 고교생, 연방 상원 청소년 프로그램 가주 대표 선발"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-d119",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "진안군, 자살예방관 중심 '청소년 생명지킴 안",
+     "summary": [
+      "진안군, 자살예방관 중심 '청소년 생명지킴 안전망' 본격 가동"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "내외일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3amdFQURrX1g3aEJkbXZJODJmeVBHTjZURlVLc1N2QVpkYkJWY3EtY0k1bFowWEtPdFR4ZVhKUUpqOF9Na3RhUG43aXozQllaQ1V6NWdfNEdDTGJIb2hfWENmQVg4MG1yVVV0TF94aw?oc=5",
+       "title": "진안군, 자살예방관 중심 '청소년 생명지킴 안전망' 본격 가동"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "특수교육·포용",
+   "issues": [
+    {
+     "key": "2026-12-17-d161",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "서울, 장애영유아 지원기관 1231곳 정보 통",
+     "summary": [
+      "서울, 장애영유아 지원기관 1231곳 정보 통합"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "한국교육신문",
+       "lean": "중도",
+       "type": "교육전문지",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBia1FzeU16OHlpRFBSQWdDRDlhOE5xWEo0YlFieFVoZjhhMzVRaXN0Z2F4N0xqcm4yeW9kV29iSkFNQTZGdGNybF9jazZpeTdVV1NIblFRdjVXSGs1bFlF?oc=5",
+       "title": "서울, 장애영유아 지원기관 1231곳 정보 통합"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "사회·복지",
+   "issues": [
+    {
+     "key": "2026-12-17-d106",
+     "region": "domestic",
+     "field": "사회·복지",
+     "title": "세종충남대병원, 지역 정신선강 돌봄 확대한다",
+     "summary": [
+      "세종충남대병원, 지역 정신선강 돌봄 확대한다"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "충청뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBudjQxVDczcnRtWjFWcDExRzlUdjZKMXg0cGxBNU1SRlZUUGRVU0stV05FSUNWeVlIb2M1WkxEN2UwS3ZoWDJ5d3dtYkdXZngyQ1AxX01OSE5LZldIVU52NlZxMGlhc0VlQ1pBMw?oc=5",
+       "title": "세종충남대병원, 지역 정신선강 돌봄 확대한다"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-d108",
+     "region": "domestic",
+     "field": "사회·복지",
+     "title": "맘스커리어, 이동석 충주시장 만나…저출생·여성",
+     "summary": [
+      "맘스커리어, 이동석 충주시장 만나…저출생·여성 일자리 협력 모색"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "맘스커리어",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Wbl9uR2YzZHhEUHU4OEl5blBtcllPeUt0NkZ4cFBGbnF0eU9sRzlWQ1pmeWtxeVZkOXlGdWxxcHhlSlpiUDZEdGtnT3p6TkNPOHlYMnNyYWN4cjY1NVAxNmVfUG8wOG9INzM0VFdR?oc=5",
+       "title": "맘스커리어, 이동석 충주시장 만나…저출생·여성 일자리 협력 모색"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-17-d140",
+     "region": "domestic",
+     "field": "사회·복지",
+     "title": "[판결] “부정사용 연구비 환수, 5년 소멸시",
+     "summary": [
+      "[판결] “부정사용 연구비 환수, 5년 소멸시효 적용 안 돼”"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "법률신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kNTgtYlBoTzVDaHcxWlZKLXNITTUtUXZCVnJnMTFKcnhFdVFGRXFwV3hqRGprOVMtcS1pbHZDbTN6SExlektuLWNVVjZ4NFUxQ2IyTGViNmNXNWdZa1lLcDJFX0JwdkxuTTdBdi130gFyQVVfeXFMUGppQWI4ZFVxQWs3TlFFRW91M0FJYWlJdzN6QWFPZjQ2YWtaQUw2ZlVPbnAxbjFaYXFqMkQ1NDRKOE1KRFFOdjVJNElVZVBMekI1VWllWXloUkNOQ0cwRUhFNnZIWG1ZVXhHbHVnVGFZekh3?oc=5",
+       "title": "[판결] “부정사용 연구비 환수, 5년 소멸시효 적용 안 돼”"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "key": "2026-12-17-d53",
+   "label": "경기도교육청, 2027년 3월 조직개편…남·북",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d09",
+   "label": "경기도교육청, 내년 3월 조직개편 본격화 및 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d63",
+   "label": "경기도교육청, ‘학생맞춤통합지원 콘퍼런스’ 개",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d25",
+   "label": "교육부, 교육현장 AI 윤리원칙 개정 시안 발",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d44",
+   "label": "공주교대, 초등돌봄·교육 우수기관 선정…교육부",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-g02",
+   "label": "EXCLUSIVE: Google to pay ",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d00",
+   "label": "교육부, 대학 AI 기본교육 20개교 추가 모",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d04",
+   "label": "BTF 푸른나무재단, 학생 참여형 체험연극으로",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d56",
+   "label": "교육부 \"과제·교육자료에 AI 활용 명시‥과도",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d41",
+   "label": "전북교육청, 도민 목소리 담는다",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d16",
+   "label": "경기교육청, 교권보호국 신설…남·북부 책임행정",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d21",
+   "label": "[패트롤] 경기도-경기도의회-경기도교육청",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d31",
+   "label": "교육부-대한상의, 진로체험 인증기관 351곳 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d48",
+   "label": "교육부, 17일부터 '2026년 전국 진로교육",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d58",
+   "label": "과제에 AI 썼다면 어디까지 도움받았는지 공개",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d70",
+   "label": "교육부, 지방교육재정교부금 배분 기준 개편…학",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d76",
+   "label": "'2027 충남 특수교육 교육과정 지침 및 편",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d94",
+   "label": "충청남도의회 기호엽 의원, ‘제18회 우수 의",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d06",
+   "label": "작은 학교폭력 해결하는 '관계 회복' 숙려 제",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d19",
+   "label": "가평교육지원청, 특수교육 학부모와 소통",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d28",
+   "label": "창원특례시, 외국인 아동 초등학교 입학 챙긴다",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d50",
+   "label": "경북교육청, 미래교육위원회 개최…2027년 교",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d104",
+   "label": "이천경찰서, 등굣길 학교폭력 예방 캠페인… 유",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d22",
+   "label": "경기 사립초 ‘학폭 4호’ 생기부 누락…경기도",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d26",
+   "label": "경기도교육청, 과학고 입학전형 공청회 개최",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d32",
+   "label": "[교육타파] 교육부, 4년 만에 AI 윤리원칙",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d43",
+   "label": "경기도교육청, \"학생 지원 사각지대 줄인다\"…",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d46",
+   "label": "[이슈하이킥]새해 교육예산을 듣는다-교육부 김",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d57",
+   "label": "교육부, 보통교부금 산정 개편…2027년부터 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d64",
+   "label": "교육부 장관 공석 한 달째…현안 수두룩한데 컨",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d68",
+   "label": "AI 시대 경기교육…'생각하고 경험하는 힘' ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d69",
+   "label": "한국기술교육대 박지섭 교수, ‘VR 시간 왜곡",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d77",
+   "label": "경기교육, 학생 문제 해결 방식 바꾼다…학교·",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d83",
+   "label": "AI가 숙제 대신 해주는 시대…교육부, 학생 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d84",
+   "label": "[교수논단] 소통하는 청와대, 불통하는 교육부",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d93",
+   "label": "교육부 ‘2026년 학술연구지원 우수성과 50",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d95",
+   "label": "경북교육청 교육부의 ‘질문하는 학교’ 선도학교",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d97",
+   "label": "호서대, 교육부 초등학교 방과후 프로그램 공급",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d113",
+   "label": "교육부, 모두를 위한 진로교육, 미래를 여는 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d129",
+   "label": "[기획] AI 시대, 교육의 새로운 기준을 세",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d130",
+   "label": "경기도교육청, 학교 신축현장 스마트 안전장비 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d133",
+   "label": "[찾았다 경기교육⑩] 그날의 아픔을 기억하고 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d142",
+   "label": "NSW 교육부, 2026 HSC 과목별 수석자",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d146",
+   "label": "서울시 교통문화상 대상에 도로교통공단 서울지부",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d151",
+   "label": "조선일보 뉴지엄 어린이 기자 체험 프로그램, ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d152",
+   "label": "경기도교육청, BTL학교 인계·인수 시범운영 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d154",
+   "label": "헝겊원숭이운동본부, 경기도교육청 ‘학생맞춤형지",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d158",
+   "label": "대전교육청, 교육부 재정분석 ‘시 지역 1위’",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d160",
+   "label": "충북교육청 동행교육지원단 운영, 교육부 학교지",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d170",
+   "label": "경기도교육청, AI 교육대전환 본격화… 내년 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d24",
+   "label": "울릉교육지원청, 학교폭력대책심의위원 역량 강화",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d36",
+   "label": "공주교육지원청, 공주형 수업중심 공동교육과정 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d39",
+   "label": "교권과 학생인권, 대립인가 상생인가…대전 고교",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d40",
+   "label": "‘지시와 보조’냐 ‘협력과 지원’이냐…특수교육",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d59",
+   "label": "안민석 `최서원(최순실) 명예훼손` 항소심 선",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d87",
+   "label": "전남대 특수교육학부·장애인교육복지연구센터, 광",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d114",
+   "label": "학생 대표 37명이 직접 교육정책 짰다",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d135",
+   "label": "서울대병원 김붕년 교수, 대한청소년정신의학회 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d165",
+   "label": "영주 동산여중, 경북 최초 `IB 중등교육 월",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-g12",
+   "label": "AI is changing life on co",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-g32",
+   "label": "Carolina in the Capitol",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-g58",
+   "label": "MV Schools – King Foundat",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-g60",
+   "label": "General TET not mandatory",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-g61",
+   "label": "New specialist staff, cla",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d01",
+   "label": "[속보]李, 임웅순 임명 재가…靑 “한미회담에",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d02",
+   "label": "갈매초등학교ㆍ화성오산교육지원청, 청렴조직문화 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d03",
+   "label": "동대문구, 초등학교 통학로 안전 강화…학교·학",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d05",
+   "label": "충북교육청, 초등 맞춤형 장학 및 학교교육과정",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d07",
+   "label": "학폭 심의 전 대화로 관계회복…서울교육청, 내",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d08",
+   "label": "경미한 학폭, 처벌 대신 관계조정하니 88.6",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d10",
+   "label": "통합교육계획은 있는데, 수업은 달라졌는가 [기",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d11",
+   "label": "고등학교 수업 시간을 연간 176시간 줄이고 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d12",
+   "label": "학교폭력 목격했을 때 어떻게 돕나…전국 34곳",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d13",
+   "label": "수원시 장안구, 2026년 직장교육 실시",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d14",
+   "label": "[EBS 보도특집] 정보 선생님도 없는데…우리",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d15",
+   "label": "문과·예체능도 전공에 AI를…대학 20곳 더 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d17",
+   "label": "[박교순 칼럼] 교련이라는 과목을 기억하십니까",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d18",
+   "label": "\"스스로 일하는 AI를 지휘할 줄 알아야 인재",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d20",
+   "label": "김경옥·경기의회, (재)경기도교육연구원장 조직",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-17-d23",
+   "label": "부산교육청, AI 보편교육 시대 연다…수업·공",
+   "region": "domestic",
+   "streak_days": 1
+  }
+ ]
+}
