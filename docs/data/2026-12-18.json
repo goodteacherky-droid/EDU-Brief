@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T04:55+09:00",
+ "generated_at": "2026-12-18T05:28+09:00",
  "replayed_at": null,
  "mode": "partial",
  "site": {
@@ -10,26 +10,26 @@
  "overview": [],
  "stats": {
   "articles": 420,
-  "sources": 382,
-  "issues": 313,
+  "sources": 383,
+  "issues": 315,
   "domestic": 260,
   "global": 160,
   "by_lean": {
+   "미분류": 338,
    "보수": 7,
    "중도": 31,
-   "미분류": 337,
    "진보": 5,
    "해당없음": 2
   },
   "by_type": {
-   "언론": 370,
+   "언론": 371,
    "교육전문지": 10,
    "공공기관": 1,
    "연구·국제기구": 1
   },
   "by_country": {
-   "한국": 43,
-   "미국": 18,
+   "한국": 42,
+   "미국": 20,
    "영국": 4,
    "싱가포르·아시아": 2
   }
@@ -45,13 +45,13 @@
   }
  ],
  "llm_errors": [
-  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7tMq8GLbmaqPU5Ayex3, path: /v1/messages, type: authentication_error)",
-  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7tSQJQGcJtn6ptBvNri, path: /v1/messages, type: authentication_error)",
-  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7tSTyvDYm9pNyZssW5d, path: /v1/messages, type: authentication_error)",
-  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7tSUKFwdEfH1ViJ8LUF, path: /v1/messages, type: authentication_error)",
-  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7tSUf6WpCGcu4vE7PRc, path: /v1/messages, type: authentication_error)",
-  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7tWyBC4u8Fv2WJpE1c8, path: /v1/messages, type: authentication_error)",
-  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7tWyW3MBkF2nuxyuYds, path: /v1/messages, type: authentication_error)"
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7vue48HCdsKEkSSbhQk, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7vzDAJkz3Jongo2F3Mh, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7vzG2wqXHhRjiT9aYJt, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7vzGNHvgDdZk6kFo5zB, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7vzGhdVKgMwgZ8kJVVN, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7w4nCmcxssV2DYY3iQe, path: /v1/messages, type: authentication_error)",
+  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci7w4nWdMNyDcJBtG1qFS, path: /v1/messages, type: authentication_error)"
  ],
  "top": [
   {
@@ -87,20 +87,20 @@
    "title_only": true,
    "sources": [
     {
+     "source": "경기in",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ZY1pfdDNJdmx2YjdfdGpTS0tVbFJvMkhFbVA5Vjc3bWZrMnRFa3l6WWxIVm13LVBLOXRxZElzRTFENHc?oc=5",
+     "title": "경기도교육청, 전국 최초 벽깨기협력관 제도 본격 운영"
+    },
+    {
      "source": "서울신문",
      "lean": "중도",
      "type": "언론",
      "country": "한국",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYWJReXZVQk9NS0pCZE10eUxOQnRQbXRpa09UdHFobmxfYVdEY194SkpuaVJmaGliSXFkYVVhdlhYcmd3T21sZExpVzl4QU8xNXpLYkcwN0dlRUFkNTVPbWVpeVUtYnVXVEk1NDNfVldwMzE5WFZKRGdZTUE5WXhFa1k3RQ?oc=5",
      "title": "“행정 칸막이는 없다”…경기도교육청, 전국 최초 ‘벽깨기협력관’ 4명 임명"
-    },
-    {
-     "source": "데일리엔뉴스",
-     "lean": "미분류",
-     "type": "언론",
-     "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHVWRNZkxaSTF6TDJqWDI5OVVzbFNqUXNsTHRBSnIwaGdjQ1FlMmhCNlFCZlhfTWJKSWVIRFZqR0ViVHpBSS1qNXJLQVNwX3VmcWEyaUxSMWpmQQ?oc=5",
-     "title": "경기도교육청, 전국 최초 ‘벽깨기협력관’ 운영…지자체와 행정 장벽 허문다"
     },
     {
      "source": "경기일보",
@@ -250,12 +250,12 @@
    ]
   },
   {
-   "key": "2026-12-18-g15",
+   "key": "2026-12-18-g23",
    "region": "global",
    "field": "교육정책",
-   "title": "Parents on potential smar",
+   "title": "Parents could be told by ",
    "summary": [
-    "Parents on potential smartphone ban for primary school children",
+    "Parents could be told by Government not to give smartphones to children under 11",
     "Britain considers advising smartphone ban for under-11s",
     "🔴 Andy Burnham has revealed he plans to ban mobile phones from certain school-aged children as part of his 10-year plan. The Government is set to launch a consultation on guidance banning primary school-aged children, from four to 11, from owning a smartphone. It comes amid concerns about the impact of screen time on young children. In the Government's 10-year plan, it says it will \"step in to support parents, not step back\"."
    ],
@@ -271,7 +271,7 @@
     "현장 관련성": 13.3
    },
    "streak_days": 1,
-   "source_count": 13,
+   "source_count": 15,
    "leans": [
     "중도"
    ],
@@ -311,14 +311,6 @@
      "title": "All primary school children will be BANNED from smartphones in schools in latest tech crackdown"
     },
     {
-     "source": "Reuters",
-     "lean": "중도",
-     "type": "언론",
-     "country": "미국",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQU4weHhQRk4tVEFfYnl3b2VkUTZPRVlIdUd2ZXRLUERUa1ozd2ZWelY2MHJibzc4eHF6YXJqZ1pOMFFhSG95NVRYbUNBb2VfdC1lNllNdTU4R1RHQXg2Rnh4SlE4dmlHVGpmamRyZzJyMmFpMU9oVFFKQlFTZl9ramRWT1RremRVSTBEYzVvd052ajlEWkNqOVhRVG1jUms?oc=5",
-     "title": "Britain considers advising smartphone ban for under-11s"
-    },
-    {
      "source": "Open Magazine",
      "lean": "미분류",
      "type": "언론",
@@ -327,10 +319,18 @@
      "title": "Is 11 Too Young for a Smartphone? Why Britain Wants Primary School Children to Go Without One"
     },
     {
+     "source": "The Straits Times",
+     "lean": "중도",
+     "type": "언론",
+     "country": "싱가포르·아시아",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeTNwWmx5UTVDeWwwbEJtVl93ZnNJalFNU0o2WjNZYWR5bFBtbzJ0WmEwSmR3c1NrTXpILUl5ZVRvTWdSZm9uZUJ1MmJZV2p6QUJZWlRQWFk1TDlRSVZVeUtyT3JxM1o3RDJPTzEtbEdoS01nRXVISGl0SjYxUVYtTF91Qjk1bTNrT2dpN1hibmpXTkUwYUVtVkNic3BsQVpzZmhZQTVQVm5pTU5zeEFzTjB6M094dkE3bURadEpaRFZ1dw?oc=5",
+     "title": "Britain weighs advice against giving smartphones to under-11s"
+    },
+    {
      "source": "Times Higher Education",
      "lean": "미분류",
      "type": "언론",
-     "country": "영국",
+     "country": "미국",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnB2UUlHWUJPOHd0WFBLYml6YXNaYWIwVlFSeGpxcDVRX1N0bEZrNi1OOWU2eldpMU5PbTI1am1MYUdGV2tVUlZxY3ZUOGVzd1R3ZmVVRnl6OEZrd3RVcGNQTWJ0ZWlBbkN0cHZKT1k3UlJCUm8xV0FVRFhWNUFHUnpkSHR0bTllU09DM3RmelFwaW16ZmUydElIUGszdw?oc=5",
      "title": "Burnham’s 10-year plan aims to ensure ‘sustainable’ HE system"
     },
@@ -350,21 +350,21 @@
    "field": "교육정책",
    "issues": [
     {
-     "key": "2026-12-18-d33",
+     "key": "2026-12-18-d24",
      "region": "domestic",
      "field": "교육정책",
-     "title": "경기도교육청-대통령 직속 인구전략위, 저출생 ",
+     "title": "2026년 교육부 학술연구지원사업 우수성과 5",
      "summary": [
-      "경기도교육청-대통령 직속 인구전략위, 저출생 대응 교육정책 발굴 모색",
-      "경기도교육청, 대통령 직속 인구전략위원회와 저출생·인구구조 변화 대응 업무협약 체결",
-      "경기도교육청, 인구전략위와 전국 첫 협약...\"저출생 돌파구 교육서 찾는다\""
+      "2026년 교육부 학술연구지원사업 우수성과 50선 선정",
+      "국립금오공대 강봉권 교수, 교육부 학술연구 우수성과 50선 선정",
+      "가천대, 교육부 발표 '2026년 학술연구지원사업 우수성과 50선'에 3건 선정"
      ],
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
      "tags": [],
-     "score": 65.2,
+     "score": 62.0,
      "score_parts": {
-      "확산도": 39.9,
+      "확산도": 36.7,
       "논조 폭": 0.0,
       "지속성": 0,
       "공식성": 0,
@@ -372,63 +372,55 @@
       "주요 기관": 12
      },
      "streak_days": 1,
-     "source_count": 6,
+     "source_count": 5,
      "leans": [],
      "official": false,
      "title_only": true,
      "sources": [
       {
-       "source": "여성종합뉴스",
+       "source": "유니메이트 알파",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zbm9jZHZPS1QxRHd0d1hYVkg5aEdsb0tiWTNxUEtaRVY0eE1WOW5jRk1UUENiQmphWjZmVXMzbmIxQnhpbWhCTkYydkYxM3NRN0VxVFhwZ05rSHNiSG85aDNSZzFzNDZIaklSOU1lcw?oc=5",
-       "title": "경기도교육청·인구전략위원회, 저출생·인구구조 변화 공동 대응 업무협약"
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zNl9WZnRTQm5ENDNkblZuU08wSnhjQUxydW56bmlMbEhaSmkxWTB6RXRrZmJOQ1ZtSzJjRjNPMzdmZnQ0R2lhemVGaUduZDJGeWZVLUNLcFJfX0cyOWpzQWNENjNtSEFXWl9vMg?oc=5",
+       "title": "가천대 연구성과 3건, 교육부 ‘2026년 학술연구지원사업 우수성과 50선’ 선정"
       },
       {
-       "source": "뉴스파이어",
+       "source": "데일리안",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80aUhzRnVScUNQUHhlNXNqTUlwTU1xVEcwX0huSGRpUmlFdFlXa2RDcFRLMG9jc1JfQV9sRmJXLU9hMXpjVjJ0QUc4WTFSUDI3cklYR0k2eDBTa3F4NXVxUExjeS0tbmNVTm16eS1sVQ?oc=5",
-       "title": "경기도교육청, 대통령 직속 인구전략위원회와 저출생·인구구조 변화 대응 업무협약 체결"
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTVhYTlhMZU8tZU00V0RBR1I3cTJVa1pzczE5VG5pQk95aWdTbzhwVEJjaC1pV1N2WVdHWXhHbzlRNVVtbHVsby13SjFGc0pEREZVajV4czh0WkdWeXVpRmtYUTROVEZmOVRXb0xxOTlDdVJab09jNTVtVFBzU2tTYmttTEVtTWswRDl2SUdVSDd0c0MtcGc2WENJMlR4emxsbUlCLXJQMS1wMHktb0UxVElKMUQwcjhoenVyQktMVlVrY1FTM0lCNUFnamlGNTh1czJRMGFSTzFzczB0WUhtbm9BNXg3S2JMV3hFT1ZNaVdkNTFzajRiNA?oc=5",
+       "title": "가천대, 교육부 발표 '2026년 학술연구지원사업 우수성과 50선'에 3건 선정"
       },
       {
-       "source": "서프라이즈뉴스",
+       "source": "www.hidomin.com",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53SENIV1dGdDFzakhuU0phM0E1VWNPLWhseE56ZHpraXdldHNEVGcyZVdwRkFyeTZTaktKTFdOeGtWOXF3NnZ2T2REUXlEbXJKM0ZocEFvX011eHZiY1BiTGJBLWt3eHBMMzhIOThSbw?oc=5",
-       "title": "경기도교육청, 대통령 직속 인구전략위원회와 저출생·인구구조 변화 대응 업무협약 체결"
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96LVpTSnJXbFZ1WHhtcXlFMlJNUFpqZm0zMzhQN0Z1b0RFYm9UQTQyRHdTVUZ3MUJTMk95aGE5TlpydjVGNHJ1N3lRMHdJOWNJcVFHMk5lMU9GZGoxNXhqZ0dVd1lMZmFxLWc?oc=5",
+       "title": "국립금오공대 강봉권 교수, 교육부 학술연구 우수성과 50선 선정"
       },
       {
-       "source": "뉴스핌",
+       "source": "인디포커스",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BMF9mOVZreHlVWmxaMjFNUGtqRno0NDNlbUQtRG5vcF9jajFtYnVkMjM1NzRKZnAzbEpXbXdVbzYtc2xnMHlFRjdfRDVKU0xLYUFhOWMwbVV0ZVRD?oc=5",
-       "title": "경기도교육청, 인구전략위와 전국 첫 협약...\"저출생 돌파구 교육서 찾는다\""
+       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9URmJfWWNkeXV0YXM1TjVfVms2T3plalJkT1JLU3pBQUwzWE1vNDZkSGcwTzhLLTc1TUdzd0o2OWFSTjA?oc=5",
+       "title": "부산대 임상석·강상훈 교수 「2026 교육부 학술연구지원사업 우수성과 50선」 선정"
       },
       {
-       "source": "이뉴스투데이",
+       "source": "BRIC",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55a0ltLUNETFdub09Gczl6a05GaVl2Z3g3c1lVWGJkVnNPbHJZaV9oTW5CX0FubWY0Yy1nd1ZSc1FBT0VyM1BtQXFaU1NOc3BSWXhtTXZQUW11YmxtUGtwajVKaU5UdER0RFh1cE5lN3fSAXRBVV95cUxNcEZJejlYT0NKSnVuYU5wUFRKZGxyTV9QVlAwenljZGliN29zbl9MSEs2dDJXektxSWhlOThiNjdHUzhteVA0MXJPa2tOcmxIY3pWY2w2U2xWT21WcVV0ckpKczY0emd3TmdTNWl2ekpoa3NfRg?oc=5",
-       "title": "경기도교육청, 대통령 직속 인구전략위원회와 저출생 대응 맞손"
-      },
-      {
-       "source": "https://www.newscenterkorea.com/",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UQTRYSFN4d2pYc0RtUjRaTG5iX2hScEJvQUIzZXpHX1FZLXpGZURKbWc1dG5GVGRwNTRTZHdaTjNKYWt6TnlOQnZVME54VDRnRndIdGRKblFNbDU4by16OGZLSkVIZW4wbUVFOWJhdll5QQ?oc=5",
-       "title": "경기도교육청-대통령 직속 인구전략위, 저출생 대응 교육정책 발굴 모색"
+       "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPY25feDZfajJpdExhT0VTTHdqWjhHVkpxa05oLTh2Ty0xaS1DQ1BhRmFvX0h3SUZNeDR5eGFiSjRSSEd2TVJ3LXh0eUZZZ0NhOVMxVkxudVZ0MmpDUzNDSXBnaTRtUVdTcE9xRW90bTM2RlNCSTZsdGZreEJ1WHBFWnB1YmE3Mm1ZcGpaOUF0dXl1WXU2VldNZDRNazlKZGl5M0hlYW1fUS1OanMza1ljN09KUDEyQU9PbXc3OW5uT3k3X29YVnBQRktEMVRfZE5DcW9SaGVJSUg2N1NsN3pIOWdXVUVMQl9Ic055QUZrdmRIRnZ0dkF3a0RHUDR2UHhob1ZHRHpTM2E1dFZRZTVsQjg2TEJ6d0o4Ujg5ZVExWEp5MWVUT3FrLWhIQjZHUW41NXJBa2M0eW0xTGNBWWI0RG8wZktqYXhvZG5Zc2M3T1kzS0kwMlhmemlXal9wdXdiNllsUUJJYklBMGpLalByWTFFSGswWWtVZmc?oc=5",
+       "title": "2026년 교육부 학술연구지원사업 우수성과 50선 선정"
       }
      ]
     },
     {
-     "key": "2026-12-18-g02",
+     "key": "2026-12-18-g08",
      "region": "global",
      "field": "교육정책",
      "title": "Google to let schools tur",
@@ -497,7 +489,7 @@
      ]
     },
     {
-     "key": "2026-12-18-g14",
+     "key": "2026-12-18-g21",
      "region": "global",
      "field": "교육정책",
      "title": "Google agrees to let scho",
@@ -550,14 +542,13 @@
      ]
     },
     {
-     "key": "2026-12-18-g17",
+     "key": "2026-12-18-g28",
      "region": "global",
      "field": "교육정책",
-     "title": "Parents could be told by ",
+     "title": "Kira Raises $35M in New F",
      "summary": [
-      "Parents could be told by Government not to give smartphones to children under 11",
-      "Britain weighs advice against giving smartphones to under-11s",
-      "Britain wants to discourage parents from giving smartphones to children under 11"
+      "Kira Raises $35M in New Funding, With Series B Led by NEA and Solari Capital, as AI Adoption in Education Accelerates",
+      "Kira Raises $35 Million in New Funding Led by NEA and Solari Capital"
      ],
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
@@ -572,35 +563,33 @@
      },
      "streak_days": 1,
      "source_count": 3,
-     "leans": [
-      "중도"
-     ],
+     "leans": [],
      "official": false,
      "title_only": true,
      "sources": [
       {
-       "source": "The Straits Times",
-       "lean": "중도",
-       "type": "언론",
-       "country": "싱가포르·아시아",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeTNwWmx5UTVDeWwwbEJtVl93ZnNJalFNU0o2WjNZYWR5bFBtbzJ0WmEwSmR3c1NrTXpILUl5ZVRvTWdSZm9uZUJ1MmJZV2p6QUJZWlRQWFk1TDlRSVZVeUtyT3JxM1o3RDJPTzEtbEdoS01nRXVISGl0SjYxUVYtTF91Qjk1bTNrT2dpN1hibmpXTkUwYUVtVkNic3BsQVpzZmhZQTVQVm5pTU5zeEFzTjB6M094dkE3bURadEpaRFZ1dw?oc=5",
-       "title": "Britain weighs advice against giving smartphones to under-11s"
-      },
-      {
-       "source": "vijesti.me",
+       "source": "Business Wire",
        "lean": "미분류",
        "type": "언론",
        "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFl0WEU1Z2J4WG9QYlg3RmFCTS1aVFBIWXFwVG96YUwtdFRQWDBERVd0elc1eWtqUzdpbXdWWVh5YzVsRDBEOWw4WEpqNG93WGFRdXRUOXpFbzNHRXZkTF90VWZJeVB4MkdTZ2w0clRIMWk0cWdxc1p4aHZyb3F5LUZQb3JRcWx2cmFUUzhseFQ5TTkyQWZrRlN3LTBWWmZuSHNMWEhnclhKTWVkM25lWjg4Vmk0ejZMMmhKdFg2TGVuQdIBswFBVV95cUxNRHdLUXI4UkJpWUtfdFlmaFNDUThoX2pGdUQzTC0wMWgwUHFTRGpicTRtWHdTd1liY05QMlBscS1FNXZYQVlYYW1vQnRxVzI0c3BIbkktOHJjM0hGSjJrRkxtbnFuQ1h5ODRRVUd6RHNibU1SaEw5bzJEbERqRjBkZzZkWHZnNmhNMTF2RkRiWTZvdTEyWXU2YjVlM3g3b1BfcmpaRHAxNXFxX09LZWFVR1pUZw?oc=5",
-       "title": "Britain wants to discourage parents from giving smartphones to children under 11"
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN0JCVl9DZXlNbWlndEtKTU9NNnVLcTRtWGEteUVyNWtvQ2duRFB5V1c2MDBONXdMMkViUGxlR0FrOGNldXA1cW9jT2otTmU3V2otSU1JTkVvdjV2a3BONXhUTTY5SV9EU0xVR3htRERQRWFYRjM0WGVpcG91TXp2aVRqc1hSUzJzWFZKb0RlVmtFM1dmSUVxZkh5dFVPTUV6MGNBbHZweHRqM1NKYmZrMnVuU2dKTDdmeUxHcldfV0RQN2hKcjJaU1dXN0NuRjJFQTdUbWFDdmFyTGxJRE8xVVhqTUtsaEVuNF9SX3VQUFZMRlU1WWtmblNKUjcxZDJIV3d2QQ?oc=5",
+       "title": "Kira Raises $35M in New Funding, With Series B Led by NEA and Solari Capital, as AI Adoption in Education Accelerates"
       },
       {
-       "source": "Belfast News Letter",
+       "source": "citybiz",
        "lean": "미분류",
        "type": "언론",
        "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa0FPVnU3V1pKdFZoTzFxMUt6cnROVU9DWVotMWlUVi1aRVZrRVdfbFFLWUg3YWxiNFFHNlFBYWJtVDdjOXYtNzFoOG1JcXpkV09nZzBoS29neV9yWTByMHktVDdiNXNCNktZZzFJUmRkcUNIWnpUU2V2YjFER2djbm1XRUxaQklrOFBlYWFJdUlnZnczM3U3ODVfTy1BdDBzVGEyb2s2SmJ2SmlybHkwTXlpNi1Cd0Q1RmJrZ0kzNkJqSjdjNlE?oc=5",
-       "title": "Parents could be told by Government not to give smartphones to children under 11"
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQWlpSGtkZEExTHpQcG5qSU1TRVA3MjcwejhWZmNDTzlONHFlYnhQanVxS1RUazMySnBjdW9JQ1UyOUxxaGtJdGY0R3MySWNSX1kzZTdWeGtLeFd1dHRyNWhhYWkyWHd1YTZrVFptM1VlNjU3aDFzSVVQV2MtZ0hmb3BiNjRBV1h1OG1qelpxOTdyZDdZdnJ3VWN3eVkzMmZMdklveWdCRW1uQQ?oc=5",
+       "title": "Kira Raises $35 Million in New Funding Led by NEA and Solari Capital"
+      },
+      {
+       "source": "01net",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "영국",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOUVZbFN2RGk4cHdybmw1S3V3UlRqY3NxZTBqS25kd2gwclZWal9FWHh3VTFneUhpYndRb0RoYmVXcG5idnQ3eURIRkpQN2pQMFNicGtjRndhaWlmNEdJZWFqNWE4M0s0RkZSVVIxdl9iVU9NR1ZILUQ3NkljeXEzU0lta0MtbTdldy1OcDhzVWFBZDc5U1FnSWQ0ZXQ3R243TW4teGtpbDU2TkZaUUd3Z2ZNcmItOGJMWTZsZjAyUEtfSy1YdEpkbG9hcmhHdElUdWc?oc=5",
+       "title": "Kira Raises $35M in New Funding, With Series B Led by NEA and Solari Capital, as AI Adoption in Education Accelerates"
       }
      ]
     }
@@ -610,7 +599,7 @@
    "field": "학생인권·생활지도",
    "issues": [
     {
-     "key": "2026-12-18-d107",
+     "key": "2026-12-18-d108",
      "region": "domestic",
      "field": "학생인권·생활지도",
      "title": "서울시, 외국인 아동들도 입학에 차질 없도록 ",
@@ -645,7 +634,7 @@
      ]
     },
     {
-     "key": "2026-12-18-d153",
+     "key": "2026-12-18-d155",
      "region": "domestic",
      "field": "학생인권·생활지도",
      "title": "축품원, 대전 지역 아동 성장 2000만원 후",
@@ -757,7 +746,7 @@
      ]
     },
     {
-     "key": "2026-12-18-d81",
+     "key": "2026-12-18-d84",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "기획 / 교육감만 바쁜 경기교육 (1)",
@@ -793,7 +782,7 @@
      ]
     },
     {
-     "key": "2026-12-18-d150",
+     "key": "2026-12-18-d151",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "경기도의회이채명 위원장, 경기교육 비상금 85",
@@ -869,7 +858,7 @@
      ]
     },
     {
-     "key": "2026-12-18-d88",
+     "key": "2026-12-18-d92",
      "region": "domestic",
      "field": "사회정서·청소년",
      "title": "괴산군 청소년생명지킴지역안전망협의회 출범",
@@ -904,7 +893,7 @@
      ]
     },
     {
-     "key": "2026-12-18-d111",
+     "key": "2026-12-18-d112",
      "region": "domestic",
      "field": "사회정서·청소년",
      "title": "한화에너지, 세종 취약계층 청소년에 ‘에너지U",
@@ -939,7 +928,7 @@
      ]
     },
     {
-     "key": "2026-12-18-d113",
+     "key": "2026-12-18-d114",
      "region": "domestic",
      "field": "사회정서·청소년",
      "title": "청소년 103명 국회서 첫 입법 체험… 27건",
@@ -979,7 +968,7 @@
    "field": "특수교육·포용",
    "issues": [
     {
-     "key": "2026-12-18-d80",
+     "key": "2026-12-18-d83",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "능서초, 학생·교사 함께 펴낸 그림책 출판기념",
@@ -1014,12 +1003,12 @@
      ]
     },
     {
-     "key": "2026-12-18-d117",
+     "key": "2026-12-18-d153",
      "region": "domestic",
      "field": "특수교육·포용",
-     "title": "대한적십자사 서울지사, 은평초 학생들과 연말 ",
+     "title": "[기고] 학생의 질문 역량은 교사의 충실한 가",
      "summary": [
-      "대한적십자사 서울지사, 은평초 학생들과 연말 나눔 실천"
+      "| 진보 | 한국] [기고] 학생의 질문 역량은 교사의 충실한 가르침 위에서 자란다"
      ],
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
@@ -1034,22 +1023,24 @@
      },
      "streak_days": 1,
      "source_count": 1,
-     "leans": [],
+     "leans": [
+      "진보"
+     ],
      "official": false,
      "title_only": true,
      "sources": [
       {
-       "source": "시정일보",
-       "lean": "미분류",
-       "type": "언론",
+       "source": "교육언론[창]",
+       "lean": "진보",
+       "type": "교육전문지",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iam50SE0tVEJjak5RR2hIZlFOYnMxUHk3ck52bmdwVzhNSFc0aWJMcmdudjFxRUpmYzJDdkltU2pwMWl5VVRHSHFSUVVTaDlrTi1oby1VX2pjc1lOUUJRYnlIQ3dWLXktZnFZ?oc=5",
-       "title": "대한적십자사 서울지사, 은평초 학생들과 연말 나눔 실천"
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jelNINGowZEZTcXdHejBxWlRtOFZLOUN4YWE2Wl9KTUxCUXJ2U3pNVFU4dUpzajc5RXBKaEVRYTBZdkRWY2Q4QV9fSDRYT1d1cFhCQzBUMDFTYUlOQmk4Z2RjdFRwMURWTnYtZNIBcEFVX3lxTE16enJVdXFhWTAzM1BVQnVUR3pCOHBPbU9rMXRpRUxGaGYxYkROMzktUWxCckpWMHNjanZyeEtWMnl1NUM1UXlLRTVEcUZDdDl0TlVMRF80dXJDQmx2eUlJdjRjRXhGaWI5c3VmSEUxdFM?oc=5",
+       "title": "[기고] 학생의 질문 역량은 교사의 충실한 가르침 위에서 자란다"
       }
      ]
     },
     {
-     "key": "2026-12-18-d164",
+     "key": "2026-12-18-d165",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "[속보] 고려대 학생총회, ‘조희대 탄핵 규탄",
@@ -1142,26 +1133,14 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d33",
-   "label": "경기도교육청-대통령 직속 인구전략위, 저출생 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-d22",
+   "key": "2026-12-18-d24",
    "label": "2026년 교육부 학술연구지원사업 우수성과 5",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d62",
-   "label": "경기도교육청 '교권보호국' 신설…내년 3월 조",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-d134",
-   "label": "교육부, 교육분야 AI 윤리원칙 개정안 시안 ",
+   "key": "2026-12-18-d33",
+   "label": "경기도교육청-대통령 직속 인구전략위, 저출생 ",
    "region": "domestic",
    "streak_days": 1
   },
@@ -1178,25 +1157,31 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-g15",
-   "label": "Parents on potential smar",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-d57",
-   "label": "안민석 교육감, 경기교총과 교섭·협의 시작…교",
+   "key": "2026-12-18-d62",
+   "label": "경기도교육청 '교권보호국' 신설…내년 3월 조",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d93",
+   "key": "2026-12-18-d136",
+   "label": "교육부, 교육분야 AI 윤리원칙 개정안 시안 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-g23",
+   "label": "Parents could be told by ",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d95",
    "label": "교육부, 킨텍스서 전국 진로교육 성과공유…AI",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-g02",
+   "key": "2026-12-18-g08",
    "label": "Google to let schools tur",
    "region": "global",
    "streak_days": 1
@@ -1208,31 +1193,31 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d65",
+   "key": "2026-12-18-d66",
    "label": "경기도교육청평생학습관, ‘2026 경기봄날학교",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d76",
+   "key": "2026-12-18-d79",
    "label": "전남개발공사, 건설 진로교육 교육부 장관상",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d78",
+   "key": "2026-12-18-d81",
    "label": "“청소년 아이디어 법률안으로”…국회-교육부, ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d121",
+   "key": "2026-12-18-d123",
    "label": "경기도교육청, 청렴조직문화 우수사례 10건 선",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d135",
+   "key": "2026-12-18-d137",
    "label": "한국환경공단, 초등돌봄·교육프로그램 우수기관 ",
    "region": "domestic",
    "streak_days": 1
@@ -1250,7 +1235,13 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d21",
+   "key": "2026-12-18-d93",
+   "label": "세종시교육청 ‘2026 특수교육실무사 워크숍’",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d23",
    "label": "대전 초․중등 교사 45명, 전국 수업혁신사례",
    "region": "domestic",
    "streak_days": 1
@@ -1268,43 +1259,49 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d89",
-   "label": "세종시교육청 ‘2026 특수교육실무사 워크숍’",
+   "key": "2026-12-18-d91",
+   "label": "강원교육청, ‘강한 학력’ 개념 정립 위한 최",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-g14",
+   "key": "2026-12-18-g21",
    "label": "Google agrees to let scho",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-g17",
-   "label": "Parents could be told by ",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-g24",
+   "key": "2026-12-18-g28",
    "label": "Kira Raises $35M in New F",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-g77",
+   "key": "2026-12-18-g83",
    "label": "AI is changing life on co",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d23",
-   "label": "경기교총-경기도교육청, 교섭·협의 돌입…교원 ",
+   "key": "2026-12-18-d14",
+   "label": "호앙 민 선 교육부 장관: 껀터시 교육 발전의",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d22",
+   "label": "김영희 경기도의원, 경기교육의 발자취 담을 교",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d25",
+   "label": "경기교총-경기도교육청, 교섭·협의 돌입…교원 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d26",
    "label": "안민석 경기교육감, 교원단체와 현장 중심 교육",
    "region": "domestic",
    "streak_days": 1
@@ -1328,134 +1325,122 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d66",
+   "key": "2026-12-18-d68",
    "label": "경기도의회 김영희 의원 대표발의, ‘경기도교육",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d68",
+   "key": "2026-12-18-d70",
    "label": "비정규교수노조·대학원생노조, 교육부 대학강사제",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d73",
+   "key": "2026-12-18-d76",
    "label": "이채명 경기도의원, 경기교육 재정 악화 진단.",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d74",
+   "key": "2026-12-18-d77",
    "label": "경기도교육청, 학생·학부모·교직원 대상 'AI",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d81",
+   "key": "2026-12-18-d84",
    "label": "기획 / 교육감만 바쁜 경기교육 (1)",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d82",
+   "key": "2026-12-18-d85",
+   "label": "경기도교육청, 중·고교생 진로 탐색 돕는 ‘드",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d86",
    "label": "교육부, 한국전통문화대학교 신입생 등록금 지원",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d90",
-   "label": "경기도의회 김영희 의원, 경기교육의 발자취 담",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-d92",
+   "key": "2026-12-18-d94",
    "label": "경기도교육연구원, 연구·현장·소통으로 2027",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d100",
+   "key": "2026-12-18-d101",
    "label": "경기도교육청, 국내외 석학과 AI 시대 ‘사람",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d108",
+   "key": "2026-12-18-d109",
    "label": "\"AI시대, 미래세대 위한 학교체육 활성화!\"",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d114",
+   "key": "2026-12-18-d117",
    "label": "경기도교육청, 내년 급식·교복비 652억 더 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d143",
+   "key": "2026-12-18-d144",
    "label": "[위클리오늘] 경기도교육청, 남북 청사에 교육",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d145",
+   "key": "2026-12-18-d146",
    "label": "교육부, 올 수능 475건 무효...6건은 1",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d150",
+   "key": "2026-12-18-d151",
    "label": "경기도의회이채명 위원장, 경기교육 비상금 85",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d151",
+   "key": "2026-12-18-d152",
    "label": "학생들이 직접 만든 교육정책 26건…교육부 반",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d152",
+   "key": "2026-12-18-d154",
    "label": "내년 초·중·고 학생동아리 1000개 선정…교",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d154",
-   "label": "경기도교육청,‘경기교육 청렴을 잇다.조직문화를",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-d158",
+   "key": "2026-12-18-d159",
    "label": "경기도교육청, 사람 중심 AI 교육대전환 추진",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d160",
+   "key": "2026-12-18-d161",
    "label": "경기도교육청, 학교 현장 중심으로 행정체계 새",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d161",
+   "key": "2026-12-18-d162",
    "label": "공대 밖으로 넓어지는 AI 교육…교육부, 내년",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d163",
+   "key": "2026-12-18-d164",
    "label": "경기도교육청, BTL학교 인계·인수 시범운영 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-d168",
-   "label": "호앙 민 선 교육부 장관: 껀터시 교육 발전의",
    "region": "domestic",
    "streak_days": 1
   },
@@ -1466,146 +1451,152 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d71",
+   "key": "2026-12-18-d54",
+   "label": "강원교육청, 주요업무 평가회…2027년 교육정",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d58",
+   "label": "안민석 교육감, 경기교총과 교섭·협의 시작…교",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d65",
+   "label": "남양주시, 청소년 스마트폰 과의존 예방 위해 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d73",
+   "label": "대전시의회, 학교별 안전 취약성 진단·맞춤형 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d74",
    "label": "강원특별자치도교육청특수교육원, 신규·저경력 특",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d72",
+   "key": "2026-12-18-d75",
    "label": "전국 중·고생 대표 37명, 교육정책 26건 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d77",
+   "key": "2026-12-18-d80",
    "label": "전북자치도교육청, AI·산학협력 앞세워 직업계",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d87",
-   "label": "강원교육청, ‘강한 학력’ 개념 정립 위한 최",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-d91",
-   "label": "대전시의회, 학교별 안전 취약성 진단해 맞춤형",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-d98",
+   "key": "2026-12-18-d100",
    "label": "학교 안전 강화 방안",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d102",
+   "key": "2026-12-18-d103",
    "label": "서울시교육청, 학교폭력 관계회복 숙려제 확대…",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-d169",
-   "label": "남양주시, 청소년 스마트폰 과의존 예방 정책 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-g03",
+   "key": "2026-12-18-g10",
    "label": "Special Education Teacher",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-g21",
+   "key": "2026-12-18-g13",
+   "label": "More teachers vote to str",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-g27",
    "label": "'Virtual Peace of Mind' a",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-g42",
+   "key": "2026-12-18-g46",
    "label": "Ohio bill headed to DeWin",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-g43",
-   "label": "IIT Bombay Plans 24/7 Men",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-18-g44",
+   "key": "2026-12-18-g49",
    "label": "Kogi Education Seeks ₦11.",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-18-g86",
-   "label": "Looking back, moving forw",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
    "key": "2026-12-18-d00",
-   "label": "낡은 축사와 폐철도, 농촌의 성장 동력으로",
+   "label": "수원특례시, 제1기 에이아이(AI) 티처(시민",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d01",
-   "label": "[손덕제 칼럼] 미래 교육에서 지워서는 안 될",
+   "label": "낡은 축사와 폐철도, 농촌의 성장 동력으로",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d02",
-   "label": "여고생 극단적 선택…교묘한 따돌림 ‘사이버 불",
+   "label": "[손덕제 칼럼] 미래 교육에서 지워서는 안 될",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d03",
-   "label": "AI 대변혁과 인구절벽 시대, 대한민국 학원교",
+   "label": "여고생 극단적 선택…교묘한 따돌림 ‘사이버 불",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d04",
-   "label": "인천동부교육지원청, 거점형늘봄센터 이용 학생 ",
+   "label": "AI 대변혁과 인구절벽 시대, 대한민국 학원교",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d05",
-   "label": "내셔널대학교, TILOS 연구 컨소시엄 통해 ",
+   "label": "인천동부교육지원청, 거점형늘봄센터 이용 학생 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d06",
-   "label": "강원교육청·강릉시, 가칭 '강원 AI과학고' ",
+   "label": "내셔널대학교, TILOS 연구 컨소시엄 통해 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d07",
-   "label": "경북 '질문하는 학교' 선도학교 20곳 성과평",
+   "label": "강원교육청·강릉시, 가칭 '강원 AI과학고' ",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d08",
-   "label": "교육훈련부 장관은 껀터시와 협력하여 교육 분야",
+   "label": "경북 '질문하는 학교' 선도학교 20곳 성과평",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-18-d09",
    "label": "오산시, 2027년 AI미래교육센터 전환…시민",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-18-d10",
+   "label": "성북구, 지역 대학과 함께 구민 AI 역량 키",
    "region": "domestic",
    "streak_days": 1
   }
