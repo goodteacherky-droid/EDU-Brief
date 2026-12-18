@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T04:39+09:00",
+ "generated_at": "2026-12-19T04:59+09:00",
  "replayed_at": null,
  "mode": "partial",
  "site": {
@@ -11,7 +11,7 @@
  "stats": {
   "articles": 420,
   "sources": 361,
-  "issues": 316,
+  "issues": 314,
   "domestic": 260,
   "global": 160,
   "by_lean": {
@@ -27,9 +27,8 @@
    "연구·국제기구": 1
   },
   "by_country": {
-   "한국": 47,
-   "미국": 13,
-   "싱가포르·아시아": 1,
+   "한국": 49,
+   "미국": 12,
    "영국": 1
   }
  },
@@ -44,16 +43,16 @@
   }
  ],
  "llm_errors": [
-  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9kzi8BncgTBx32vWrnE, path: /v1/messages, type: authentication_error)",
-  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9m5HC8g5VYegVghS59r, path: /v1/messages, type: authentication_error)",
-  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9m5KX2tsA9H6G22qF4A, path: /v1/messages, type: authentication_error)",
-  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9m5KpsoiSFQ67rwjDem, path: /v1/messages, type: authentication_error)",
-  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9m5L61SaAbr83nqLKs6, path: /v1/messages, type: authentication_error)",
-  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9m9rCrPdhJLntfQvCG5, path: /v1/messages, type: authentication_error)"
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9nXa7xFjPiURDFmb2pn, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9nc9JMZ9PNWePjQWSXR, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9ncBeEtVv5KAxdnfVpf, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9ncBwqh5ie11xgDtoWT, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9ncCCUEY4bewPXKceP1, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci9ncCUr2YhEgCV9dQqpq, path: /v1/messages, type: authentication_error)"
  ],
  "top": [
   {
-   "key": "2026-12-19-d20",
+   "key": "2026-12-19-d21",
    "region": "domestic",
    "field": "AI·에듀테크",
    "title": "안민석 경기도교육감, 교육공무직과 소통의 벽 ",
@@ -147,21 +146,21 @@
    ]
   },
   {
-   "key": "2026-12-19-d42",
+   "key": "2026-12-19-d90",
    "region": "domestic",
    "field": "교육정책",
-   "title": "경기도교육청, AI 서·논술형 평가시스템 31",
+   "title": "교육부 \"수능 AI 부정행위 대책 내년 6·8",
    "summary": [
-    "경기도교육청, AI 평가지원시스템 계약 위반 적발…자체 감사 착수",
-    "경기교육청, AI 평가시스템 외부 AI 연계 확인",
-    "경기도교육청, AI 서·논술형 평가지원시스템 외부망 연계 발견 후 조치 완료 > 뉴스"
+    "내년 수능 부정행위 방지 대책 9월 확정",
+    "교육부 \"수능 AI 부정행위 대책 내년 6·8월 모평서 시범 적용\"",
+    "최은옥 교육부 차관 \"내년 수능 부정행위 방지책 9월 확정…모평서 시범 적용\""
    ],
    "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
    "perspective": null,
    "tags": [],
-   "score": 67.9,
+   "score": 70.3,
    "score_parts": {
-    "확산도": 42.6,
+    "확산도": 45.0,
     "논조 폭": 0.0,
     "지속성": 0,
     "공식성": 0,
@@ -169,145 +168,137 @@
     "주요 기관": 12
    },
    "streak_days": 1,
-   "source_count": 7,
+   "source_count": 9,
    "leans": [
-    "중도"
+    "보수"
    ],
    "official": false,
    "title_only": true,
    "sources": [
     {
-     "source": "위클리오늘",
+     "source": "이투데이",
      "lean": "미분류",
      "type": "언론",
      "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FTHNhbTdWbmFVRWZONjNJZ2NtMmp4VjdCb3JqNWhmU0FwUXI5SDVJeU9VNmVNV05YTWlmOVBpRlhITDFmbVplMUVad1dWb3lmWTdGOHdodGoybnpmWl9wcXQzU0cwY0hFUVd4NUdR?oc=5",
-     "title": "[위클리오늘] 경기도교육청·경기교총, 근무 여건 교섭 착수"
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ranFaN2tjZGdEWGZLV2pTcjRpRFd1MUxLZzg3cUtSTGFxT2JzT2J1S1MxNWJLaVZoMmhLNy1fSnFhMWRzbEVIMXU4d2ZmRjFoVXd3aQ?oc=5",
+     "title": "내년 수능 AI 부정행위 차단 대책 9월 확정⋯6월·8월 모의고사 시범 적용"
     },
     {
-     "source": "화성인터넷신문",
+     "source": "뉴스핌",
      "lean": "미분류",
      "type": "언론",
      "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1PbnF5RWxtbWhJLTdObUVOYVBDdzljeXlDUGZHaTVYYXlSbXlLVFI0ZlhuTjZhVXc4SVdnVGQxa2NHQQ?oc=5",
-     "title": "경기도교육청, AI 서·논술형 평가지원시스템 외부망 연계 발견 후 조치 완료"
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vTEl4X3BsRl84MzVCeW0ySkdLYnVXWGZFWmxUMXhOdlI3VE5nYk94MHZhSXRxMUJVbW9QNmJvSlY1NFRuSUVHNS01VmVWV1VYY3pzaTVRZ0g5Njla?oc=5",
+     "title": "최은옥 교육부 차관 \"내년 수능 부정행위 방지책 9월 확정…모평서 시범 적용\""
+    },
+    {
+     "source": "조선일보",
+     "lean": "보수",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQanR5Q196QTBMb21JLTkxWXduaFVIaG14LU9hNVNDc3I5alRMV1RNa01UUkVSZmozVkgtQThPbElVNW5VU05xaWVMQWJYSHI0QUxsRWxKQk5PMjRPMXBpZ3kxcmNZMGo3cTlEMDFDem95SU1FdUN2N1UtUUNkWU1EazU3em4yRlpTYmfSAZ4BQVVfeXFMTjZWMFBtVUdqZmgzT2pnQmYyMmlFUFBIN29pR3llMnZhaUFjSnNzbW95SkpCN0ZEVERRV1JJdWEtVTJWOHBWM2cyeWlBNmNuV3NuOFpCM0xwbnFIdVo4R0E2UkNiaG1DSHhGZEh5akpCWDRGY1J3aVBzR3pKMS1lSnJnTVR3Q0lWcENodTJGeHdwcktwUUZCQUVRUkFIeXc?oc=5",
+     "title": "교육장관 대행 “수능 AI부정행위 대책, 6·9월 모평서 시범 적용”"
+    },
+    {
+     "source": "아시아투데이",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BQmFGRS03OGVfTGZySVhMelNIck45b3YwUFYyMGZldWhwOWxYYVY0b2xiaXlEbGdZcGFYbTBueWlVREoyTVN2bDFzcVhuVGdWbnpSRENzblNsNzJFc0dNU2RNTkpmTFN6d3RnNVBB?oc=5",
+     "title": "최은옥 “AI 수능 부정행위 대책, 내년 모평 검증 후 9월 확정”"
+    },
+    {
+     "source": "www.hidomin.com",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WbGVRYmpybXFDZjNWN1JkeEYxbHdCb0M3cWtBZENkVm9XdldUUTg0ck5DZm5UWEZ1SmJGRGwxSXZwczI1VnV2MDZaR2p1STRCS3FlbGU2MU95RDNuX1U5QjZXOVRIS3hXeGc?oc=5",
+     "title": "교육부 \"수능 AI 부정행위 대책 내년 6·8월 모평서 시범 적용\""
+    },
+    {
+     "source": "서울경제",
+     "lean": "보수",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zS2dnbUtOcnVka2ZjMHRLbXc3NUx3M3U4VUV3MXRPa0kzeHV0T2RId0dJUThxUDhxdFRTY2xVbnBoTF84N25UVUlqd2ltQXlUOWfSAVNBVV95cUxNSXRxVFVmS1VhM05CZDhKMVlNcVRXWUg1ejZBS1JtandlY2wwZ0dKV2JBOHdQSWZBVS0zMF9lQTRlQ0gwbGhxWTVzWkhvWEMxSUhGSQ?oc=5",
+     "title": "‘AI 커닝’ 잡는다…교육부, 내년 수능 모평서 탐지 기술 시범 적용"
+    },
+    {
+     "source": "아주경제",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Xci1Sd2lpVDQ3cmU1cDE5NHc3UG1udVBQWDhUdnBIaHVUbVc3bW1IMFQtRjZfcnlFcGpiQ3BsR29mTHZFcGJrTnFTRVdLemRJZjFDMDJQdEJzd9IBWEFVX3lxTFBKVU5MbERlcG9TajVzU0ZHeXZabjdsam80NGxLQ0hpSTVFTHlCVTJYNmhwR1Bubld3LWFoMVR2OVJiR1dodFlfczZMTzBzMmhSWXc2T1Q5ZEE?oc=5",
+     "title": "교육부, 내년 수능 모평서 AI 커닝 탐지 기술 시범 적용…9월 최종 대책 확정"
     },
     {
      "source": "스마트비즈",
      "lean": "미분류",
      "type": "언론",
      "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YVEZhSmxfTDhJN1JhU0lNUXBCNURGRjFJYVozVzR2UDdpc1ZVNmhBTEw2WmJySXV1c0dLOTJoVU5WdDlfclVXTDlOc0xqQlBHZmYxd0ltUW9wbXFtRUg1SzI1T0VjSmlMbDBqSg?oc=5",
-     "title": "경기도교육청 AI 평가시스템, 계약과 달리 외부 AI 연계···자체 감사"
-    },
-    {
-     "source": "NSP통신",
-     "lean": "미분류",
-     "type": "언론",
-     "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iM3k4bFU2ZVNoZWdOUWdSSTljR3VGbUJTd0dFYjBfUk9GZ1dtMmZvaXRBcHZKS185Y0JaaXc1VmlvZTlGT3NWRldVdHpDaWxpMV9uX3BxQjlLWVlNa1FkRQ?oc=5",
-     "title": "경기도교육청, AI 평가지원시스템 계약 위반 적발…자체 감사 착수"
-    },
-    {
-     "source": "더코리아",
-     "lean": "미분류",
-     "type": "언론",
-     "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwdmNVVnM2V0xwM2ZENjJYWTlkbTM1Nmw0YWlaVUppRVZqUFV3UFRoMlBPMnpFYzNTaVBJVmIyREVweTJmelNDbzJpQQ?oc=5",
-     "title": "경기도교육청, AI 서·논술형 평가지원시스템 외부망 연계 발견 후 조치 완료 > 뉴스"
-    },
-    {
-     "source": "뉴시스",
-     "lean": "중도",
-     "type": "언론",
-     "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vNDlsQ1RQSHVvTW9CS2FPUzk2YmRFNmJVNHgwNG90UXFpLTZsMXZkWVVOeFMwN19mZU9kSTV4MV9JZFZJUkdweG5pVUJBV3JvdXN6SUtsZnV6Z2luelNpSGZJU2lhZGpYRWw0aVhobURpRUhfM1hteNIBeEFVX3lxTE5vNDlsQ1RQSHVvTW9CS2FPUzk2YmRFNmJVNHgwNG90UXFpLTZsMXZkWVVOeFMwN19mZU9kSTV4MV9JZFZJUkdweG5pVUJBV3JvdXN6SUtsZnV6Z2luelNpSGZJU2lhZGpYRWw0aVhobURpRUhfM1hteA?oc=5",
-     "title": "경기교육청, AI 평가시스템 외부 AI 연계 확인"
-    },
-    {
-     "source": "로이슈",
-     "lean": "미분류",
-     "type": "언론",
-     "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qbVM1Q1hBWWFHZXVfcDVCRzVRUUdhb1RCTTF4MHJ1enR2eHRpOUpvai1sa0FoWC04azhYZUJsM2Y0aVNzRkk0b0ttdjJ0UmlEX0FCcG15VU5fdFpjSFlzbEN6YmUtTVg3bFdtc0dmX2ZLeklfWDNneS1n?oc=5",
-     "title": "경기도교육청, AI 서·논술형 평가시스템 31일 운영 종료… 외부 AI 연계 경위 자체 감사"
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1meGhHdEJNdWNTUTl6cVZkNUpVREc4QVRZczl3aWpYVjFreFA3R3U0Uk1uVy1lQjZxZFA5Rkl0X3RKZFNZdWNEdGlWRHlzWHN1X1BraTVNN1Z3Q0Q1clpManRPMlRjU3JzdzdsQQ?oc=5",
+     "title": "교육부 \"2028수능 AI 커닝대책 내년 9월 확정···6·8월 모평 시범 적용\""
     }
    ]
   },
   {
-   "key": "2026-12-19-g38",
+   "key": "2026-12-19-g23",
    "region": "global",
    "field": "교육정책",
-   "title": "Google to pay $1 billion,",
+   "title": "Modesto City Schools and ",
    "summary": [
-    "Google to pay $1 billion, let schools opt out of AI mode in federal settlement",
-    "$1 Billion Google settlement gives schools, parents option to turn off AI search features",
-    "Google agrees to pay $1bn and let schools disable AI features"
+    "Modesto schools, teachers union reach conceptual contract agreement",
+    "Modesto City Schools, teachers union reach conceptual agreement on contract",
+    "Modesto City Schools and teachers union reach tentative deal to avoid strike"
    ],
    "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
    "perspective": null,
    "tags": [],
-   "score": 53.2,
+   "score": 46.3,
    "score_parts": {
-    "확산도": 39.9,
+    "확산도": 33.0,
     "논조 폭": 0.0,
     "지속성": 0,
     "공식성": 0,
     "현장 관련성": 13.3
    },
    "streak_days": 1,
-   "source_count": 6,
+   "source_count": 4,
    "leans": [],
    "official": false,
    "title_only": true,
    "sources": [
     {
-     "source": "KSNV",
+     "source": "ABC10",
      "lean": "미분류",
      "type": "언론",
      "country": "미국",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGdKYlZaWDY2bThvZTJObkRiQ1pEUFRJazk2OGVnWEFWd1pWVjJXbnBfWTBUYVY4Y2ZPcmVTX2JjUk9jZTRKTmMzUzlfUGlYVXdkTUR5dC1hRjhaTWJlMXpWUDJQZGw4THRaOXY5TG95WE1pNlZPUHhHUVl5ZkJVOXg3am4zejdvMDIzdTBGbkV3RHJvcUp4eUZBcTgwNDVZaFdpbGJoMzVpNGl0U2k1M0hhY2dheUZoNFE?oc=5",
-     "title": "$1 Billion Google settlement gives schools, parents option to turn off AI search features"
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaGMxQWtGbks2NDhzdFgtaE1UU240M3JYWF9LWDZaNVViQW1tV3FCYXhjd1V1MDRXU3pvSGJJdTU0aGhpV1dRbEpuVnVHRjd1TTA1V2tISFhGV0wwVVlvMy1ESy1CX1ZtYnl4b2E0YS1lOV9idmVJM0ZtUnVWWklwS0RDSHFUc3JPM2lQalF2dncwZkQ1RUstekZvRFV1WklZTzZ4dFR1VGIwQUZoUE9VcmtIbjh2WmpXZXM3czZhamRyNjlCZFRIZDM5SjhKclJlUFhDSndzdjZLRzVfQm5xMDNFZXR5MjA?oc=5",
+     "title": "Modesto schools, teachers union reach conceptual contract agreement"
     },
     {
-     "source": "The Spokesman-Review",
+     "source": "KCRA",
      "lean": "미분류",
      "type": "언론",
      "country": "미국",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXFxV18zUFVDZ0E3djY4cXBWVUZBcTB4cTBXOGw4SzJyVDVyWTlWZGZQZEJkdEhaRXFDdWhFXzY2VGQ4ZkJRb3FGdVZKWlZaaEZZX1F4TmdCajBVcnN5M3dJcm15aWQ3Z1laald4aG9nSmlac1JjS1pNeXlzTHhHbjhMQmJaOGswWVNSNDA4S1lwcmhzamhLUGs0TXRyZw?oc=5",
-     "title": "Google scraps AI search requirement for schools in $1 billion FTC settlement"
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1ZhY0ZVa1NQNHR1UUhyb0xLSU5aWE5lU3p2aEJoYlVndDYyWE42aUhLQzFBUm5Sa0lCUXozLTg2c0NBaFhpMVJNdVdaMmxwaXZrMGt2eHZINmdqSGdhN2VFWXlabTJwNW5wcl82UXBiM2pWbTlkWENUR2tZc1k2X2xfT3NvVUMzRGU5UXpVbkcyZw?oc=5",
+     "title": "Modesto City Schools and teachers union reach tentative deal to avoid strike"
     },
     {
-     "source": "remio",
-     "lean": "미분류",
-     "type": "언론",
-     "country": "영국",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSzJvRFZjdUJqNlprX25Za25zdVNXVm5xc0taUFhwbGdyVFdmTXRuMnZtRC1nb0lJUWlQN2Rrc1J1RmNfTjhWbHpWOFUxQkplNldyaXJxMnZwOUp3QWQ2S29zd3BQX0h5ZWhDbXRsLTRpa2JKVjBlVkRJSXVUcXo0WmxaRQ?oc=5",
-     "title": "Google AI Search Controls Are Coming to Schools"
-    },
-    {
-     "source": "Tech Times",
+     "source": "CBS News",
      "lean": "미분류",
      "type": "언론",
      "country": "미국",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVFZGSENQeUt0SHhnNWlUcl9VMFdKZzV6TVdOX3pOaHh4VWtYMFk1QThBcVJQcUVBRWdzQ0h4elozRTlBMGhHM2hCM0lfUzEyV0xvZXdHYVpCSGVTNFlUczJfQWdWeTZOWkRPNTQ3ZmhzVUtiWU1VOTJ1MDNjNEZtejFoTHZYMVYybzRhRF9Vd1FpSEpscmtXS2ZRVGpRdnVTdFdMWlJrSTBhVHRCQ0tWVWFmSjJwWm0wOHF4U3RFa3ZzRjA0QnJwLQ?oc=5",
-     "title": "Google to Let Parents and Schools Disable AI Features in Search Under FTC Settlement"
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS2Rlc19STXBscWh4V3Q3VDNvdUFjYWNNZlRWVkV6N1AwVVhKa0dMY05XMEc4bWdqb1ZJSjR5Ul8tUmZQMnRreWx2RWJ1dlBTckIzY0FLVG9id0ZXRHNkU1BMaGtfR0RlUHJyWVBOUVY4amFYbVZ6UWtSSzFHbkRNV2s0ZUExejk2YnBFWWlNYktFRk9uTU43YkhDYU44cFB4d3o5bm14MGxWZkxnTk96LUpQNjJQQQ?oc=5",
+     "title": "Modesto City Schools, teachers union reach conceptual agreement on contract"
     },
     {
-     "source": "National Technology News",
-     "lean": "미분류",
-     "type": "언론",
-     "country": "싱가포르·아시아",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUF1ZkdVYmFocWZHbGVyd2RFa1ZFRDBxQ1JOc2wwOFcxSEpaak52a1BVTElXVGc0eUFVSmVDam9oTklxVDF0ZTNTbjJEYTB4T1ZnelZpcXUtazc4QWxwdi1ELXFPanpFa3o0bl80R3BrQ043Rno5R2h2bDBVajZnRTNXN2p2WkFKb1huTk5kaEpzUXRSWGtvNzNxX2t3dw?oc=5",
-     "title": "Google agrees to pay $1bn and let schools disable AI features"
-    },
-    {
-     "source": "Editor and Publisher",
+     "source": "Modesto Bee",
      "lean": "미분류",
      "type": "언론",
      "country": "미국",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZEJMbFpRaVhKc0dOc1F3QmcydV9XTGh3S0VpVWhvTFNaa2x0bnh5bDNCT1d5aDhvM3R3UF9SaU1zc2NRM1l6cDJSdFFVRGp1eUgzMzl6NnZzMUhENFR4aEVJa01EMG5sRUxPUGxFQTh5N3EtYmJTODRIbS1vMDJsMTNyaVctb0lVR3c3bkRjQ21wQWQ1VHJHSXA5bkNPSlZwY0dvZThNc0NneVRmVDdPczFubl8xaFY5STR3TGlsUmRvdVo3?oc=5",
-     "title": "Google to pay $1 billion, let schools opt out of AI mode in federal settlement"
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GUEpjY1RFczFRdU93ZXhVNFdWdFdvZnNUS0FRaU4tRDZwMnJpLVJKTWE2QzJQR3JueENZZjlfeDVnb3pMQjFXU0ZZQTJOWFpCczJmMTlHTTBYdjdjRXR1RGpsR2RoOTlCSF92VWhKamg4UE3SAXNBVV95cUxNbmZxbVQxLTgxS1lhRG1HeFBXOElzVk1TLU44MFZPSHVieU5DX2tzNS1wOG9qSzZRT25qaXNudnoyV1RqdUYtWmhxbU5YcmJGT1FpeFRlYTVfazJQdXFUMFlnS1lYdmNXQ1BPUkswRUtNbVFN?oc=5",
+     "title": "Modesto City Schools and teachers announce they have reached conceptual agreement"
     }
    ]
   }
@@ -317,14 +308,14 @@
    "field": "교육정책",
    "issues": [
     {
-     "key": "2026-12-19-d52",
+     "key": "2026-12-19-d43",
      "region": "domestic",
      "field": "교육정책",
-     "title": "경기도교육청, 남이섬과 현장체험학습 활성화 업",
+     "title": "경기도교육청, AI 서·논술형 평가시스템 31",
      "summary": [
-      "경기도교육청, 남이섬과 손잡고 학생 체험학습 확대…학교 밖 교육자원 활용",
-      "경기도교육청, 남이섬과 협력해 학생 체험 중심 교육 강화",
-      "경기도교육청, 남이섬과 현장체험학습 활성화 업무협약"
+      "경기도교육청, AI 평가지원시스템 계약 위반 적발…자체 감사 착수",
+      "경기교육청, AI 평가시스템 외부 AI 연계 확인",
+      "경기도교육청, AI 서·논술형 평가지원시스템 외부망 연계 발견 후 조치 완료 > 뉴스"
      ],
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
@@ -347,126 +338,171 @@
      "title_only": true,
      "sources": [
       {
-       "source": "경기평화신문",
+       "source": "위클리오늘",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11QWhQMTVwdnJyVU9iS2ZBTjVvSEQ1YzJGWGFDODFrSnc0MFY2V3JYcFdrREFqeEJVcThXRUJqc2NDQThfX2I1bGVB?oc=5",
-       "title": "경기도교육청, 남이섬과 협력해 학생 체험 중심 교육 강화"
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FTHNhbTdWbmFVRWZONjNJZ2NtMmp4VjdCb3JqNWhmU0FwUXI5SDVJeU9VNmVNV05YTWlmOVBpRlhITDFmbVplMUVad1dWb3lmWTdGOHdodGoybnpmWl9wcXQzU0cwY0hFUVd4NUdR?oc=5",
+       "title": "[위클리오늘] 경기도교육청·경기교총, 근무 여건 교섭 착수"
       },
       {
-       "source": "아주경제",
+       "source": "화성인터넷신문",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfdVl0dFQ5UWlJSlZWcS1vQ1hyY19WTmRWMENaUndmckVYcVBTbFhaRGNkS1R1ek5XcTVZemc3SWNKbkVYU183VzJoZ00zbDZObDV2aktiaE9jd9IBWEFVX3lxTE0zSjJWcHNYS1I3QXJGektoblVwdGF5Y0x0bEFBXzcybkhQWEEwc1ZiWHBFX2NqSVpzb2h4aG02M2N5dGJJUFBMeXQyd0s1bEZicmMtczBtOUw?oc=5",
-       "title": "안민석 교육감, 남이섬과 손잡고 생태·문화예술 체험학습 확대"
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1PbnF5RWxtbWhJLTdObUVOYVBDdzljeXlDUGZHaTVYYXlSbXlLVFI0ZlhuTjZhVXc4SVdnVGQxa2NHQQ?oc=5",
+       "title": "경기도교육청, AI 서·논술형 평가지원시스템 외부망 연계 발견 후 조치 완료"
       },
       {
-       "source": "오늘뉴스",
+       "source": "스마트비즈",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5jSlBtcEpDSkptU1M0QlpQSWxpQ0hORDRXaEJDVER1YUYtSHI3T0JUaVRsbmRKYUFSZGg0aXBCamt2dFEx?oc=5",
-       "title": "경기도교육청·남이섬, 현장체험학습 활성화 협약…생태·문화예술 교육 확대"
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YVEZhSmxfTDhJN1JhU0lNUXBCNURGRjFJYVozVzR2UDdpc1ZVNmhBTEw2WmJySXV1c0dLOTJoVU5WdDlfclVXTDlOc0xqQlBHZmYxd0ltUW9wbXFtRUg1SzI1T0VjSmlMbDBqSg?oc=5",
+       "title": "경기도교육청 AI 평가시스템, 계약과 달리 외부 AI 연계···자체 감사"
       },
       {
-       "source": "더팩트",
+       "source": "NSP통신",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aMU1tb0c2c2FUR3dBRFJqRDBXU2tid3hxYWI4Y0Y3SXlqQ1RrYS1ON0NyaHJUSXZfcmhqV1d6bzJUWEhVaEdLUnJhNGNaX2FDVndZc3g5eXRpVW_SAVZBVV95cUxOa0p0ZVJCbzBDNUFpSlY3Tmg2bERLSXBWUkwtdzdRMkNtc2RrWFNHUGZWdDBNbjQwQlBHY1V6T3BjRVBqYnFaWFZTaGc5d2VrY0s0N3FpUQ?oc=5",
-       "title": "경기도교육청, 남이섬과 현장체험학습 활성화 업무협약"
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iM3k4bFU2ZVNoZWdOUWdSSTljR3VGbUJTd0dFYjBfUk9GZ1dtMmZvaXRBcHZKS185Y0JaaXc1VmlvZTlGT3NWRldVdHpDaWxpMV9uX3BxQjlLWVlNa1FkRQ?oc=5",
+       "title": "경기도교육청, AI 평가지원시스템 계약 위반 적발…자체 감사 착수"
       },
       {
-       "source": "경기신문",
+       "source": "더코리아",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwdmNVVnM2V0xwM2ZENjJYWTlkbTM1Nmw0YWlaVUppRVZqUFV3UFRoMlBPMnpFYzNTaVBJVmIyREVweTJmelNDbzJpQQ?oc=5",
+       "title": "경기도교육청, AI 서·논술형 평가지원시스템 외부망 연계 발견 후 조치 완료 > 뉴스"
+      },
+      {
+       "source": "뉴시스",
        "lean": "중도",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LTzFOX2ZXempCY2J1S1RyX19zVGNodzIzaUlTS1BocklsSXRNRU9yU2xvUGkxUTFLYmtLOW85cWl0MWV2eEFycE9XTXh4N0NLNlA4Nlp1OGdySzZIdjRRdFln?oc=5",
-       "title": "경기도교육청, 남이섬과 손잡고 학생 체험학습 확대…학교 밖 교육자원 활용"
-      },
-      {
-       "source": "내외뉴스통신",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XWktzLXRyTHRrdUo4TDkwMmsxSXl2eThVWUJrby12dGN6UDlEVTJLSjJRTmMyd1cwRmVBdHVaeWpDRGZ0NExOLTJwSUZuQTJnazBVcFNEaEZtSmlqbmFicVZFOHB5cl9zZmZZX9IBcEFVX3lxTE54SUdUdDZWNm01d2dIQkF0WVVra3BkMDA5d2dGSDgtRnBrMklQeDdjSkdfbEgzNEpxcmlyRUlMM1g5dzBsQ3BCMU9Fc21XcGgxWFlKNDlDSmZsTDU2bG8zMWxMaXB0c3ozdkRMeVpOR1k?oc=5",
-       "title": "경기도교육청, 남이섬과 현장체험학습 활성화 업무협약"
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vNDlsQ1RQSHVvTW9CS2FPUzk2YmRFNmJVNHgwNG90UXFpLTZsMXZkWVVOeFMwN19mZU9kSTV4MV9JZFZJUkdweG5pVUJBV3JvdXN6SUtsZnV6Z2luelNpSGZJU2lhZGpYRWw0aVhobURpRUhfM1hteNIBeEFVX3lxTE5vNDlsQ1RQSHVvTW9CS2FPUzk2YmRFNmJVNHgwNG90UXFpLTZsMXZkWVVOeFMwN19mZU9kSTV4MV9JZFZJUkdweG5pVUJBV3JvdXN6SUtsZnV6Z2luelNpSGZJU2lhZGpYRWw0aVhobURpRUhfM1hteA?oc=5",
+       "title": "경기교육청, AI 평가시스템 외부 AI 연계 확인"
       },
       {
        "source": "로이슈",
        "lean": "미분류",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtblM5Q0JPdVo5RTBLX1R1U0RxV3hLZVM0TDd5UDcxa3RHeFc5RklfOXdlMWtwalVRN0dYQUZwTjZjQlI4VjdPMmVTb19SX0hkNTlwQXFxTmczTTNKQUFpUktKbkNzQ3huanIxZmJDdTR3bEt0Q1ItcnB3?oc=5",
-       "title": "경기도교육청, 남이섬 교육자원 정규 교육과정과 연계… 현장체험학습 지원 강화"
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qbVM1Q1hBWWFHZXVfcDVCRzVRUUdhb1RCTTF4MHJ1enR2eHRpOUpvai1sa0FoWC04azhYZUJsM2Y0aVNzRkk0b0ttdjJ0UmlEX0FCcG15VU5fdFpjSFlzbEN6YmUtTVg3bFdtc0dmX2ZLeklfWDNneS1n?oc=5",
+       "title": "경기도교육청, AI 서·논술형 평가시스템 31일 운영 종료… 외부 AI 연계 경위 자체 감사"
       }
      ]
     },
     {
-     "key": "2026-12-19-g17",
+     "key": "2026-12-19-g11",
      "region": "global",
      "field": "교육정책",
-     "title": "Modesto City Schools and ",
+     "title": "Kelly Walsh student wins ",
      "summary": [
-      "Modesto schools, teachers union reach conceptual contract agreement",
-      "Modesto City Schools, teachers union reach conceptual agreement on contract",
-      "Modesto City Schools and teachers union reach tentative deal to avoid strike"
+      "Student’s fundraiser for mental health",
+      "AI adds to concerns about student mental health",
+      "Kelly Walsh student wins award for mental health app 'WYMind'"
      ],
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
      "tags": [],
-     "score": 46.3,
+     "score": 41.7,
      "score_parts": {
-      "확산도": 33.0,
+      "확산도": 28.4,
       "논조 폭": 0.0,
       "지속성": 0,
       "공식성": 0,
       "현장 관련성": 13.3
      },
      "streak_days": 1,
-     "source_count": 4,
+     "source_count": 3,
      "leans": [],
      "official": false,
      "title_only": true,
      "sources": [
       {
-       "source": "ABC10",
+       "source": "Nenagh Guardian",
        "lean": "미분류",
        "type": "언론",
-       "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaGMxQWtGbks2NDhzdFgtaE1UU240M3JYWF9LWDZaNVViQW1tV3FCYXhjd1V1MDRXU3pvSGJJdTU0aGhpV1dRbEpuVnVHRjd1TTA1V2tISFhGV0wwVVlvMy1ESy1CX1ZtYnl4b2E0YS1lOV9idmVJM0ZtUnVWWklwS0RDSHFUc3JPM2lQalF2dncwZkQ1RUstekZvRFV1WklZTzZ4dFR1VGIwQUZoUE9VcmtIbjh2WmpXZXM3czZhamRyNjlCZFRIZDM5SjhKclJlUFhDSndzdjZLRzVfQm5xMDNFZXR5MjA?oc=5",
-       "title": "Modesto schools, teachers union reach conceptual contract agreement"
+       "country": "영국",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUFdVSVJyRTRWWkt1TnA0UnBoWU8zUGZDMjEwa2dMdmJEd1RpMmFTWGpLZENjMGRYYWlVRmlyT3EyTmVXVEFDS3VmWjE0UkNmc3NnZnRPczY0MWEyb1d5V0pZSjNrVS1jWEpCRjlYN3pyc1BvQXdaY2xCXzd6SlhPWjZ1VFdZZw?oc=5",
+       "title": "Student’s fundraiser for mental health"
       },
       {
-       "source": "KCRA",
+       "source": "Taipei Times",
        "lean": "미분류",
        "type": "언론",
        "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY1ZhY0ZVa1NQNHR1UUhyb0xLSU5aWE5lU3p2aEJoYlVndDYyWE42aUhLQzFBUm5Sa0lCUXozLTg2c0NBaFhpMVJNdVdaMmxwaXZrMGt2eHZINmdqSGdhN2VFWXlabTJwNW5wcl82UXBiM2pWbTlkWENUR2tZc1k2X2xfT3NvVUMzRGU5UXpVbkcyZw?oc=5",
-       "title": "Modesto City Schools and teachers union reach tentative deal to avoid strike"
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WNk82WjBWZzR0Y3IycGU5bHZyYnRsM3hOcXVSVzAwVGllLThjQ29GS1o3QTVydnBfZkRHTmFmaHhCck5oQnZ4TUc1N2RMQS1HUW5kWkhWUFR1aUFRLTViTWVJQURfcXlmbjhXVG9mTlpBdV9lR1lj?oc=5",
+       "title": "AI adds to concerns about student mental health"
       },
       {
-       "source": "CBS News",
+       "source": "Your Wyoming Link",
        "lean": "미분류",
        "type": "언론",
        "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS2Rlc19STXBscWh4V3Q3VDNvdUFjYWNNZlRWVkV6N1AwVVhKa0dMY05XMEc4bWdqb1ZJSjR5Ul8tUmZQMnRreWx2RWJ1dlBTckIzY0FLVG9id0ZXRHNkU1BMaGtfR0RlUHJyWVBOUVY4amFYbVZ6UWtSSzFHbkRNV2s0ZUExejk2YnBFWWlNYktFRk9uTU43YkhDYU44cFB4d3o5bm14MGxWZkxnTk96LUpQNjJQQQ?oc=5",
-       "title": "Modesto City Schools, teachers union reach conceptual agreement on contract"
-      },
-      {
-       "source": "NewsBreak: Local News & Alerts",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUkN5Mk53YzFXYV80RmdXYVJaQXd2YmJUYUFxNTRicVQ2VHNaMlFfd1VxT1AxbHBocmJMYVBvNVFueU1XV0YtRWlta1JaMjNHU2RZS1ZtWVBORUlPTC0yNTN6bEZ0aXdiYjVIVFBnbFZWNWp1eWVLTTZxRWY3YVNHdDBQck1yRFpuMTY4eS13ODlDMlFXUWcwTmtRZmhxdEwxN3RtVXl4RjBicnc1RXRselpLUkpNeXdEWlJZTkg4SjdQS1BwRWZQNkFXejBEbXh1cTVfSm9XUTJTTTFWamc?oc=5",
-       "title": "Modesto City Schools and teachers announce they have reached conceptual agreement"
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX2ROMlJrODk2bEY0aUd5cWlWcl93cVM2eGc2S1Iyd0RROWJuSDFnSUJ6QWFpOHhveE1GN214MEJ0ZVV4bTFSaUxwMU9jZ3hrd1JfeHdHTjFTWDA5ZDVGcFlkQ1VYTkJ6Yy1mcEZlbHF6QVBFT2lWbXVRQVRsRTVJOFNnOE44X25qazBCcE9aYWlPX3dPZWZCUjItWmlXOG0yNjRyWko0STdXdnhReEVDMlg3TTBHLVRYMTVjaklPWVQ2Qmo0NlhLVGg3RWlDblZuM2RPblBOcnlsWnNPcUFSOXZnZGdZU0E?oc=5",
+       "title": "Kelly Walsh student wins award for mental health app 'WYMind'"
       }
      ]
     },
     {
-     "key": "2026-12-19-g128",
+     "key": "2026-12-19-g102",
+     "region": "global",
+     "field": "교육정책",
+     "title": "Google to Let Parents and",
+     "summary": [
+      "$1 Billion Google settlement gives schools, parents option to turn off AI search features",
+      "Google to Let Parents and Schools Disable AI Features in Search Under FTC Settlement",
+      "Google scraps AI search requirement for schools in $1 billion FTC settlement"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "KSNV",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGdKYlZaWDY2bThvZTJObkRiQ1pEUFRJazk2OGVnWEFWd1pWVjJXbnBfWTBUYVY4Y2ZPcmVTX2JjUk9jZTRKTmMzUzlfUGlYVXdkTUR5dC1hRjhaTWJlMXpWUDJQZGw4THRaOXY5TG95WE1pNlZPUHhHUVl5ZkJVOXg3am4zejdvMDIzdTBGbkV3RHJvcUp4eUZBcTgwNDVZaFdpbGJoMzVpNGl0U2k1M0hhY2dheUZoNFE?oc=5",
+       "title": "$1 Billion Google settlement gives schools, parents option to turn off AI search features"
+      },
+      {
+       "source": "The Spokesman-Review",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXFxV18zUFVDZ0E3djY4cXBWVUZBcTB4cTBXOGw4SzJyVDVyWTlWZGZQZEJkdEhaRXFDdWhFXzY2VGQ4ZkJRb3FGdVZKWlZaaEZZX1F4TmdCajBVcnN5M3dJcm15aWQ3Z1laald4aG9nSmlac1JjS1pNeXlzTHhHbjhMQmJaOGswWVNSNDA4S1lwcmhzamhLUGs0TXRyZw?oc=5",
+       "title": "Google scraps AI search requirement for schools in $1 billion FTC settlement"
+      },
+      {
+       "source": "Tech Times",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVFZGSENQeUt0SHhnNWlUcl9VMFdKZzV6TVdOX3pOaHh4VWtYMFk1QThBcVJQcUVBRWdzQ0h4elozRTlBMGhHM2hCM0lfUzEyV0xvZXdHYVpCSGVTNFlUczJfQWdWeTZOWkRPNTQ3ZmhzVUtiWU1VOTJ1MDNjNEZtejFoTHZYMVYybzRhRF9Vd1FpSEpscmtXS2ZRVGpRdnVTdFdMWlJrSTBhVHRCQ0tWVWFmSjJwWm0wOHF4U3RFa3ZzRjA0QnJwLQ?oc=5",
+       "title": "Google to Let Parents and Schools Disable AI Features in Search Under FTC Settlement"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-19-g126",
      "region": "global",
      "field": "교육정책",
      "title": "Kanawha County weighs clo",
@@ -517,50 +553,6 @@
        "title": "Kanawha County weighs closing six elementaries as special education transition plans form"
       }
      ]
-    },
-    {
-     "key": "2026-12-19-g09",
-     "region": "global",
-     "field": "교육정책",
-     "title": "Kelly Walsh student wins ",
-     "summary": [
-      "AI adds to concerns about student mental health",
-      "Kelly Walsh student wins award for mental health app 'WYMind'"
-     ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 35.8,
-     "score_parts": {
-      "확산도": 22.5,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 2,
-     "leans": [],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "Taipei Times",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WNk82WjBWZzR0Y3IycGU5bHZyYnRsM3hOcXVSVzAwVGllLThjQ29GS1o3QTVydnBfZkRHTmFmaHhCck5oQnZ4TUc1N2RMQS1HUW5kWkhWUFR1aUFRLTViTWVJQURfcXlmbjhXVG9mTlpBdV9lR1lj?oc=5",
-       "title": "AI adds to concerns about student mental health"
-      },
-      {
-       "source": "Your Wyoming Link",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX2ROMlJrODk2bEY0aUd5cWlWcl93cVM2eGc2S1Iyd0RROWJuSDFnSUJ6QWFpOHhveE1GN214MEJ0ZVV4bTFSaUxwMU9jZ3hrd1JfeHdHTjFTWDA5ZDVGcFlkQ1VYTkJ6Yy1mcEZlbHF6QVBFT2lWbXVRQVRsRTVJOFNnOE44X25qazBCcE9aYWlPX3dPZWZCUjItWmlXOG0yNjRyWko0STdXdnhReEVDMlg3TTBHLVRYMTVjaklPWVQ2Qmo0NlhLVGg3RWlDblZuM2RPblBOcnlsWnNPcUFSOXZnZGdZU0E?oc=5",
-       "title": "Kelly Walsh student wins award for mental health app 'WYMind'"
-      }
-     ]
     }
    ]
   },
@@ -568,7 +560,7 @@
    "field": "AI·에듀테크",
    "issues": [
     {
-     "key": "2026-12-19-d63",
+     "key": "2026-12-19-d64",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "서울시·홍천군 교육격차 해소 협약 체결…서울런",
@@ -639,7 +631,7 @@
      ]
     },
     {
-     "key": "2026-12-19-d110",
+     "key": "2026-12-19-d109",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "최은옥, 수능 서·논술형 도입 신중론…“사교육",
@@ -686,7 +678,7 @@
      ]
     },
     {
-     "key": "2026-12-19-d14",
+     "key": "2026-12-19-d15",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "교육장과 함께하는 특수교육 학부모 타운홀 미팅",
@@ -813,7 +805,7 @@
    "field": "사회정서·청소년",
    "issues": [
     {
-     "key": "2026-12-19-d103",
+     "key": "2026-12-19-d102",
      "region": "domestic",
      "field": "사회정서·청소년",
      "title": "한국원자력의학원, 청소년 뇌 발달·정신건강 주",
@@ -892,7 +884,7 @@
      ]
     },
     {
-     "key": "2026-12-19-d138",
+     "key": "2026-12-19-d137",
      "region": "domestic",
      "field": "사회정서·청소년",
      "title": "평창군정신건강복지센터, 청소년 생명사랑 또래지",
@@ -932,7 +924,7 @@
    "field": "특수교육·포용",
    "issues": [
     {
-     "key": "2026-12-19-d134",
+     "key": "2026-12-19-d133",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "‘드림 온! 콘서트’ 무대 위 스타들이 학생들",
@@ -967,7 +959,7 @@
      ]
     },
     {
-     "key": "2026-12-19-d139",
+     "key": "2026-12-19-d138",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "중학생들이 이천 의료 사각지대 파고들었다… 양",
@@ -1002,7 +994,7 @@
      ]
     },
     {
-     "key": "2026-12-19-d144",
+     "key": "2026-12-19-d142",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "AI로 장애 학생 배움 넓힌다…제주 특수교사 ",
@@ -1037,7 +1029,7 @@
      ]
     },
     {
-     "key": "2026-12-19-d147",
+     "key": "2026-12-19-d144",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "서울대, ‘조희대 탄핵 규탄’ 학생총회 초읽기",
@@ -1079,12 +1071,12 @@
    "field": "사회·복지",
    "issues": [
     {
-     "key": "2026-12-19-d156",
+     "key": "2026-12-19-d154",
      "region": "domestic",
      "field": "사회·복지",
-     "title": "한국의 센서스 100년 기념, 통계청-한국인구",
+     "title": "주형환 부위원장, 여의도순복음 이영훈 목사에 ",
      "summary": [
-      "한국의 센서스 100년 기념, 통계청-한국인구학회 학술대회 공동 개최"
+      "주형환 부위원장, 여의도순복음 이영훈 목사에 감사패 전달 … 저출생 대응 공로 인정"
      ],
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
@@ -1110,8 +1102,8 @@
        "lean": "중도",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE40QmxPZFVJTXg2RWp0Ymwyb2dWNTd4SmNMRTh0MHJHdmlNMy1GM1BJdDhNbVJJajRoeGMzZlppeVFic2NaTzhQNkw0LTlYSWF3WTZrNmQyWjRnRlBtM2U5ei1PNGJSYThiNzgwajMwdHNuRGZiQ0djV0czbw?oc=5",
-       "title": "한국의 센서스 100년 기념, 통계청-한국인구학회 학술대회 공동 개최"
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LZjBEVnhqcVdRTzFlaHJTWGdaV3JwSk5iRU11N1JMXzM2TTRCTFFvbHBLNGZKa0UtU0hpcV93NkcyRVZDcnJNUlo1eWx2R0xxUWFPcEZfS29ESVdDSjBMTWtHUGM1Rk10WFBwRFJBUFNTRUFHWUFDak9Qbw?oc=5",
+       "title": "주형환 부위원장, 여의도순복음 이영훈 목사에 감사패 전달 … 저출생 대응 공로 인정"
       }
      ]
     }
@@ -1120,19 +1112,25 @@
  ],
  "topics": [
   {
-   "key": "2026-12-19-d20",
+   "key": "2026-12-19-d21",
    "label": "안민석 경기도교육감, 교육공무직과 소통의 벽 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d42",
+   "key": "2026-12-19-d90",
+   "label": "교육부 \"수능 AI 부정행위 대책 내년 6·8",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d43",
    "label": "경기도교육청, AI 서·논술형 평가시스템 31",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d52",
+   "key": "2026-12-19-d53",
    "label": "경기도교육청, 남이섬과 현장체험학습 활성화 업",
    "region": "domestic",
    "streak_days": 1
@@ -1144,97 +1142,91 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d92",
-   "label": "교육부 \"수능 AI 부정행위 대책 내년 6·8",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d107",
+   "key": "2026-12-19-d106",
    "label": "“지역교육 협력 강화”...경기도교육청, 전국",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d21",
-   "label": "경기도교육청, 학교 현장 우수 사례 공유로 R",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d97",
-   "label": "세종시교육청, 국제교사 콘퍼런스 개최",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d12",
-   "label": "교육부 “수능 ’AI 커닝’ 방지 대책 내년 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d51",
-   "label": "경기도교육청, ‘2026 경기 유보통합 성과와",
+   "key": "2026-12-19-d91",
+   "label": "세종시교육청, 2026 국제교사 콘퍼런스 성료",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-19-d13",
-   "label": "경남교육청, 2026년 정책 성과와 우수 사례",
+   "label": "교육부 “수능 ’AI 커닝’ 방지 대책 내년 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-g38",
-   "label": "Google to pay $1 billion,",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d63",
-   "label": "서울시·홍천군 교육격차 해소 협약 체결…서울런",
+   "key": "2026-12-19-d22",
+   "label": "경기도교육청, 학교 현장 우수 사례 공유로 R",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d09",
-   "label": "제주대 한 연구실서 GKS 교육부장관상 2명 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d88",
-   "label": "상명대 유재필 교수, 교육부장관상 수상…지역 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d89",
-   "label": "[경기교육 24시] 경기교육청-경기교총, 교섭",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d110",
-   "label": "최은옥, 수능 서·논술형 도입 신중론…“사교육",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d111",
-   "label": "최은옥 교육부 장관 직무대행 “올 한 해 지역",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d171",
-   "label": "교육부, 내년 수능 모평서 AI 커닝 탐지 기",
+   "key": "2026-12-19-d52",
+   "label": "경기도교육청, ‘2026 경기 유보통합 성과와",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-19-d14",
+   "label": "경남교육청, 2026년 정책 성과와 우수 사례",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d64",
+   "label": "서울시·홍천군 교육격차 해소 협약 체결…서울런",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d11",
+   "label": "제주대 한 연구실서 GKS 교육부장관상 2명 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d86",
+   "label": "상명대 유재필 교수, 교육부장관상 수상…지역 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d87",
+   "label": "[경기교육 24시] 경기교육청-경기교총, 교섭",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d92",
+   "label": "가천대, 교육부 ‘학술연구 우수성과 50선’에",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d93",
+   "label": "인구전략위·경기도교육청 첫 협약…다자녀 지원과",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d109",
+   "label": "최은옥, 수능 서·논술형 도입 신중론…“사교육",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d110",
+   "label": "최은옥 교육부 장관 직무대행 “올 한 해 지역",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d15",
    "label": "교육장과 함께하는 특수교육 학부모 타운홀 미팅",
    "region": "domestic",
    "streak_days": 1
@@ -1246,15 +1238,9 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-g17",
+   "key": "2026-12-19-g23",
    "label": "Modesto City Schools and ",
    "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d11",
-   "label": "[뉴스워커_서울경제진흥원] 청년 장애인 AI ",
-   "region": "domestic",
    "streak_days": 1
   },
   {
@@ -1264,25 +1250,31 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d40",
-   "label": "내년 정시 경쟁률 모든 대학 동시 발표…부정행",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d90",
+   "key": "2026-12-19-d88",
    "label": "KT, 국가유공자 어르신 대상 보이스피싱 예방",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-g128",
+   "key": "2026-12-19-g11",
+   "label": "Kelly Walsh student wins ",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-g102",
+   "label": "Google to Let Parents and",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-g126",
    "label": "Kanawha County weighs clo",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d10",
+   "key": "2026-12-19-d12",
    "label": "도안초, 제27회 아름다운학교대상 교육과정 부",
    "region": "domestic",
    "streak_days": 1
@@ -1294,43 +1286,43 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d39",
+   "key": "2026-12-19-d40",
    "label": "‘수능의 창시자’ 박도순 고려대 명예교수, A",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d41",
+   "key": "2026-12-19-d42",
    "label": "경기도교육청, 교육정보화 사업 개선 ‘속도’",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d44",
+   "key": "2026-12-19-d45",
    "label": "경기도의회 더불어민주당 경기도교육청 본예산 편",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d45",
+   "key": "2026-12-19-d46",
    "label": "경기교육행정포럼, 학교 행정업무 경감과 AI ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d49",
+   "key": "2026-12-19-d50",
    "label": "내년 수능 AI 대책 9월 확정... 교육부 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d60",
+   "key": "2026-12-19-d61",
    "label": "나미나라공화국 남이섬, 경기도교육청과 교육협력",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d61",
+   "key": "2026-12-19-d62",
    "label": "안민석 경기도교육감, 남이섬과 교육협력…“교실",
    "region": "domestic",
    "streak_days": 1
@@ -1348,182 +1340,182 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d81",
-   "label": "가천대 연구성과 3건, 교육부 ‘2026년 학",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d95",
+   "key": "2026-12-19-d96",
    "label": "저출생 해법, 교육 현장에서 찾는다…경기도교육",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d108",
+   "key": "2026-12-19-d107",
    "label": "교육부, 수시 접속 장애 재발 방지책 다음 주",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d112",
+   "key": "2026-12-19-d111",
    "label": "최은옥 교육부 장관 대행 “서·논술형만이 답 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d120",
+   "key": "2026-12-19-d119",
    "label": "교육부 교권보호담당과 신설 추진…교총, ‘컨트",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d123",
+   "key": "2026-12-19-d122",
    "label": "인구위, 경기도교육청과 손잡고 인구정책 협력의",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d124",
+   "key": "2026-12-19-d123",
    "label": "대학 개인정보 유출 또 늘었다…1년 전 교육부",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d140",
-   "label": "인구전략위, 경기도교육청과 인구구조 변화 공동",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d143",
+   "key": "2026-12-19-d141",
    "label": "교육부, '교육분야 AI 윤리원칙(2026)'",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d152",
+   "key": "2026-12-19-d150",
    "label": "순천시, 국립의대 부지 연말까지 교육부로 소유",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d07",
+   "key": "2026-12-19-d09",
    "label": "대한농구협회, 초등학교 3x3 농구 교육 프로",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d24",
+   "key": "2026-12-19-d25",
    "label": "영등포 초등학교 앞에서 시내버스 가드레일 충돌",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d38",
+   "key": "2026-12-19-d37",
+   "label": "서울경제진흥원·한국장애인고용공단, 청년 장애인",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d39",
    "label": "합덕여중, ‘학년말 학교폭력 예방 주간’ 운영",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d53",
+   "key": "2026-12-19-d54",
    "label": "구리남양주교육지원청, 특수교육 학부모와 소통 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d54",
+   "key": "2026-12-19-d55",
    "label": "담양고, 5년 만에 서울대 합격생 배출",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d80",
+   "key": "2026-12-19-d79",
    "label": "서울시 교육지원 사업 '서울런' 홍천까지 확대",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d83",
+   "key": "2026-12-19-d81",
    "label": "오세현 아산시장 “청년이 선택하는 제2의 실리",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d101",
+   "key": "2026-12-19-d100",
    "label": "완주 마을 강사들, 생성형 AI로 교육 역량 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d103",
+   "key": "2026-12-19-d102",
    "label": "한국원자력의학원, 청소년 뇌 발달·정신건강 주",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d115",
+   "key": "2026-12-19-d114",
    "label": "소아청소년 비만 관리 ‘제각각’…학교·보건소·",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d116",
+   "key": "2026-12-19-d115",
    "label": "천안교육지원청, 초·중학교 연계 학교폭력 예방",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d145",
+   "key": "2026-12-19-d143",
    "label": "남양주시, 청소년 스마트폰 과의존 예방 정책 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-g09",
-   "label": "Kelly Walsh student wins ",
+   "key": "2026-12-19-g25",
+   "label": "Teachers enter dispute at",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-g22",
+   "key": "2026-12-19-g26",
    "label": "Special Education Teacher",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-g36",
+   "key": "2026-12-19-g40",
    "label": "Seven Teachers Honored Wi",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-g43",
+   "key": "2026-12-19-g47",
    "label": "Why did the Westonbirt Sc",
    "region": "global",
    "streak_days": 1
   },
   {
    "key": "2026-12-19-g81",
-   "label": "Central Huron Secondary S",
+   "label": "Google Search will soon a",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-g104",
-   "label": "Education Secretary defen",
+   "key": "2026-12-19-g112",
+   "label": "Burnham Smartphone Plan: ",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-g114",
-   "label": "Burnham's smartphone plan",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-g121",
+   "key": "2026-12-19-g119",
    "label": "IIT Bombay steps up menta",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-g140",
+   "label": "Special Education Teacher",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-g141",
+   "label": "Gov. Healey signs law res",
    "region": "global",
    "streak_days": 1
   },
@@ -1541,61 +1533,61 @@
   },
   {
    "key": "2026-12-19-d02",
-   "label": "포천시, 2026년 적극행정·규제개혁 역량강화",
+   "label": "법무부 소속 청년들이 응에안 지역의 학교 폭력",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-19-d03",
-   "label": "세인트루이스 초등학교 대형 송풍기서 9세 여학",
+   "label": "포천시, 2026년 적극행정·규제개혁 역량강화",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-19-d04",
-   "label": "버넥트, 경북교육청에 '로봇·AI·XR 융합'",
+   "label": "세인트루이스 초등학교 대형 송풍기서 9세 여학",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-19-d05",
-   "label": "경기고, 2027학년도 수능 만점자 배출…서울",
+   "label": "버넥트, 경북교육청에 '로봇·AI·XR 융합'",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-19-d06",
-   "label": "기성초등학교, 아름다운학교대상 공모전 ‘대회장",
+   "label": "방배ART유스센터, 청소년 시선으로 학교폭력을",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d07",
+   "label": "경기고, 2027학년도 수능 만점자 배출…서울",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-19-d08",
+   "label": "기성초등학교, 아름다운학교대상 공모전 ‘대회장",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-19-d10",
    "label": "봉화교육지원청, 학생 수 감소 대응 사전 설명",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d15",
+   "key": "2026-12-19-d16",
    "label": "AI 시대 ‘생각하는 힘’ 함께 논의… 인천·",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-19-d16",
-   "label": "산책 중 차량에 치여 숨진 초등학교 교장...",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
    "key": "2026-12-19-d17",
-   "label": "NEWS > 상세",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-19-d18",
-   "label": "화북초, 총동창회로부터 학교발전기금 500만원",
+   "label": "산책 중 차량에 치여 숨진 초등학교 교장...",
    "region": "domestic",
    "streak_days": 1
   }
