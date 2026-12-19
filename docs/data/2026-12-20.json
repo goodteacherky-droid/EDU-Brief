@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T04:03+09:00",
+ "generated_at": "2026-12-20T04:15+09:00",
  "replayed_at": null,
  "mode": "partial",
  "site": {
@@ -10,24 +10,24 @@
  "overview": [],
  "stats": {
   "articles": 420,
-  "sources": 285,
-  "issues": 361,
+  "sources": 282,
+  "issues": 362,
   "domestic": 260,
   "global": 160,
   "by_lean": {
-   "미분류": 258,
-   "중도": 18,
+   "미분류": 256,
+   "중도": 17,
    "보수": 6,
    "진보": 2,
    "해당없음": 1
   },
   "by_type": {
-   "언론": 277,
+   "언론": 274,
    "교육전문지": 7,
    "연구·국제기구": 1
   },
   "by_country": {
-   "한국": 44,
+   "한국": 43,
    "미국": 7,
    "싱가포르·아시아": 2
   }
@@ -40,16 +40,24 @@
   {
    "source": "The Guardian",
    "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/society/rss"
+  },
+  {
+   "source": "구글 뉴스 'smartphone ban schools' (싱가포르·아시아)",
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=smartphone+ban+schools+when%3A2d&hl=en"
+  },
+  {
+   "source": "구글 뉴스 'OECD education' (싱가포르·아시아)",
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OECD+education+when%3A2d&hl=en-SG&gl=S"
   }
  ],
  "llm_errors": [
-  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc3ydNwyaBZk8RMcvZd, path: /v1/messages, type: authentication_error)",
-  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8YkYjkg2YHGQ4UFkT, path: /v1/messages, type: authentication_error)",
-  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8ZNG27wUdUNYmMBEu, path: /v1/messages, type: authentication_error)",
-  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8Zi73tT9BecK4mWM5, path: /v1/messages, type: authentication_error)",
-  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8a3w8y6sADUZveDLL, path: /v1/messages, type: authentication_error)",
-  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8aNnMcdg1QzCB93EC, path: /v1/messages, type: authentication_error)",
-  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBcD7syvSvw9ra9SerbH, path: /v1/messages, type: authentication_error)"
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBcxSA1yApQ2ehV4qt9k, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBd31ByjRgF3SxpMrfVT, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBd31jiurENrYU3hKY91, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBd329H5xjZkVtwCDbgg, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBd32ZL24Zo9ZEg3b34u, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBd32xtBXQ3QaFudmX2J, path: /v1/messages, type: authentication_error)",
+  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBd7aFvgGELuKQUz82S5, path: /v1/messages, type: authentication_error)"
  ],
  "top": [
   {
@@ -217,7 +225,7 @@
    ]
   },
   {
-   "key": "2026-12-20-g114",
+   "key": "2026-12-20-g115",
    "region": "global",
    "field": "교육정책",
    "title": "Ferguson says no to feder",
@@ -339,7 +347,51 @@
      ]
     },
     {
-     "key": "2026-12-20-g24",
+     "key": "2026-12-20-g08",
+     "region": "global",
+     "field": "교육정책",
+     "title": "Elementary school teacher",
+     "summary": [
+      "Elementary school teacher defends \"messy, wasteful\" bouncing apple trend",
+      "Elementary school teacher defends “messy, wasteful” bouncing apple trend"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Upworthy",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUl9NNGRnaHc2c2tUQ2dQOUN1VmlfZUhIU1k5SFFFOXFaUGZJbEVuVWdzek85N0pjTFlMVGgwTkZJZjhYZXAyVnFVdVJNcnlDYV9rcjZJZmJPdURveXg4SjJuY3U1eVY5RUFHZmlCQkdCMDRLZjRlbTducy1jSDFEUl9xa0xtX1FkcW9WSnVKeU9Yd2loaUZEZFhJOA?oc=5",
+       "title": "Elementary school teacher defends \"messy, wasteful\" bouncing apple trend"
+      },
+      {
+       "source": "Yahoo News Singapore",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "싱가포르·아시아",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdzFIT1YxeTZFX0lOQkRweW83eEd1UXlkMERKT2Rhb0pQNFpwNW9uS2UtbGdrdHd5QTR2dE5pOXkxbDh5bTBiZTU1VnExYVNKVFlvNUJqX255Z0NxM1dxMVpWV1FMb3RVUkZMVVVtZXpnNml4R3AyS2VmZFBZUDdRdDFCTjd4Yzg?oc=5",
+       "title": "Elementary school teacher defends “messy, wasteful” bouncing apple trend"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-g26",
      "region": "global",
      "field": "교육정책",
      "title": "KP Bans Sale of Soft Drin",
@@ -383,7 +435,7 @@
      ]
     },
     {
-     "key": "2026-12-20-g40",
+     "key": "2026-12-20-g42",
      "region": "global",
      "field": "교육정책",
      "title": "Board joins fight for fed",
@@ -423,49 +475,6 @@
        "country": "미국",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa0ZLR18yekdNNGFzOGQ2aWRNTi16bU5oRng1NFVfYjdqRmFERnlwNXFQWDFKQVZGNkw3NlZSYkxNRmFQc3Nxa2x3dm82ZjNtYnlTNzhWN3c5eG1tQXRiNXNEdHNPMkQ0dXVNSDNfS180SVFBOE1zVlEzMW15SFdIcm53dmRMU1NSWU5POWE2eTM5blY5MFdpRnZiMVc?oc=5",
        "title": "Board joins fight for federal funding of special education"
-      }
-     ]
-    },
-    {
-     "key": "2026-12-20-g41",
-     "region": "global",
-     "field": "교육정책",
-     "title": "Letter: Big Government hu",
-     "summary": [
-      "Letter: Big Government hurts more than it helps"
-     ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 35.8,
-     "score_parts": {
-      "확산도": 22.5,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 2,
-     "leans": [],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "Rocky Mount Telegram",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcllYOFVVMUlLZE9oZ28wdDJwSi1uajdCWUROVm5ab1JLeDhTdlRHZzVoa2x6X1hHQUIxQkVtTktNM2pqeF9oZk4zTHI0bjg4MnNxbEh2VlJjcnV6SzNobTlYdlJndy1Wemt6UmM2TGp3WFhOa0hWQloyMmpuN2xzM3dXaXktZHVTU25OaTVUVHRrelN1MFV5M2MzbWR1d2docVhhTWFwdGo2N2QzLS1VbVdYY3NqTGZPQlpBejBRM1B4MFdvQXJlU0lNWnVrVG43YzBHaWFRWVNLS1VVbTY4Tw?oc=5",
-       "title": "Letter: Big Government hurts more than it helps"
-      },
-      {
-       "source": "reflector.com",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "싱가포르·아시아",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUXZBM3dPM1JRc2lubDluUm1YRjJ3NzdBVVM5eC1LTXNhQm0yWG5SVl9rWXZrWHYzTXlrdGRXTjhLTEhlMzR6ODd2TzBRV1VrTjJfQ2NGUlYzb0pJY0l2cXVnRmpueUVXbnJpRlEzY1h2N1h0VEgxUzQ0a3JmYU56ckRZVGhIX255N1RvdlRqYTdJRUk0WUtzZ3oxdjRkRmdIaWlxQjNnMTJBTzJUYlFXT2V5ZVdKcXl1eUVMSUFXMFNiZmNJck53a21zOA?oc=5",
-       "title": "Letter: Big Government hurts more than it helps"
       }
      ]
     }
@@ -569,7 +578,7 @@
    "field": "AI·에듀테크",
    "issues": [
     {
-     "key": "2026-12-20-d52",
+     "key": "2026-12-20-d51",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "안민석 경기교육감 \"교육공무직원 처우 개선, ",
@@ -610,58 +619,6 @@
        "country": "한국",
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSRUhEeHQySkxRY2ZqUjN1TkVhcmZvRVYxR2pIbUJsS19nUjZqTzE1OVcwa18tQlZ0bXQxT2dMam9EWkRIdFVRb0VXb0h4S1JvdUhpYTBZY3ZqYVZCS29rWXVxY2p0WXBJQVE?oc=5",
        "title": "안민석 경기교육감 \"교육공무직원 처우 개선, 신속히 추진\""
-      }
-     ]
-    },
-    {
-     "key": "2026-12-20-d53",
-     "region": "domestic",
-     "field": "AI·에듀테크",
-     "title": "천안교육지원청, '2026 장애학생 인권지원단",
-     "summary": [
-      "\"작은 목소리와 변화에 귀 기울여 인권 사각지대 없앤다\"… 천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최",
-      "천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최"
-     ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 41.7,
-     "score_parts": {
-      "확산도": 28.4,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 3,
-     "leans": [],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "뉴스티앤티",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CRkF2dkV0ZDB6OE9ZX2d5bk9BekNfT2o1NlZ1Z3N4anlNclNYemZGX1F1eDVVSloyNzM4ZVJ4S3F0cDl6Qmw2UzMyWWVhNVNBZHoxMVZCWnZtWjdBa3ZlSDBSOEZHZFh0OEE?oc=5",
-       "title": "천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최"
-      },
-      {
-       "source": "CTN",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ka21qLTlMN1RQdVVDcG5pYjFFSWxJMzJlUEwtcHdGOEo5WFhvWEduSUhYR1ZWTElsNWNGRkdHaGpOZVA3VEoxUmRYc3hvT3BP?oc=5",
-       "title": "\"작은 목소리와 변화에 귀 기울여 인권 사각지대 없앤다\"… 천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최"
-      },
-      {
-       "source": "중도일보",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zSTlhcnJBWWNubEVJclBZem9yLVY0dmQzdnlqbjg4YUs1ZFdzMWJ4ektGXzFtYW83QTVfeXJTWUVGN0R0empOX2FLcURqSlBXdjNmaTBPZ2c1dEdiaW5QVXNkRDJDZTVQUmpoYQ?oc=5",
-       "title": "천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최"
       }
      ]
     },
@@ -753,6 +710,50 @@
        "country": "한국",
        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkZDFhMGxHRC1XWllQRC1EUTZEeFowelV4LUdNRzlRMU9IVk5SYXdEczlsTHhXcXRxZEVOazNReW9OQlVCc0pNM3hDUTBmc0JfZmZ0Y0N4bzZad9IBWEFVX3lxTE1hRjluRVc5Q2gzSklZU3hhQjZoUW1sTEktemJWcC1tSHRKWE4xX0pWbzV4cWt5SHpFcmhoWDRicHdWODJxVUg5VVItd0R6alRreVhXZG8ydU0?oc=5",
        "title": "안민석 교육공무직원도 경기교육 가족...교육공무직원 목소리 듣고 상생의 노사협력 모색"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d07",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "구미에 ‘교육실습 대용부설초’ 1개교 추가지정",
+     "summary": [
+      "구미에 ‘교육실습 대용부설초’ 1개교 추가지정 추진",
+      "경북교육청, 구미에 '교육실습 대용부설초' 1개교 추가 지정 추진"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "메트로신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zX09hVGJPOXdzVko4TU1aUUFjMU0wSnNIaUx1bkVMOER5NmxNRTdheW83aGxyZHF3b1dQbDdiX2txNWFGX3RULWg0X2JteUJGc0h5Vm9TaFFPX1pUYUw3Sw?oc=5",
+       "title": "경북교육청, 구미에 '교육실습 대용부설초' 1개교 추가 지정 추진"
+      },
+      {
+       "source": "경북구미신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VWmhIUHEtOGY2NzdPbHlBT3Rza1VHNUtFVlBwcjhKYjAxbUwzQXRXZnVmNUZKWmVneGYtZlE5Qks2SFRXNWRpNEhoaHJVaHh3UEY4WjRhREZmVVIyVVZRaEU0dVhjb0xsbUE?oc=5",
+       "title": "구미에 ‘교육실습 대용부설초’ 1개교 추가지정 추진"
       }
      ]
     }
@@ -942,7 +943,7 @@
      ]
     },
     {
-     "key": "2026-12-20-d61",
+     "key": "2026-12-20-d60",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "삼성 최형우, 대구 동도초 학생들에게 전한 ‘",
@@ -977,7 +978,7 @@
      ]
     },
     {
-     "key": "2026-12-20-d85",
+     "key": "2026-12-20-d84",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "14년간 사춘기 6학년만 맡았다… 학생과 목욕",
@@ -1014,7 +1015,7 @@
      ]
     },
     {
-     "key": "2026-12-20-d102",
+     "key": "2026-12-20-d101",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "손에 ‘무기’ 장착한 중학생의 학폭…피해자는 ",
@@ -1056,7 +1057,7 @@
    "field": "사회·복지",
    "issues": [
     {
-     "key": "2026-12-20-d69",
+     "key": "2026-12-20-d68",
      "region": "domestic",
      "field": "사회·복지",
      "title": "한운옥 의원, “폐교를 지역 돌봄·주민 공간으",
@@ -1154,7 +1155,7 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d59",
+   "key": "2026-12-20-d58",
    "label": "경기도교육청, 학교 현장 우수 사례 공유로 R",
    "region": "domestic",
    "streak_days": 1
@@ -1166,7 +1167,7 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d52",
+   "key": "2026-12-20-d51",
    "label": "안민석 경기교육감 \"교육공무직원 처우 개선, ",
    "region": "domestic",
    "streak_days": 1
@@ -1184,25 +1185,13 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d32",
-   "label": "전남광주특별시, ‘2026 통합 평생교육 정책",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-20-d53",
-   "label": "천안교육지원청, '2026 장애학생 인권지원단",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
    "key": "2026-12-20-d111",
    "label": "구리남양주교육지원청, ‘2026 특수교육 학부",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-g114",
+   "key": "2026-12-20-g115",
    "label": "Ferguson says no to feder",
    "region": "global",
    "streak_days": 1
@@ -1232,49 +1221,49 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d49",
+   "key": "2026-12-20-d48",
    "label": "세마고등학교, 교육부·EBS 주관 ‘전국 학교",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d76",
+   "key": "2026-12-20-d75",
    "label": "교육부 “AI 부정 대책 내년 6모 적용…수능",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d86",
+   "key": "2026-12-20-d85",
    "label": "경기도교육청, 저출생 대응에 국가 인구정책과 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d89",
+   "key": "2026-12-20-d88",
    "label": "수시 ‘먹통’에 교육부 장관 “공적 원",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d93",
+   "key": "2026-12-20-d92",
    "label": "자말 압둘라 알 수웨이디 주한 UAE 대사, ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d94",
+   "key": "2026-12-20-d93",
    "label": "제주대 한 연구실서 GKS 교육부장관상 2명 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d96",
+   "key": "2026-12-20-d95",
    "label": "도안초, 제27회 아름다운학교대상 교육과정 부",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d101",
+   "key": "2026-12-20-d100",
    "label": "경기도교육청이 24일 북부청사에서 북부권 교권",
    "region": "domestic",
    "streak_days": 1
@@ -1358,25 +1347,37 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d51",
+   "key": "2026-12-20-d32",
+   "label": "전남광주특별시, ‘2026 통합 평생교육 정책",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d50",
    "label": "방배ART유스센터, 청소년의 시선으로 '학교폭",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d64",
+   "key": "2026-12-20-d52",
+   "label": "천안교육지원청, '2026 장애학생 인권지원단",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d63",
    "label": "아산교육지원청, 방학 앞두고 하굣길 학교폭력 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d72",
+   "key": "2026-12-20-d71",
    "label": "서울경제진흥원·장애인고용공단, 청년 장애인 A",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-d87",
+   "key": "2026-12-20-d86",
    "label": "대전교육청, AI·디지털 기반 IB 탐구수업 ",
    "region": "domestic",
    "streak_days": 1
@@ -1394,49 +1395,55 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-g24",
+   "key": "2026-12-20-g08",
+   "label": "Elementary school teacher",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g26",
    "label": "KP Bans Sale of Soft Drin",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-g40",
+   "key": "2026-12-20-g42",
    "label": "Board joins fight for fed",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-g41",
+   "key": "2026-12-20-g43",
    "label": "Letter: Big Government hu",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-g55",
+   "key": "2026-12-20-g56",
    "label": "Google Gives Schools a Ve",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-g56",
+   "key": "2026-12-20-g57",
    "label": "Google’s $1 billion settl",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-g91",
+   "key": "2026-12-20-g93",
    "label": "Midland schools, teachers",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-g108",
+   "key": "2026-12-20-g109",
    "label": "Children of a new world",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-20-g143",
+   "key": "2026-12-20-g145",
    "label": "Community organizations a",
    "region": "global",
    "streak_days": 1
@@ -1600,12 +1607,6 @@
   {
    "key": "2026-12-20-d39",
    "label": "박은경 도의원, ‘2026년 올해의 의원 시상",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-20-d41",
-   "label": "경인교육대학교, 초등 방과후 교육에 AI 접목",
    "region": "domestic",
    "streak_days": 1
   }
