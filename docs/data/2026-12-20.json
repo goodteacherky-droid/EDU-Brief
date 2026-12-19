@@ -1,0 +1,1613 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T04:03+09:00",
+ "replayed_at": null,
+ "mode": "partial",
+ "site": {
+  "title": "교육·사회 데일리 브리핑",
+  "subtitle": "국내·해외 교육과 사회 이슈를 매일 아침 정리합니다"
+ },
+ "overview": [],
+ "stats": {
+  "articles": 420,
+  "sources": 285,
+  "issues": 361,
+  "domestic": 260,
+  "global": 160,
+  "by_lean": {
+   "미분류": 258,
+   "중도": 18,
+   "보수": 6,
+   "진보": 2,
+   "해당없음": 1
+  },
+  "by_type": {
+   "언론": 277,
+   "교육전문지": 7,
+   "연구·국제기구": 1
+  },
+  "by_country": {
+   "한국": 44,
+   "미국": 7,
+   "싱가포르·아시아": 2
+  }
+ },
+ "failures": [
+  {
+   "source": "The Guardian",
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/education/rss"
+  },
+  {
+   "source": "The Guardian",
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/society/rss"
+  }
+ ],
+ "llm_errors": [
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc3ydNwyaBZk8RMcvZd, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8YkYjkg2YHGQ4UFkT, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8ZNG27wUdUNYmMBEu, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8Zi73tT9BecK4mWM5, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8a3w8y6sADUZveDLL, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBc8aNnMcdg1QzCB93EC, path: /v1/messages, type: authentication_error)",
+  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiBcD7syvSvw9ra9SerbH, path: /v1/messages, type: authentication_error)"
+ ],
+ "top": [
+  {
+   "key": "2026-12-20-d04",
+   "region": "domestic",
+   "field": "교육정책",
+   "title": "안민석 경기도교육감, 교권 침해 초기 대응 강",
+   "summary": [
+    "안민석 경기도교육감, 교권 침해 초기 대응 강조…교사 보호에 교육청 책임",
+    "안민석 경기도교육감, 교권보호단과 동행… 교육활동 보호 실천 의지 다져 > 뉴스",
+    "안민석 경기교육감 “교권 보호, 교육청이 끝까지 책임”…현장 대응 강화"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 70.3,
+   "score_parts": {
+    "확산도": 45.0,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3,
+    "주요 기관": 12
+   },
+   "streak_days": 1,
+   "source_count": 11,
+   "leans": [],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "아주경제",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yeEZRWWhVSnFlRlg4Q2Jxd3NXYUFVN19tSFNQM3VkZXdBUzg1QWJXSzN1U0lWZzZDSzU4R0dmVU10WmdCLXVjZ0pFVGtmQlhKTE9YVGNNOElvZ9IBWEFVX3lxTE5pYWFQdEZpbk9ISENUdi1POXdvUE1Kd19YOEYyc2VZVjZ1SzBWdlBsVGp6ZHZBOUJtSVFhLWpnbmh6dlFUN1VucEZkWXF5Ui1saXlzeTI0R3g?oc=5",
+     "title": "안민석 교육감, 교권보호단과 올해 마지막 슬로깅...경기도교육청이 끝까지 지켜드리겠다"
+    },
+    {
+     "source": "아시아경제",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VR2NpU2o2a1ZZNlEzUlhGZ3lVMi0zdU8zeVlhVXN2cWxxQzltVHh1ZW51b3VERUJQbi1kb05OWFZwSnJBTkhOWHRKT1g4R2lkcTJBaEVvRzRFd1hvRUlPRg?oc=5",
+     "title": "안민석 경기교육감, 교권보호단과 3㎞ 러닝…“교권, 끝까지 지키겠다”"
+    },
+    {
+     "source": "디스커버리뉴스(DISCOVERYNEWS)",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PVDJKNmQ2SnZxaHl6ZUZSeHFLUlUyUVdlXzR1MEVUcG5VRE5SeWFOZ1hvb0Vib0t5LXRSdjdrenNOQ3lxVU9YaENUQ2hzN2NUbnd1b2licWFTWGtoZ3lqRFpYa0NOVUI1a1ppbUplS3BpZw?oc=5",
+     "title": "안민석 교육감, 교권보호단과 현장 대응 방안 모색"
+    },
+    {
+     "source": "데일리엔뉴스",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTWFWNGJzSkI4cTJKNmtVVUlMYURnMDJKZy1mLWl1UjlmQV9NM1J6NEdSQTVjZDZobnJkRk5rRm94ODdpQkJ2UzF3TndST3ZfT0ZlUW9MRUNqdw?oc=5",
+     "title": "안민석 경기교육감 “교권 보호, 교육청이 끝까지 책임”…현장 대응 강화"
+    },
+    {
+     "source": "더코리아",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lcHNJajR3RjA3c1NUSXpvSVlrcmpxb2tWR0N5OHlYeFdlbjROVkFSYWd0R09fbmg1aGdjOFZOOXBETjZYWF9qVVp2TQ?oc=5",
+     "title": "안민석 경기도교육감, 교권보호단과 동행… 교육활동 보호 실천 의지 다져 > 뉴스"
+    },
+    {
+     "source": "비욘드포스트",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNUnMzWXgtOHJnWlh0UHJpNDdIOWJJZGhVRnBoYVQxS05pc3BwNGJOSHVnZ1JxSE5oNHdCUGtJUy1halVOX3JMbUJBN0dpSmdiRXNvTFdSb29Gc1o3UmEtTzVtb3Ffa1Y4M1FianB4NlcySGpzcGstNVU4SlI?oc=5",
+     "title": "안민석 경기도교육감, 교권보호단과 동행…“선생님 끝까지 지켜드리겠다”"
+    },
+    {
+     "source": "여성종합뉴스",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GQTNOOE56dWozaHVKYWV4NWh3YTFoNnhjdUtESFJrZHA0emxLVXNDUUhZVGJhSHJXTUgxYUh6VE1BMXdGbXJ0S3k5Y2gtSEQ2SDN5R1Q1TWxwZw?oc=5",
+     "title": "경기도교육청, 교권보호단과 3km 동행…교육활동 보호 강화"
+    },
+    {
+     "source": "하나뉴스",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DWU04M3lOamZIeXNXU1pvY1JvVS12ajdwdUdJQ3pQX0FZR0tTcGk3cnVFa0RBVWlQTVAzTWZsOTlfbjZzVlpFN0RvbHR4NFhhbTk4VFlvNlY5ZXFtblRZMDRTbDdIUmpBYllYa0tR?oc=5",
+     "title": "안민석 교육감, 교권보호단과 동행… 교육활동 보호 실천 의지 다져"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-20-d18",
+   "region": "domestic",
+   "field": "교육정책",
+   "title": "경기도교육청, 학교 행정업무 경감 정책 추진 ",
+   "summary": [
+    "경기도교육청, 학교 행정업무 경감 정책 추진 가속화",
+    "경기도교육청, 학교 행정업무 경감 추진 가속화… “교육 본질에 집중”",
+    "경기도교육청, '교사 행정업무 ZERO' 추진"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 62.0,
+   "score_parts": {
+    "확산도": 36.7,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3,
+    "주요 기관": 12
+   },
+   "streak_days": 1,
+   "source_count": 5,
+   "leans": [],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "매일일보",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSUzN4bnRkallhMVRlakFQbW03UlJ3TUtXQjN0bjFnd3JqclN4TTRBa1BlZGY1RFVxZWloVFlZd2l1NEhqaWU3c3FfTjlpNFZMbWpVZUhURkxmeE9PMzBaZTJGcHQ?oc=5",
+     "title": "경기도교육청, 학교 행정업무 경감 추진 가속화… “교육 본질에 집중”"
+    },
+    {
+     "source": "메트로신문",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OWkVtWkxnZkZ1NW9JMHdXc3FTSVlpS1NqVzNFZDh6cVBZMGRfZUE1MnMybEhrWHVmS3BPV2JBNUZfTFBzN05uMVJEQldXbldheFA5dExhSVdhc2ozTTB5MQ?oc=5",
+     "title": "경기도교육청, '교사 행정업무 ZERO' 추진"
+    },
+    {
+     "source": "한국사회복지저널",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rbDJOa2JYMjE2cV95MDdxdFhPQmxEbF92eEltMHlKVTZoNlhfS0FRN2xkNVM5OUpPeUpHcHd5MVlOa1hWbE50d3FMRS1HVlVwd2E0TE5BMkRINlMtSWl0UGh6MTJiTldrbVJpRw?oc=5",
+     "title": "경기도교육청, 학교 업무경감 조례로 행정업무 ZERO 확산 속도"
+    },
+    {
+     "source": "컨슈머타임스",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ncEkxaV9LdENCd2FuQXkyeTNVS2dyWFUwV05aaDd2Q0h3OHR3alpFV2o4VUtDbXc5WVZvNGxPV0tCdkxiMTVSQk9aYlVXQkZiVWxtR3YxdnRIelVPZGkxUUppbTFuSUNCQWc?oc=5",
+     "title": "경기도교육청, 학교 행정업무 경감 및 남이섬 체험교육 강화"
+    },
+    {
+     "source": "뉴스신",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfSGZwSUNaMWR0NDhPYWFoMGFxMWtRVFhWcnZnOUFucTdNNHh4SXFxY2xTY3F0RkVpLWZ4R196NXNad1hrMXBKSEdzcVkwYkp0Sk9jcUh1UUo1ZFlRVWp5cHR0NGZfWlEtUWRzeTlR0gFyQVVfeXFMTWpTQktiREZkX3NQTk9RQ1JUNmJZWTgxQ0k0a0I1V2xvUU45MEc3c2lCUXpPTU1adjNYMnpHaFZxT3l6UmpUV1UwcjFuNUJwN0xWR1RwSV8yeGhsVUJpc2VrNl9JZ041eVZvOFdrWEZoTHRn?oc=5",
+     "title": "경기도교육청, 학교 행정업무 경감 정책 추진 가속화"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-20-g114",
+   "region": "global",
+   "field": "교육정책",
+   "title": "Ferguson says no to feder",
+   "summary": [
+    "MCC expresses disappointment over Gov. Moore’s opting out of federal tax credit program",
+    "Meyer opts Delaware out of federal education tax credit program",
+    "Ferguson says no to federal education tax credit"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 41.7,
+   "score_parts": {
+    "확산도": 28.4,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3
+   },
+   "streak_days": 1,
+   "source_count": 3,
+   "leans": [],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "Catholic Standard",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ0drdGpha3ljU0FqWHdZblNSaXBheEJNZXAwTDhUZjFrMnRrX05TQmtTcnRVaXZPQ2xQRUdUeHdaakJ5ZWh1UlhDRUVOQ19BaHVyMEN1NlRjNFpybExJbUJuVmQ1dGExVFpPVW16Z2hEOVlMMmQtRnY2RWhSZmlRYzVnLWU0QmpRdTFXeDd3N2xfYjVyRGVKUHNqVWxWelFwWjJueFFQS1dwYTR3S3VUcDVlOW5yekU?oc=5",
+     "title": "MCC expresses disappointment over Gov. Moore’s opting out of federal tax credit program"
+    },
+    {
+     "source": "Spotlight Delaware",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdkdESG5ITXIzM3g0Q2VDVThNTDdZbXZXbGpyaWNGeHJZUWFyWGg1T0RRUlVRNXRfamZqZFlwcXEzYnNQQ3drUVFiYnFwcXhPVUdRQjEzMy1wN001VnUwWWQ3SUtuMEpLa056RndIbVJKaEFWMEdGNWx6ekhpWjliZ09ucHJRZjJFQzJzY0tFVTNFT0tjaUFoaVNjQ0N2V0ROaG1FOE91d2JJbWtqQW9mSVhKUXRJRTNFSEotdWx6Ui1FSElBR2ZtMnlIUFM?oc=5",
+     "title": "Meyer opts Delaware out of federal education tax credit program"
+    },
+    {
+     "source": "Washington State Standard",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXhRNWw2QVJSYUkwZlNOZkdPZTB6V0dwaEdaTDNyMzdWcE5NLWh5NU5fdUp3WlBLa3RVRHZ6ZUlQWjNLYldLM0UwZklfZHlsSnFUT2pzcWJCX3pfYlhudWpuem8xV0pfcFQ5UnRGVW5nNEk5QXQxc3NRbEE2UzVFemQxTm92cHRUU0dfT09jcUpiSjFKWFJEYWNJbWI?oc=5",
+     "title": "Ferguson says no to federal education tax credit"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "field": "교육정책",
+   "issues": [
+    {
+     "key": "2026-12-20-d25",
+     "region": "domestic",
+     "field": "교육정책",
+     "title": "경기도교육청, '경기 유보통합 성과와 내일'·",
+     "summary": [
+      "경기도교육청, ‘2026 RAS 우수 실천학교 성과공유회’…독서·예술·스포츠 교육 안착",
+      "경기도교육청, ‘2026 경기 유보통합 성과와 내일’ 개최…2027년 정책 방향 모색",
+      "‘2026 경기 유보통합 성과와 내일’ 개최 등"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 58.3,
+     "score_parts": {
+      "확산도": 33.0,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 4,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "베이비뉴스",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10eFVRLVV3ZGhSdTZFeDRHeFhlTnVOckt4Qk9RTWpfbktkcTd5Q1NFdEkyMFR0U2oxSlV2UnJNSU56eEJ6WDJrVTZ1UGRKWHVCT3JFQ3YxOWZkUm1WRTF1enFKVTNiVXdfT0ZZMQ?oc=5",
+       "title": "경기도교육청, ‘2026 경기 유보통합 성과와 내일’ 개최…2027년 정책 방향 모색"
+      },
+      {
+       "source": "사회적경제뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9BSUNEeUQ3VlpVVVlsa1FMaW5iSVdTQ294TnpSWXJIQ1RnV0txZ09nbTFhS21FU2tuc05aQU16NA?oc=5",
+       "title": "‘2026 경기 유보통합 성과와 내일’ 개최 등"
+      },
+      {
+       "source": "의왕미디어저널",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFVjRxWHQ4SW5XemVKYmJoTTRoRGhoRDQ5R3Y2VUs5eFdDRlJHT2x2RU44RjFOd0VpWEN5WnZ5RmNjSlVNbEQwejRqT3NqV2gzWnVzbVplNlY5bVJNcUhRbUM3dlZSMm50N2RUOER3?oc=5",
+       "title": "경기도교육청, ‘2026 경기 유보통합 성과와 내일’ 개최"
+      },
+      {
+       "source": "컨슈머타임스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hVUJuSnNYUVNVc1NIWWJ2WXk1S2VUR3ducVFRb1BDYU00Z0RMbEhORHdNQWltaXJNQW1FUGlrOGhfVDJkY2JqeE16WFNLTjg4YzU4SUpSdEZGTkNqZVVoUzZMcnRFV2FrSGc?oc=5",
+       "title": "경기도교육청, '경기 유보통합 성과와 내일'·'RAS 우수 실천학교 성과공유회' 개최"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-g24",
+     "region": "global",
+     "field": "교육정책",
+     "title": "KP Bans Sale of Soft Drin",
+     "summary": [
+      "Literacy for All",
+      "KP Bans Sale of Soft Drinks in All Schools"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Press Information Bureau",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYRXNvbHI2MExWcnVxcXRGTVpWXzZhbDR0MV9GY0ZQdDBFUGF6bHRKcmdZTk42SFJuWjYxQmNYYTRVMVNrWnR6YU1KVFNla1JCSlkzZ0dSU0k1azR2WThLb2htb1U?oc=5",
+       "title": "Literacy for All"
+      },
+      {
+       "source": "ProPakistani",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUVllY0syMS11NThYMjA3dndwd1RaYUQ0dlJJcnRMZF9SVmxHRnphM2hFb1h3c19Rb2VnQnNxTFZXMTRNLXRvYWROSVQ3Zng4a2Y4VTUyT0swcVRKUTdzZVlyWU9xNk1PbU5HcWFmWXdhUno5ZjVReDFESHJyTTBielBXQ0zSAYoBQVVfeXFMUGpJdkluNU1DdUJsV096WGRhX0VHUzVTMlQ5Z2taZnJXRmhab09yczBMRF9IbkJ5U3BTTGNLNDRNT1J2aU9BeG5mY2ZrbnotTFZDRVBjRzZ1cmQ5SWNlblEyQmVEMnZSVWhYM3lJcUtHaDBjVHdrRVRxekVaUnN1eWZmMWVMSUlLb2hR?oc=5",
+       "title": "KP Bans Sale of Soft Drinks in All Schools"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-g40",
+     "region": "global",
+     "field": "교육정책",
+     "title": "Board joins fight for fed",
+     "summary": [
+      "Board joins fight for federal funding of special education",
+      "B.Ed. With Special Education Diploma Equivalent to B.Ed. Special Education: SC"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "TaxGuru",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "싱가포르·아시아",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNndkMEVjOWhTdHU2eFFFUklmLXZYZ0pSNDlMU0ZVcE52eVdlY2ZFcTZQZnF1dGlpWkZOUHBKNFpxUERpemdyak9qOXRVSFFHaVNIeGNmcGVNakwwS0hvX1Nad2pMdmF6Y2F3a0Q4c1p6Wk1pNEpFSzZ4QjFuMkFOX01OZDk3U1NLZ1JBV2x6WE1EdDU5OVdCUVZoRm1jOFp5RDlmUXM2TGJxTjhQcWlGeE53?oc=5",
+       "title": "B.Ed. With Special Education Diploma Equivalent to B.Ed. Special Education: SC"
+      },
+      {
+       "source": "ScripType Publishing",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa0ZLR18yekdNNGFzOGQ2aWRNTi16bU5oRng1NFVfYjdqRmFERnlwNXFQWDFKQVZGNkw3NlZSYkxNRmFQc3Nxa2x3dm82ZjNtYnlTNzhWN3c5eG1tQXRiNXNEdHNPMkQ0dXVNSDNfS180SVFBOE1zVlEzMW15SFdIcm53dmRMU1NSWU5POWE2eTM5blY5MFdpRnZiMVc?oc=5",
+       "title": "Board joins fight for federal funding of special education"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-g41",
+     "region": "global",
+     "field": "교육정책",
+     "title": "Letter: Big Government hu",
+     "summary": [
+      "Letter: Big Government hurts more than it helps"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Rocky Mount Telegram",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcllYOFVVMUlLZE9oZ28wdDJwSi1uajdCWUROVm5ab1JLeDhTdlRHZzVoa2x6X1hHQUIxQkVtTktNM2pqeF9oZk4zTHI0bjg4MnNxbEh2VlJjcnV6SzNobTlYdlJndy1Wemt6UmM2TGp3WFhOa0hWQloyMmpuN2xzM3dXaXktZHVTU25OaTVUVHRrelN1MFV5M2MzbWR1d2docVhhTWFwdGo2N2QzLS1VbVdYY3NqTGZPQlpBejBRM1B4MFdvQXJlU0lNWnVrVG43YzBHaWFRWVNLS1VVbTY4Tw?oc=5",
+       "title": "Letter: Big Government hurts more than it helps"
+      },
+      {
+       "source": "reflector.com",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "싱가포르·아시아",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUXZBM3dPM1JRc2lubDluUm1YRjJ3NzdBVVM5eC1LTXNhQm0yWG5SVl9rWXZrWHYzTXlrdGRXTjhLTEhlMzR6ODd2TzBRV1VrTjJfQ2NGUlYzb0pJY0l2cXVnRmpueUVXbnJpRlEzY1h2N1h0VEgxUzQ0a3JmYU56ckRZVGhIX255N1RvdlRqYTdJRUk0WUtzZ3oxdjRkRmdIaWlxQjNnMTJBTzJUYlFXT2V5ZVdKcXl1eUVMSUFXMFNiZmNJck53a21zOA?oc=5",
+       "title": "Letter: Big Government hurts more than it helps"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "학생인권·생활지도",
+   "issues": [
+    {
+     "key": "2026-12-20-d40",
+     "region": "domestic",
+     "field": "학생인권·생활지도",
+     "title": "안민석 경기교육감, 광교호수공원서 ‘교권보호 ",
+     "summary": [
+      "안민석 경기도교육감, 교권보호단과 광교호수공원 3㎞ 함께 달렸다…\"교권 지키는 건 선생님 지키는 것\"",
+      "안민석 경기교육감, 광교호수공원서 ‘교권보호 한걸음 더, 런!’ 동행",
+      "안민석 경기도교육감, 교권보호단과 광교호수공원 달리며 교육활동 보호 강조"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 53.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "경기타임스 e",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTFNCS2lRUDZtRUNCb3F2VS0xVGtCLWdqRExPUVhOQUFFNk44bS1tYTlRTnk4bkd4ZEhMbVFxLUZxOENTQWRvVUVndjRJWXRaMlBHajNucnVjZ0M4TWdETDhKOGtGR0N4NGdjdQ?oc=5",
+       "title": "안민석 경기도교육감, 교권보호단과 광교호수공원 3㎞ 함께 달렸다…\"교권 지키는 건 선생님 지키는 것\""
+      },
+      {
+       "source": "경인미래신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4NHNSUlNtRFp5eEJicUpUMWY3NEYyUE5zRko3Y01WYWF1Y0ZpUm45ZDdGY2o5a3dPQm5aWTNzc1VWV1NKWTRjNFB5TWx5a0xmVmZUSlBxOEt1cmtmYXlaT2JR?oc=5",
+       "title": "안민석 경기교육감, 광교호수공원서 ‘교권보호 한걸음 더, 런!’ 동행"
+      },
+      {
+       "source": "한국사회복지저널",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aUlJhQUp5aFB2SDFjVDRxeHJhdlJHOTBoNldYZlFPUGRFRV81RnQwYUpnQzdRX1dHd1BrWHk0ZzZGMktWZHBmTGNfZTRlQjE4SXZXd3dyaDBISml6V2c4VllZTW94eElMdWd1dw?oc=5",
+       "title": "안민석 경기도교육감, 교권보호단과 광교호수공원 달리며 교육활동 보호 강조"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d00",
+     "region": "domestic",
+     "field": "학생인권·생활지도",
+     "title": "배움으로 나누는 따뜻한 세상… 연세대 미래캠퍼",
+     "summary": [
+      "배움으로 나누는 따뜻한 세상… 연세대 미래캠퍼스 학생 280명, 전국 아동 교육봉사"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "한국공공정책신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE00bGZ1M1czRzdUcjM0Y2FXVWZKRTUzQlBDdUF2Q1lIakpid2RWU21pMUZDZ0FTNGVmNnRtaWRZSy1FRUk?oc=5",
+       "title": "배움으로 나누는 따뜻한 세상… 연세대 미래캠퍼스 학생 280명, 전국 아동 교육봉사"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "AI·에듀테크",
+   "issues": [
+    {
+     "key": "2026-12-20-d52",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "안민석 경기교육감 \"교육공무직원 처우 개선, ",
+     "summary": [
+      "안민석 경기도교육감, 교육공무직원 80명 앞에 섰다…\"안 되는 건 왜 안 되는지 설명하겠다\"",
+      "안민석 경기교육감 \"교육공무직원 처우 개선, 신속히 추진\""
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 47.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "경기타임스 e",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DYzdydS1SeDFVZURhSDc2RzhpZEZCUFFPWnE4ek9EcFVOR1YwSU1iSTdUSUFZX1M1b0FUbS1iWlYyaGh5LWRkajJmc1ZHZW44S2UxVkFwaG5ra0U3bkZjUElCaU9iTXZQM3pzZw?oc=5",
+       "title": "안민석 경기도교육감, 교육공무직원 80명 앞에 섰다…\"안 되는 건 왜 안 되는지 설명하겠다\""
+      },
+      {
+       "source": "미디어와이",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSRUhEeHQySkxRY2ZqUjN1TkVhcmZvRVYxR2pIbUJsS19nUjZqTzE1OVcwa18tQlZ0bXQxT2dMam9EWkRIdFVRb0VXb0h4S1JvdUhpYTBZY3ZqYVZCS29rWXVxY2p0WXBJQVE?oc=5",
+       "title": "안민석 경기교육감 \"교육공무직원 처우 개선, 신속히 추진\""
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d53",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "천안교육지원청, '2026 장애학생 인권지원단",
+     "summary": [
+      "\"작은 목소리와 변화에 귀 기울여 인권 사각지대 없앤다\"… 천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최",
+      "천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "뉴스티앤티",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CRkF2dkV0ZDB6OE9ZX2d5bk9BekNfT2o1NlZ1Z3N4anlNclNYemZGX1F1eDVVSloyNzM4ZVJ4S3F0cDl6Qmw2UzMyWWVhNVNBZHoxMVZCWnZtWjdBa3ZlSDBSOEZHZFh0OEE?oc=5",
+       "title": "천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최"
+      },
+      {
+       "source": "CTN",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ka21qLTlMN1RQdVVDcG5pYjFFSWxJMzJlUEwtcHdGOEo5WFhvWEduSUhYR1ZWTElsNWNGRkdHaGpOZVA3VEoxUmRYc3hvT3BP?oc=5",
+       "title": "\"작은 목소리와 변화에 귀 기울여 인권 사각지대 없앤다\"… 천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최"
+      },
+      {
+       "source": "중도일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zSTlhcnJBWWNubEVJclBZem9yLVY0dmQzdnlqbjg4YUs1ZFdzMWJ4ektGXzFtYW83QTVfeXJTWUVGN0R0empOX2FLcURqSlBXdjNmaTBPZ2c1dEdiaW5QVXNkRDJDZTVQUmpoYQ?oc=5",
+       "title": "천안교육지원청, '2026 장애학생 인권지원단 하반기 정기 협의회' 개최"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d111",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "구리남양주교육지원청, ‘2026 특수교육 학부",
+     "summary": [
+      "안성교육지원청, 특수교육 학부모 타운홀 미팅…현장 목소리 듣고 지원 강화",
+      "교육장과 함께하는 특수교육 학부모 타운홀 미팅 개최",
+      "구리남양주교육지원청, ‘2026 특수교육 학부모 타운홀 미팅’개최"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "시사안성",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRZjBsNDBtY3VhUGdoaDZEWEJhemF6TmlYRmxUeVI5aF9OcUpWc3pSQUlOdEhSeDZONnV6NjFFYmdEb0cyT2pidENPdEMtWWVkeEpnMHJvbDRQUDJZLWp2OVhjN1BOck1SRHM2cQ?oc=5",
+       "title": "교육장과 함께하는 특수교육 학부모 타운홀 미팅 개최"
+      },
+      {
+       "source": "일간투데이",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82eTJ0ejFTWVU4a192V3BUWW9rNjRSRUVVX0xQYXQ5Qm1CdzJTT2pCSldoZjN2NGVhYzVmZTZrQmVTRUxNWjRJRmJBcGlJVm5yVWlwV1BndWhmMk4tdnpKT25aOWtCSGlSdXNj?oc=5",
+       "title": "구리남양주교육지원청, ‘2026 특수교육 학부모 타운홀 미팅’개최"
+      },
+      {
+       "source": "베이비뉴스",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DbTRaX2YwT09ER3pWbmV1R1FKNkNWWEYxdjd3S1FkRmdCYmtoQVh4MDF4R1N6dUtPU3p1WThLQmVUUDZSSnU3MW5KSmJlcG11Ry1aU3g2SjZkSFNRZTZKWEZ0VHI4XzlwMFBNcw?oc=5",
+       "title": "안성교육지원청, 특수교육 학부모 타운홀 미팅…현장 목소리 듣고 지원 강화"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d123",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "안민석 교육공무직원도 경기교육 가족...교육공",
+     "summary": [
+      "안민석 교육공무직원도 경기교육 가족...교육공무직원 목소리 듣고 상생의 노사협력 모색"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 39.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "아주경제",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkZDFhMGxHRC1XWllQRC1EUTZEeFowelV4LUdNRzlRMU9IVk5SYXdEczlsTHhXcXRxZEVOazNReW9OQlVCc0pNM3hDUTBmc0JfZmZ0Y0N4bzZad9IBWEFVX3lxTE1hRjluRVc5Q2gzSklZU3hhQjZoUW1sTEktemJWcC1tSHRKWE4xX0pWbzV4cWt5SHpFcmhoWDRicHdWODJxVUg5VVItd0R6alRreVhXZG8ydU0?oc=5",
+       "title": "안민석 교육공무직원도 경기교육 가족...교육공무직원 목소리 듣고 상생의 노사협력 모색"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "사회정서·청소년",
+   "issues": [
+    {
+     "key": "2026-12-20-d06",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "김포시의회 정영혜 행정복지위원장, 고립·은둔 ",
+     "summary": [
+      "김포시의회 정영혜 행정복지위원장, 고립·은둔 청년과 느린학습자 지원 사각지대 해소 촉구…조기 발굴 중심 복지행정 제안"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "자치의정브리핑",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Vcl83OHJWRmZJN29La3ZIWUU0RE9PWG9id1pBYzFMaFNYNFhpSW5hbWpsRUpnM3RQM2VTMDZkVUxuWG5ZUWVtN0QtMkFCYkZFTnc1WTdOZ2pUc3N2a1dr?oc=5",
+       "title": "김포시의회 정영혜 행정복지위원장, 고립·은둔 청년과 느린학습자 지원 사각지대 해소 촉구…조기 발굴 중심 복지행정 제안"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d20",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "[현장영상] “왜 위기가 반복되는지 확인하고 ",
+     "summary": [
+      "[현장영상] “왜 위기가 반복되는지 확인하고 있습니까” 청소년국회가 물은 지원의 다음 단계"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "전북미래교육신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKbzUyUHY2OE94cklaNk56RE5fTmthSnRFQUtjRkNyR0M5b1VhLVZqaENDRktMQkVBeVh4eVFGSlYxN3VxNTZaQjZUUFM1LTJ6RnYwYmFEU2d1MUFyR1pIbw?oc=5",
+       "title": "[현장영상] “왜 위기가 반복되는지 확인하고 있습니까” 청소년국회가 물은 지원의 다음 단계"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d21",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "한국장학재단 ‘AI 온이음’, 청소년 안전한 ",
+     "summary": [
+      "한국장학재단 ‘AI 온이음’, 청소년 안전한 AI 활용환경 성과 인정"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "경북신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EN3NVSDJqUjJoZE5QdmJFV3N6dDAyQl9jN0txbjRTRHk3RGFfZE5LRm5hYUN2YlptMXhLd0VPZHVDaHgxeWdnM2JaY2tuYmxKQ2J6dERacXE?oc=5",
+       "title": "한국장학재단 ‘AI 온이음’, 청소년 안전한 AI 활용환경 성과 인정"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d29",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "‘2026년 영월군청소년동아리육성지원사업 청소",
+     "summary": [
+      "‘2026년 영월군청소년동아리육성지원사업 청소년동아리 및 자치기구 성과발표회’ 개최"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "뉴스파이어",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLMGs1SUxuc1NhQ0xvY2Nsbkp0OV9kYnRnOWVHYzNqa0ZKM2JiRVZIbFhyWHBTY0lRbG1hT184VW4zdFNQdHpHYXFQR3dkcHVodGxTZWtXZW5mRS1vZUxRMlhkTEVMZkRrY0VvbUZycw?oc=5",
+       "title": "‘2026년 영월군청소년동아리육성지원사업 청소년동아리 및 자치기구 성과발표회’ 개최"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "특수교육·포용",
+   "issues": [
+    {
+     "key": "2026-12-20-d12",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "30명의 학생들이 람투엉어로 텐(Then) 노",
+     "summary": [
+      "30명의 학생들이 람투엉어로 텐(Then) 노래와 띤(Tinh) 류트 연주를 배우는 수업에 참여하고 있다."
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Vietnam.vn",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXBCeE5pZkNWX1lnaEdyczByUHdONGtLVHQ5Q04tNnJtZ3pYM1BxUWdlZmx0OHZ6UHJCVW53NGdMT2kyeDREcUNQSzAtQkZQZXRNSUFRUjJJS1loMVY0WS1JNW1POHVUaThCTkU5Ym5lNkk1dkNfVG9TRE13TklOZkNHUUFpSk93eVpwV2VPZ0plV2dGeEtZMk9B?oc=5",
+       "title": "30명의 학생들이 람투엉어로 텐(Then) 노래와 띤(Tinh) 류트 연주를 배우는 수업에 참여하고 있다."
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d61",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "삼성 최형우, 대구 동도초 학생들에게 전한 ‘",
+     "summary": [
+      "삼성 최형우, 대구 동도초 학생들에게 전한 ‘다시 일어서는 힘’"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "경북매일",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hRHd0dDBNOVBKSHIzWDBvRXctNjdVa1F3eENSNUhZNU9JVGVDM2tyZE9Ta1N6RjczYXVkakdqNXBfYmJYZi1rX0JTTy1Tbm10T1ZPWS1penlXdw?oc=5",
+       "title": "삼성 최형우, 대구 동도초 학생들에게 전한 ‘다시 일어서는 힘’"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d85",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "14년간 사춘기 6학년만 맡았다… 학생과 목욕",
+     "summary": [
+      "14년간 사춘기 6학년만 맡았다… 학생과 목욕탕 가는 ‘올해의 스승’"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [
+      "보수"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "조선일보",
+       "lean": "보수",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQnliZHVMd3VVNmFfUDJINDQ0VlpaVDBWaERrSjFpOFB2VEl4MkltYThOVXBTSnlMa1FVSENhZHhBTWlCSHczbDhmdTI3ODhtaGdwT1RJb3lRSGlQSGtEaWxHUHZncDJPRVhnTmxhMTNQai1Qcm13c3Q2SkRHOFVwTjFFM3dQRjQ?oc=5",
+       "title": "14년간 사춘기 6학년만 맡았다… 학생과 목욕탕 가는 ‘올해의 스승’"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d102",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "손에 ‘무기’ 장착한 중학생의 학폭…피해자는 ",
+     "summary": [
+      "손에 ‘무기’ 장착한 중학생의 학폭…피해자는 뇌진탕"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "JTBC",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wdzREWThlb2Q5UVA5ZTFJOF9YOE5HN3R2TTRzRkFBbUtONHliSV9BMWtzT3JqWDN0Zm1hY2ZfRmhaU1VpWEE5SDJKX1FtZVh0Y1Z5LQ?oc=5",
+       "title": "손에 ‘무기’ 장착한 중학생의 학폭…피해자는 뇌진탕"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "사회·복지",
+   "issues": [
+    {
+     "key": "2026-12-20-d69",
+     "region": "domestic",
+     "field": "사회·복지",
+     "title": "한운옥 의원, “폐교를 지역 돌봄·주민 공간으",
+     "summary": [
+      "한운옥 의원, “폐교를 지역 돌봄·주민 공간으로”… 폐교재산 활용 조례 본회의 통과 등"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "사회적경제뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE81SUltQk1EYkpxR1l0NERaaVZubTI5RHBDdmtDMGo0WWZQX3VBUEhOcnhfZ2VudUVETEtqY003aw?oc=5",
+       "title": "한운옥 의원, “폐교를 지역 돌봄·주민 공간으로”… 폐교재산 활용 조례 본회의 통과 등"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-20-d122",
+     "region": "domestic",
+     "field": "사회·복지",
+     "title": "AI 시대의 학술장, 인문사회 연구자들이여 함",
+     "summary": [
+      "AI 시대의 학술장, 인문사회 연구자들이여 함께 논의하자"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "대학지성 In&Out",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05N2pwdm5HSkVMNm13TmVnVDNtNEc5V0lvaXVfZWhIb3czcm1fNHNrMjNjN2QzRHE1Uk9yMHJ1eHJyMERXWmNVZDNSWXMzQk9kcnhvUC1SUml2aTJ6LUlZb19VUTFwYTZaY0dxbA?oc=5",
+       "title": "AI 시대의 학술장, 인문사회 연구자들이여 함께 논의하자"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "key": "2026-12-20-d04",
+   "label": "안민석 경기도교육감, 교권 침해 초기 대응 강",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d18",
+   "label": "경기도교육청, 학교 행정업무 경감 정책 추진 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d25",
+   "label": "경기도교육청, '경기 유보통합 성과와 내일'·",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d40",
+   "label": "안민석 경기교육감, 광교호수공원서 ‘교권보호 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d59",
+   "label": "경기도교육청, 학교 현장 우수 사례 공유로 R",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d05",
+   "label": "경기도교육청, 남이섬과 현장체험학습 활성화 업",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d52",
+   "label": "안민석 경기교육감 \"교육공무직원 처우 개선, ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d132",
+   "label": "경기도교육청, AI 서·논술형 평가지원시스템 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d35",
+   "label": "해외 한국국제학교서 중학생 3명 학폭 파문…사",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d32",
+   "label": "전남광주특별시, ‘2026 통합 평생교육 정책",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d53",
+   "label": "천안교육지원청, '2026 장애학생 인권지원단",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d111",
+   "label": "구리남양주교육지원청, ‘2026 특수교육 학부",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g114",
+   "label": "Ferguson says no to feder",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d01",
+   "label": "안민석 경기도교육감(왼쪽 네 번째)이 23일 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d19",
+   "label": "국립순천대 의대 부지, 교육부로 소유권 이전 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d36",
+   "label": "교육부 차관 “AI시대 수능 평가 전환, 서·",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d37",
+   "label": "교육부, ‘교권보호 전담 부서 신설’... 교",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d49",
+   "label": "세마고등학교, 교육부·EBS 주관 ‘전국 학교",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d76",
+   "label": "교육부 “AI 부정 대책 내년 6모 적용…수능",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d86",
+   "label": "경기도교육청, 저출생 대응에 국가 인구정책과 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d89",
+   "label": "수시 ‘먹통’에 교육부 장관 “공적 원",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d93",
+   "label": "자말 압둘라 알 수웨이디 주한 UAE 대사, ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d94",
+   "label": "제주대 한 연구실서 GKS 교육부장관상 2명 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d96",
+   "label": "도안초, 제27회 아름다운학교대상 교육과정 부",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d101",
+   "label": "경기도교육청이 24일 북부청사에서 북부권 교권",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d115",
+   "label": "경기도교육청, 서울대 시흥캠퍼스에서 300여 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d119",
+   "label": "경기도교육청 '교사 행정업무 제로', 조례 근",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d123",
+   "label": "안민석 교육공무직원도 경기교육 가족...교육공",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d129",
+   "label": "교육부, 디지털 기반 교육혁신 시범교육청과 ‘",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d130",
+   "label": "[포토] 수능 시험장 준비상황 점검하는 최교진",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d145",
+   "label": "교육부 “수능 ’AI 커닝’ 방지 대책 내년 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d147",
+   "label": "김종철 경찰청장과 최은옥 교육부 장관 직무대행",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d160",
+   "label": "교육부·법무부·헌법재판연구원 협업으로 학교 현",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d164",
+   "label": "경기도교육청 전자책, 소장형은 예약…구독형은 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d209",
+   "label": "학생 자살 매년 느는데…자살 예방-학교폭력 부",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d03",
+   "label": "[화보] 초등학교 3x3 농구 교육 프로그램 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d07",
+   "label": "구미에 ‘교육실습 대용부설초’ 1개교 추가지정",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d24",
+   "label": "울산교육청, 2026년 ‘10대 핵심 성과’ ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d51",
+   "label": "방배ART유스센터, 청소년의 시선으로 '학교폭",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d64",
+   "label": "아산교육지원청, 방학 앞두고 하굣길 학교폭력 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d72",
+   "label": "서울경제진흥원·장애인고용공단, 청년 장애인 A",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d87",
+   "label": "대전교육청, AI·디지털 기반 IB 탐구수업 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d110",
+   "label": "안민석 교육감 \"40여 개 직종 의견 청취 필",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d144",
+   "label": "\"초·중학교가 함께 손잡고 학교폭력 선제 차단",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g24",
+   "label": "KP Bans Sale of Soft Drin",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g40",
+   "label": "Board joins fight for fed",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g41",
+   "label": "Letter: Big Government hu",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g55",
+   "label": "Google Gives Schools a Ve",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g56",
+   "label": "Google’s $1 billion settl",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g91",
+   "label": "Midland schools, teachers",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g108",
+   "label": "Children of a new world",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-g143",
+   "label": "Community organizations a",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d00",
+   "label": "배움으로 나누는 따뜻한 세상… 연세대 미래캠퍼",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d02",
+   "label": "김민석, 최교진 답변에 \"우려 자아내는 장면…",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d06",
+   "label": "김포시의회 정영혜 행정복지위원장, 고립·은둔 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d08",
+   "label": "2027 정시 대학별 학교폭력 반영 유형 분석",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d09",
+   "label": "서울 영등포구, 청년 1500명에 시험 응시료",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d10",
+   "label": "새벽 종로 금은방 턴 50대 남성…경찰, 구속",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d11",
+   "label": "학교 성폭력 증가세…교육청 대응 ‘허술’",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d12",
+   "label": "30명의 학생들이 람투엉어로 텐(Then) 노",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d13",
+   "label": "강미애 세종교육감, 국제교사 콘퍼런스 주도…“",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d14",
+   "label": "여수교육지원청, 연구학교 성과 공유…교육현장 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d15",
+   "label": "ISSUE｜자카르타 한국학교 학폭…장난이라는 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d16",
+   "label": "서귀포 특수교육 계절학교, 1월 디지털 드로잉",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d17",
+   "label": "“AI가 몇 분 만에 푸는 문제, 우리 아이들",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d20",
+   "label": "[현장영상] “왜 위기가 반복되는지 확인하고 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d21",
+   "label": "한국장학재단 ‘AI 온이음’, 청소년 안전한 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d22",
+   "label": "평택영신초등학교, 학생들이 직접 만든 뮤지컬 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d23",
+   "label": "양평교육지원청, 이음리더스 학부모 대표에 감사",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d26",
+   "label": "인천광역시교육청, 인공지능 시대 자녀교육을 위",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d27",
+   "label": "[단독] 국교위, 수능 서논술형·교직 개방 등",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d28",
+   "label": "\"관리 불가 인정하고 교육체계 바꿔야\"...A",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d29",
+   "label": "‘2026년 영월군청소년동아리육성지원사업 청소",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d30",
+   "label": "경북전문대, 영주세무서 직원 대상 생성형 AI",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d31",
+   "label": "경남교육청, 학생의 사고와 탐구를 키우는 수학",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d33",
+   "label": "[충북 영재교육] 충북 영재 노벨 프로젝트…진",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d34",
+   "label": "교육정책관리자회의서 2026년 정책 성과·우수",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d38",
+   "label": "안민석“소통하며 요구에 귀 기울이는 것이 교육",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d39",
+   "label": "박은경 도의원, ‘2026년 올해의 의원 시상",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-20-d41",
+   "label": "경인교육대학교, 초등 방과후 교육에 AI 접목",
+   "region": "domestic",
+   "streak_days": 1
+  }
+ ]
+}
