@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T05:29+09:00",
+ "generated_at": "2026-12-26T05:48+09:00",
  "replayed_at": null,
  "mode": "partial",
  "site": {
@@ -9,27 +9,26 @@
  },
  "overview": [],
  "stats": {
-  "articles": 393,
-  "sources": 240,
-  "issues": 357,
-  "domestic": 233,
+  "articles": 396,
+  "sources": 242,
+  "issues": 361,
+  "domestic": 236,
   "global": 160,
   "by_lean": {
-   "중도": 15,
+   "중도": 16,
    "진보": 3,
    "보수": 4,
-   "미분류": 217,
+   "미분류": 218,
    "해당없음": 1
   },
   "by_type": {
-   "교육전문지": 2,
-   "언론": 237,
+   "교육전문지": 3,
+   "언론": 238,
    "연구·국제기구": 1
   },
   "by_country": {
-   "한국": 28,
-   "미국": 9,
-   "영국": 1
+   "한국": 27,
+   "미국": 9
   }
  },
  "failures": [
@@ -43,17 +42,81 @@
   }
  ],
  "llm_errors": [
-  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP5T2pCpiWLEbsSwXKyi, path: /v1/messages, type: authentication_error)",
-  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP5XboC7QSRwMrrZQ1qA, path: /v1/messages, type: authentication_error)",
-  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP5Xc6Z7bdNV9oeiZDwU, path: /v1/messages, type: authentication_error)",
-  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP5XcDzAJXibvUi9t54z, path: /v1/messages, type: authentication_error)",
-  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP5XcNB6mk8rR1K89JwK, path: /v1/messages, type: authentication_error)",
-  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP5XcpCaLLfK1KAb4GTi, path: /v1/messages, type: authentication_error)",
-  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP5XcweZwXi2xVSXBHd6, path: /v1/messages, type: authentication_error)"
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP6uMrH1yUzVsTge9DMP, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP6yvhpogpN7LYNPvcnD, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP6z2vdYEQouViAsyLme, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP6z3FxxTz2rmG59BUkT, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP6z3bJqfhDX6a7LFQdJ, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiP6z3ydVFAKtqX9NM6uQ, path: /v1/messages, type: authentication_error)"
  ],
  "top": [
   {
-   "key": "2026-12-26-d95",
+   "key": "2026-12-26-d00",
+   "region": "domestic",
+   "field": "교육정책",
+   "title": "“교육부 장관 응답하라”.. 청소년 교복 행진",
+   "summary": [
+    "“교육부 장관 응답하라”.. 청소년 교복 행진, 삼권분립 훼손 공개 질의",
+    "[인사] 교육부 외",
+    "[인사]교육부 外"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 63.3,
+   "score_parts": {
+    "확산도": 33.0,
+    "논조 폭": 5.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3,
+    "주요 기관": 12
+   },
+   "streak_days": 1,
+   "source_count": 4,
+   "leans": [
+    "중도",
+    "보수"
+   ],
+   "official": false,
+   "title_only": false,
+   "sources": [
+    {
+     "source": "에듀프레스",
+     "lean": "중도",
+     "type": "교육전문지",
+     "country": "한국",
+     "url": "https://www.edupress.kr/news/articleView.html?idxno=30786",
+     "title": "“교육부 장관 응답하라”.. 청소년 교복 행진, 삼권분립 훼손 공개 질의"
+    },
+    {
+     "source": "동아일보",
+     "lean": "보수",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yTkxWUXp1Y3QyUEk3WWhTanUwRjZ0a2xNRndVcGtyQ2JMSTRqRnh0ai1SdVdlRVRnRjlMLWZONnlPbjdCYUFlc0NtQU9CWE9xMmFacFRsU2F1cmsyVmM5anNiNDkwQlU5d3RDZVBEcGt3Rzlq0gFmQVVfeXFMTjFmZEZXYk5zSm9JM1RxVnV2c0p3eUZJOWVRYTVmeGlacFZKOWRxcTh4ZVBxMU5OcXRyS3Nyellud1gzUU40RFplVGFmLVo2dHplQjRKT1dhMXVzdEZONlczSkFnV3RB?oc=5",
+     "title": "[인사]교육부 外"
+    },
+    {
+     "source": "핀포인트뉴스",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81TjVuU1BaLXVKMWxva0ZaNFhtWDFIRUJDSEM2dExQc1czR3J2QnNjWVNVMmkxbTJVTGtSbnZEdnpwRlF2VWttUktTeTFpaUpwZnk2MkdOTlhqaDdXTUdhd2EzdExYWXdsQWJrVjN1WG9wMjDSAXdBVV95cUxPMlpqRVZ6dDNGX3N2bXQ4NUJYQ1p0WUJIaXFoTWJwNlFvWlhmRFM3WEtEOTFqNklBQnBLNUcxZl8zbHVpTDZtUTNWN0JXS3NKemlvcUlvcUNMRDRYN2pBYWtxVWF5amFOZUVxWEJBSHhzeUhJbFgzUQ?oc=5",
+     "title": "[인사] 교육부"
+    },
+    {
+     "source": "뉴스데일리",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92WFdSRHBOTFVkemc4LWY5LXUzUEJJSFdlc1A2eV9XYTNCSnh5LV8yTXltOXYyWVJVSU81Z090cHdQakdXa3R1VkpzZW9mdDRJSUw1S0VIUXlDVlpKdzNtZXVHV21FTl9OS180?oc=5",
+     "title": "[인사] 교육부 외"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-26-d94",
    "region": "domestic",
    "field": "교육정책",
    "title": "경기도교육청, ‘폰프리 100일의 기적’ 우수",
@@ -115,63 +178,7 @@
    ]
   },
   {
-   "key": "2026-12-26-d64",
-   "region": "domestic",
-   "field": "교육정책",
-   "title": "[인사] 교육부 외",
-   "summary": [
-    "[인사] 교육부 외",
-    "[인사]교육부 外",
-    "[인사] 교육부"
-   ],
-   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-   "perspective": null,
-   "tags": [],
-   "score": 53.7,
-   "score_parts": {
-    "확산도": 28.4,
-    "논조 폭": 0.0,
-    "지속성": 0,
-    "공식성": 0,
-    "현장 관련성": 13.3,
-    "주요 기관": 12
-   },
-   "streak_days": 1,
-   "source_count": 3,
-   "leans": [
-    "보수"
-   ],
-   "official": false,
-   "title_only": true,
-   "sources": [
-    {
-     "source": "동아일보",
-     "lean": "보수",
-     "type": "언론",
-     "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yTkxWUXp1Y3QyUEk3WWhTanUwRjZ0a2xNRndVcGtyQ2JMSTRqRnh0ai1SdVdlRVRnRjlMLWZONnlPbjdCYUFlc0NtQU9CWE9xMmFacFRsU2F1cmsyVmM5anNiNDkwQlU5d3RDZVBEcGt3Rzlq0gFmQVVfeXFMTjFmZEZXYk5zSm9JM1RxVnV2c0p3eUZJOWVRYTVmeGlacFZKOWRxcTh4ZVBxMU5OcXRyS3Nyellud1gzUU40RFplVGFmLVo2dHplQjRKT1dhMXVzdEZONlczSkFnV3RB?oc=5",
-     "title": "[인사]교육부 外"
-    },
-    {
-     "source": "핀포인트뉴스",
-     "lean": "미분류",
-     "type": "언론",
-     "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81TjVuU1BaLXVKMWxva0ZaNFhtWDFIRUJDSEM2dExQc1czR3J2QnNjWVNVMmkxbTJVTGtSbnZEdnpwRlF2VWttUktTeTFpaUpwZnk2MkdOTlhqaDdXTUdhd2EzdExYWXdsQWJrVjN1WG9wMjDSAXdBVV95cUxPMlpqRVZ6dDNGX3N2bXQ4NUJYQ1p0WUJIaXFoTWJwNlFvWlhmRFM3WEtEOTFqNklBQnBLNUcxZl8zbHVpTDZtUTNWN0JXS3NKemlvcUlvcUNMRDRYN2pBYWtxVWF5amFOZUVxWEJBSHhzeUhJbFgzUQ?oc=5",
-     "title": "[인사] 교육부"
-    },
-    {
-     "source": "뉴스데일리",
-     "lean": "미분류",
-     "type": "언론",
-     "country": "한국",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92WFdSRHBOTFVkemc4LWY5LXUzUEJJSFdlc1A2eV9XYTNCSnh5LV8yTXltOXYyWVJVSU81Z090cHdQakdXa3R1VkpzZW9mdDRJSUw1S0VIUXlDVlpKdzNtZXVHV21FTl9OS180?oc=5",
-     "title": "[인사] 교육부 외"
-    }
-   ]
-  },
-  {
-   "key": "2026-12-26-g07",
+   "key": "2026-12-26-g10",
    "region": "global",
    "field": "교육정책",
    "title": "News from the world of Ed",
@@ -229,7 +236,7 @@
    "field": "교육정책",
    "issues": [
     {
-     "key": "2026-12-26-d98",
+     "key": "2026-12-26-d97",
      "region": "domestic",
      "field": "교육정책",
      "title": "경기교육청, 사회서비스원과 가족돌봄청소년 발굴",
@@ -285,7 +292,7 @@
      ]
     },
     {
-     "key": "2026-12-26-g12",
+     "key": "2026-12-26-g15",
      "region": "global",
      "field": "교육정책",
      "title": "Kazakhstan concludes 2026",
@@ -296,16 +303,16 @@
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
      "tags": [],
-     "score": 41.7,
+     "score": 35.8,
      "score_parts": {
-      "확산도": 28.4,
+      "확산도": 22.5,
       "논조 폭": 0.0,
       "지속성": 0,
       "공식성": 0,
       "현장 관련성": 13.3
      },
      "streak_days": 1,
-     "source_count": 3,
+     "source_count": 2,
      "leans": [],
      "official": false,
      "title_only": true,
@@ -324,14 +331,6 @@
        "type": "언론",
        "country": "미국",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanpKcDJkNXEzanYwZHJ0QmNtLVJOdGpucXJBeFNHT1Z6RnJQRTZhSXJQelpJX1NwSWJSbE9zR1RDMWJBUzMtaS1YdGRKQkh5SkgtdlBncHdKeDNqZzV2VTd6aU5qV2M1ZHhQcEFjZ2hnNGZmZm9Nd0xyZDN6S2RUeldkR2ZrQXZyTVgwTnk4ME9Gc0dUX0JNWTkxWFZPek5jY0hz0gGjAUFVX3lxTE1rZzNxazk1UjJBVHFMVGVvOWlCNkVYNV9sY0RET242elZLUjFaeGgxa2NWRW02V3o2Ykh5ZGoxZ05NQTVoMnZvMGhUWHd1dWhVU2Rrd2VMZU1YQkRWbmcta0dJYXZ4OTZGbzVwU1REeFM3Tkg2LVdUWUU3UjVMdlJOUkUzYm1wTDBmZnk4bF9EMkRHTWhnQ05LT2V2TWNrRkZLOEE?oc=5",
-       "title": "Kazakhstan concludes 2026 chairmanship of UNESCO Asia-Pacific Group"
-      },
-      {
-       "source": "jiji press",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "영국",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SSFotd29OLTY3TlM1NTlDYzlBLV9VRDJkQVZvUXlDMnFzRlI0Zm9LWmlwbmZlbnZuOGdRenY3R1l2MVZxX1NPODllX1VqQ0hrdzc3ZzdwWEdmUEplSm1Cd2pBNnR2Um1lLWZnSkdYbFZYWlMtU3ZRdXZzd1NJQQ?oc=5",
        "title": "Kazakhstan concludes 2026 chairmanship of UNESCO Asia-Pacific Group"
       }
      ]
@@ -430,7 +429,7 @@
    "field": "학생인권·생활지도",
    "issues": [
     {
-     "key": "2026-12-26-d101",
+     "key": "2026-12-26-d100",
      "region": "domestic",
      "field": "학생인권·생활지도",
      "title": "교사 고소당하자 경찰서 간 안민석…\"교권보호 ",
@@ -648,7 +647,7 @@
      ]
     },
     {
-     "key": "2026-12-26-d87",
+     "key": "2026-12-26-d86",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "해남교육지원청·해남군, 교육혁신선도지역 공모 ",
@@ -723,42 +722,7 @@
      ]
     },
     {
-     "key": "2026-12-26-d192",
-     "region": "domestic",
-     "field": "사회정서·청소년",
-     "title": "세종광역정신건강복지센터, 생명존중 뮤지컬에 학",
-     "summary": [
-      "세종광역정신건강복지센터, 생명존중 뮤지컬에 학생 1671명 참여"
-     ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 27.5,
-     "score_parts": {
-      "확산도": 14.2,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 1,
-     "leans": [],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "메디포뉴스",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03R3ZWT01URnpoMFBqeXlCV052amxEdzV5aW5kUGk2cHcyWDZvTkxPQng2U3EyVEFPOThuWTYyRjRkcWJIeEh5WUROSUdXZ2JadTAxVEdYTmVMUHpPUmw2a2tMTjg?oc=5",
-       "title": "세종광역정신건강복지센터, 생명존중 뮤지컬에 학생 1671명 참여"
-      }
-     ]
-    },
-    {
-     "key": "2026-12-26-d194",
+     "key": "2026-12-26-d193",
      "region": "domestic",
      "field": "사회정서·청소년",
      "title": "원주세브란스기독병원 김문영 병원장, 청소년 마",
@@ -910,44 +874,7 @@
      ]
     },
     {
-     "key": "2026-12-26-d205",
-     "region": "domestic",
-     "field": "사회·복지",
-     "title": "경북도, 새해 저출생 극복에 4134억 투입.",
-     "summary": [
-      "경북도, 새해 저출생 극복에 4134억 투입...역대 최대 규모"
-     ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 27.5,
-     "score_parts": {
-      "확산도": 14.2,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 1,
-     "leans": [
-      "보수"
-     ],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "조선일보",
-       "lean": "보수",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd2V1LXNqazhEaEZnd1plRkFaRF9QVXBBamFEaTZCbERoclBVRzVFcXEzbTdzV0FaTjFyOUoxNTdYbDN0SHZLN0ZESFNNbDhXbHhySkdzRVpnSzdVQ0xCY3hNRkhfZFh6YzJGS0NqU0tKX3dEckNnQXhwanlLX3FacEVScDhNZU9zX0ZpMjF3ZWg?oc=5",
-       "title": "경북도, 새해 저출생 극복에 4134억 투입...역대 최대 규모"
-      }
-     ]
-    },
-    {
-     "key": "2026-12-26-d208",
+     "key": "2026-12-26-d210",
      "region": "domestic",
      "field": "사회·복지",
      "title": "[패트롤]경북도-경북개발공사-경북교사노동조합-",
@@ -986,31 +913,31 @@
  ],
  "topics": [
   {
-   "key": "2026-12-26-d95",
-   "label": "경기도교육청, ‘폰프리 100일의 기적’ 우수",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-26-d64",
-   "label": "[인사] 교육부 외",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-26-d98",
-   "label": "경기교육청, 사회서비스원과 가족돌봄청소년 발굴",
+   "key": "2026-12-26-d00",
+   "label": "“교육부 장관 응답하라”.. 청소년 교복 행진",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-26-d94",
+   "label": "경기도교육청, ‘폰프리 100일의 기적’ 우수",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-26-d97",
+   "label": "경기교육청, 사회서비스원과 가족돌봄청소년 발굴",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-26-d93",
    "label": "경기도교육청-경기도사회서비스원, 교육과 돌봄의",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-d96",
+   "key": "2026-12-26-d95",
    "label": "경기도교육청, 영유아 체험정보 누리집 ‘해봄길",
    "region": "domestic",
    "streak_days": 1
@@ -1028,14 +955,8 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-g07",
+   "key": "2026-12-26-g10",
    "label": "News from the world of Ed",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-26-g12",
-   "label": "Kazakhstan concludes 2026",
    "region": "global",
    "streak_days": 1
   },
@@ -1046,14 +967,14 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-d00",
-   "label": "“교육부 장관 응답하라”.. 청소년 교복 행진",
+   "key": "2026-12-26-d63",
+   "label": "“국회·법원 단어 쓰지 마라”…교육부 지침에 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-d63",
-   "label": "“국회·법원 단어 쓰지 마라”…교육부 지침에 ",
+   "key": "2026-12-26-d64",
+   "label": "교육부, 졸업 뒤 확정된 학폭도 대입 반영 추",
    "region": "domestic",
    "streak_days": 1
   },
@@ -1064,31 +985,25 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-d66",
-   "label": "교육부, 졸업 뒤 확정된 학폭도 대입 반영 추",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-26-d75",
+   "key": "2026-12-26-d74",
    "label": "호치민시 학교, 재검토되지 않은 2개의 다른 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-d93",
+   "key": "2026-12-26-d92",
    "label": "경기도교육청, 김정호 KAIST 교수 초청 강",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-d97",
+   "key": "2026-12-26-d96",
    "label": "경기도교육청, 직업계고 지역산업 연계 수업 성",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-d100",
+   "key": "2026-12-26-d99",
    "label": "안민석 경기교육감, 학교 현장 불합리 개선… ",
    "region": "domestic",
    "streak_days": 1
@@ -1103,6 +1018,12 @@
    "key": "2026-12-26-d175",
    "label": "우아한형제들, 배민아카데미 ‘AI 교육’ 주목",
    "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-26-g15",
+   "label": "Kazakhstan concludes 2026",
+   "region": "global",
    "streak_days": 1
   },
   {
@@ -1136,26 +1057,20 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-g89",
+   "key": "2026-12-26-g88",
    "label": "Worcester Schools Approve",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-g93",
+   "key": "2026-12-26-g92",
    "label": "PWDs struggle to access e",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-26-g97",
+   "key": "2026-12-26-g96",
    "label": "Craven schools announce n",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-26-g116",
-   "label": "UNESCO Warns Mediterranea",
    "region": "global",
    "streak_days": 1
   },
@@ -1462,6 +1377,18 @@
   {
    "key": "2026-12-26-d52",
    "label": "“한미 동맹 강화-北비핵화 공동 목표”…루비오",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-26-d53",
+   "label": "‘기독교’ 김민석-장동혁, 성탄절에 보인 각각",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-26-d54",
+   "label": "北, 명간군 지방공장 준공…내년 경제 ‘안정·",
    "region": "domestic",
    "streak_days": 1
   }
