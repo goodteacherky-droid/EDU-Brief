@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T04:38+09:00",
+ "generated_at": "2026-12-27T05:03+09:00",
  "replayed_at": null,
  "mode": "partial",
  "site": {
@@ -10,24 +10,24 @@
  "overview": [],
  "stats": {
   "articles": 420,
-  "sources": 284,
-  "issues": 332,
+  "sources": 288,
+  "issues": 333,
   "domestic": 260,
   "global": 160,
   "by_lean": {
-   "중도": 15,
-   "미분류": 258,
+   "중도": 16,
+   "미분류": 261,
    "보수": 6,
    "진보": 4,
    "해당없음": 1
   },
   "by_type": {
    "교육전문지": 3,
-   "언론": 280,
+   "언론": 284,
    "연구·국제기구": 1
   },
   "by_country": {
-   "한국": 67,
+   "한국": 68,
    "미국": 11,
    "싱가포르·아시아": 1
   }
@@ -43,17 +43,17 @@
   }
  ],
  "llm_errors": [
-  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQuPiNwnxAF8jzwTpzwC, path: /v1/messages, type: authentication_error)",
-  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQuUHh2Gs19XqzxQsB4k, path: /v1/messages, type: authentication_error)",
-  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQuUb91j84gNoUtaeYLp, path: /v1/messages, type: authentication_error)",
-  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQuUbHSVpTB61Ur4k74f, path: /v1/messages, type: authentication_error)",
-  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQuUbS7bN6DKFh5fH7uw, path: /v1/messages, type: authentication_error)",
-  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQuYrRsshBB8cgVCBNng, path: /v1/messages, type: authentication_error)",
-  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQuYrZZgZtrTV6t212ow, path: /v1/messages, type: authentication_error)"
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQwEtsx4u8yEV8KdsvgN, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQwKTtS7KERAS81YDoHp, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQwKiM5jNMJbZ9KiW2YD, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQwKibheXkNEVycyhiEB, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQwKirbF25yYxowcpJaW, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQwQ2z7Nz1P2Fbr9ZZFm, path: /v1/messages, type: authentication_error)",
+  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiQwQ3Dk2QPrghSEpzbbS, path: /v1/messages, type: authentication_error)"
  ],
  "top": [
   {
-   "key": "2026-12-27-d26",
+   "key": "2026-12-27-d27",
    "region": "domestic",
    "field": "교육정책",
    "title": "교육부, 전국 380개 대학에 ‘해외 IP 제",
@@ -151,7 +151,7 @@
    ]
   },
   {
-   "key": "2026-12-27-d34",
+   "key": "2026-12-27-d35",
    "region": "domestic",
    "field": "교육정책",
    "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경",
@@ -248,7 +248,7 @@
    ]
   },
   {
-   "key": "2026-12-27-g35",
+   "key": "2026-12-27-g41",
    "region": "global",
    "field": "교육정책",
    "title": "2027 Education Budget hit",
@@ -314,7 +314,7 @@
    "field": "교육정책",
    "issues": [
     {
-     "key": "2026-12-27-d27",
+     "key": "2026-12-27-d28",
      "region": "domestic",
      "field": "교육정책",
      "title": "경기도교육청, '올림픽 메달리스트 3명 배출'",
@@ -410,7 +410,7 @@
      ]
     },
     {
-     "key": "2026-12-27-g11",
+     "key": "2026-12-27-g13",
      "region": "global",
      "field": "교육정책",
      "title": "NDC Accuses Tinubu, APC O",
@@ -463,7 +463,7 @@
      ]
     },
     {
-     "key": "2026-12-27-g61",
+     "key": "2026-12-27-g67",
      "region": "global",
      "field": "교육정책",
      "title": "RTD coverage of the Virgi",
@@ -516,7 +516,7 @@
      ]
     },
     {
-     "key": "2026-12-27-g06",
+     "key": "2026-12-27-g08",
      "region": "global",
      "field": "교육정책",
      "title": "NEW YORK: Teenager died b",
@@ -565,7 +565,7 @@
    "field": "학생인권·생활지도",
    "issues": [
     {
-     "key": "2026-12-27-d75",
+     "key": "2026-12-27-d79",
      "region": "domestic",
      "field": "학생인권·생활지도",
      "title": "싸우지 않고 이기는 교권을 위하여- ‘교권회복",
@@ -600,41 +600,6 @@
        "title": "싸우지 않고 이기는 교권을 위하여- ‘교권회복’이라는 치료를 넘어 ‘교권존중’의 문화로"
       }
      ]
-    },
-    {
-     "key": "2026-12-27-d87",
-     "region": "domestic",
-     "field": "학생인권·생활지도",
-     "title": "“교권추락과 교실붕괴를 야기하는 학생인권조례를",
-     "summary": [
-      "“교권추락과 교실붕괴를 야기하는 학생인권조례를 폐지하라”"
-     ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 27.5,
-     "score_parts": {
-      "확산도": 14.2,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 1,
-     "leans": [],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "스카이데일리",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OVW1MTzVES1FJczFySGFCQUo0Q2hjT2hiT0xhMUxqOG9iWm5YQmMwb0RLcFFSMjhBV2RDbUU4Z1JxWHBGampmR1d3SEZMT0ZMZUQ4dVpXeTZaTjNUcUVZWmpHUTdvbDJjWnFQa1FhVTg2Qmx1Rl9oa3ZlUi1NWUE?oc=5",
-       "title": "“교권추락과 교실붕괴를 야기하는 학생인권조례를 폐지하라”"
-      }
-     ]
     }
    ]
   },
@@ -642,7 +607,7 @@
    "field": "AI·에듀테크",
    "issues": [
     {
-     "key": "2026-12-27-d41",
+     "key": "2026-12-27-d42",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "경기도 직업계고, 산업현장 문제 해결형 교육 ",
@@ -704,7 +669,7 @@
      ]
     },
     {
-     "key": "2026-12-27-d67",
+     "key": "2026-12-27-d70",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "이 대통령 \"AI는 생존 도구‥교육 성과 비례",
@@ -799,6 +764,61 @@
      ]
     },
     {
+     "key": "2026-12-27-d24",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "안민석 경기교육감 \"교육장관 공백 한 달 넘어",
+     "summary": [
+      "안민석 경기교육감 \"교육장관 공백 한 달 넘어…조속히 지명해야\"",
+      "안민석 \"교육수장 공백 답답…장관 후보 속히 지명해야\""
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 53.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "동방일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RUlJ3dk1QS2FDNVhQQ2dPdWhFQTlJdFlsWFRWLTlGU0pGYWhTR2JYOVhBOHM1STlva3RtMEdSQWN1YVFXaFdnc09NU0c0SklsSTg5MUNGMXUwUTR1bjVUMTJ5UDlpQk5md21PVUl1c05PMVE?oc=5",
+       "title": "안민석 \"교육수장 공백 답답…장관 후보 속히 지명해야\""
+      },
+      {
+       "source": "뉴스1",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91N0lRQWxrdVpwWkhxSmtxbUc0TFpjVHc0c3UtQlN3d25hRlhCdDA4cFJJYWFid1E0cUd2M3VRbllCS20zc3dXMEdXelgtT25xc0VLR1FB?oc=5",
+       "title": "안민석 경기교육감 \"교육장관 공백 한 달 넘어…조속히 지명해야\""
+      },
+      {
+       "source": "파이낸셜뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByTGVuZW1TLWZVVVMwUEVlNm5NU1V6LUhHUTM5dHlOa01oUWRYSlhOT01EZE94X200ampRQm1BenIxd3ZMX09DT3NxcFJxU240ZVhNUW1BbGw0QQ?oc=5",
+       "title": "안민석 경기교육감 \"교육장관 공백 한 달 넘어…조속히 지명해야\""
+      }
+     ]
+    },
+    {
      "key": "2026-12-27-d17",
      "region": "domestic",
      "field": "AI·에듀테크",
@@ -854,30 +874,33 @@
        "title": "“중고생들도 교복 입고 거리로···엄중한 시기, 교육장관 없어 답답”"
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "field": "사회정서·청소년",
+   "issues": [
     {
-     "key": "2026-12-27-d23",
+     "key": "2026-12-27-d109",
      "region": "domestic",
-     "field": "AI·에듀테크",
-     "title": "안민석 경기교육감 \"교육장관 공백 한 달 넘어",
+     "field": "사회정서·청소년",
+     "title": "이재명 대통령, 이틀 연속 SNS서 “해외 A",
      "summary": [
-      "안민석 경기교육감 \"교육장관 공백 한 달 넘어…조속히 지명해야\"",
-      "안민석 \"교육수장 공백 답답…장관 후보 속히 지명해야\""
+      "이재명 대통령, 이틀 연속 SNS서 “해외 AI 의존 안 돼”…모두아이 강조"
      ],
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
      "tags": [],
-     "score": 47.8,
+     "score": 27.5,
      "score_parts": {
-      "확산도": 22.5,
+      "확산도": 14.2,
       "논조 폭": 0.0,
       "지속성": 0,
       "공식성": 0,
-      "현장 관련성": 13.3,
-      "주요 기관": 12
+      "현장 관련성": 13.3
      },
      "streak_days": 1,
-     "source_count": 2,
+     "source_count": 1,
      "leans": [
       "중도"
      ],
@@ -885,20 +908,12 @@
      "title_only": true,
      "sources": [
       {
-       "source": "동방일보",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RUlJ3dk1QS2FDNVhQQ2dPdWhFQTlJdFlsWFRWLTlGU0pGYWhTR2JYOVhBOHM1STlva3RtMEdSQWN1YVFXaFdnc09NU0c0SklsSTg5MUNGMXUwUTR1bjVUMTJ5UDlpQk5md21PVUl1c05PMVE?oc=5",
-       "title": "안민석 \"교육수장 공백 답답…장관 후보 속히 지명해야\""
-      },
-      {
-       "source": "뉴스1",
+       "source": "경기신문",
        "lean": "중도",
        "type": "언론",
        "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91N0lRQWxrdVpwWkhxSmtxbUc0TFpjVHc0c3UtQlN3d25hRlhCdDA4cFJJYWFid1E0cUd2M3VRbllCS20zc3dXMEdXelgtT25xc0VLR1FB?oc=5",
-       "title": "안민석 경기교육감 \"교육장관 공백 한 달 넘어…조속히 지명해야\""
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zRzdmSkYyTVdsc0cxOEYyallseFRTRENvY3VIWHFic2JkTG4tZFd1Mkg3Qm90dFZtYi1PWHV3OFEtMkRCQmp5RU1pTGt5NXVUZURvczQ0QWdTeE13MlNpVDR3?oc=5",
+       "title": "이재명 대통령, 이틀 연속 SNS서 “해외 AI 의존 안 돼”…모두아이 강조"
       }
      ]
     }
@@ -946,42 +961,7 @@
      ]
     },
     {
-     "key": "2026-12-27-d36",
-     "region": "domestic",
-     "field": "특수교육·포용",
-     "title": "장애학생도 제약 없이 문화예술 즐긴다…서울시,",
-     "summary": [
-      "장애학생도 제약 없이 문화예술 즐긴다…서울시, 박물관·미술관 체험 지원 확대"
-     ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 27.5,
-     "score_parts": {
-      "확산도": 14.2,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 1,
-     "leans": [],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "피앤피뉴스",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hODhpUzBQbVNWYmU2aGtsYzBJZ19kYjdkY2VORmpQTWwtYmhnaUxzSTRHZ2FpQlpEeGwtQkY3WlZVVnRMY2steV9FV0VkaXd5akJSdzBGWFEyRVpFX0E?oc=5",
-       "title": "장애학생도 제약 없이 문화예술 즐긴다…서울시, 박물관·미술관 체험 지원 확대"
-      }
-     ]
-    },
-    {
-     "key": "2026-12-27-d69",
+     "key": "2026-12-27-d72",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "서울시, 장애학생 박물관·미술관 관람 지원…올",
@@ -1016,7 +996,7 @@
      ]
     },
     {
-     "key": "2026-12-27-d77",
+     "key": "2026-12-27-d82",
      "region": "domestic",
      "field": "특수교육·포용",
      "title": "[주간 전국장애인부모연대] 돌봄 국가책임제·자",
@@ -1047,6 +1027,41 @@
        "country": "한국",
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QZnlUME5ON1UxZVZIbHdZU3ZxQThfVUxFak5rNG1MMGpVOFhnOFl5QVBmUGRHLTdtam0yendpTGR1Um1fU2JCZGN5azVLVm5fUzVLcTN4THNlS2tSY3ZYd3VsTW85YzZzX0hwbE13?oc=5",
        "title": "[주간 전국장애인부모연대] 돌봄 국가책임제·자립지원법 시행 준비…발달장애인 보험 전국 확대 촉구"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-27-d101",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "학폭 피해 학생, 가해 학생 3호 처분에 불복",
+     "summary": [
+      "학폭 피해 학생, 가해 학생 3호 처분에 불복하는 방법은"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "로톡",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lNnRQcVlHSWluZ29naDBQcy1ZbjlQQzlzT0dYMEhGTkxfb3pnbzl4NnVNWDZ4M20yM0ZyNVA2MW9EUFU2NUc2ejl0YmVVVzg?oc=5",
+       "title": "학폭 피해 학생, 가해 학생 3호 처분에 불복하는 방법은"
       }
      ]
     }
@@ -1103,7 +1118,42 @@
      ]
     },
     {
-     "key": "2026-12-27-d46",
+     "key": "2026-12-27-d22",
+     "region": "domestic",
+     "field": "사회·복지",
+     "title": "[데스크 칼럼] 방학이 두려운 부모들, 돌봄은",
+     "summary": [
+      "[데스크 칼럼] 방학이 두려운 부모들, 돌봄은 누구의 몫인가"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "www.sideview.co.kr",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tcW9jSk8wQy1mLTVKZjdhdGtfU0FDdTlhdURKbzZEenV2TTgycWJxMWRrVHM3WTdpU1NrUVp3WTBTMVhjRWVUbkpYTEFwbGU3c3pIRkt1Y3BSZXp5N0RraFdFempGeTd0NnFrVA?oc=5",
+       "title": "[데스크 칼럼] 방학이 두려운 부모들, 돌봄은 누구의 몫인가"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-27-d47",
      "region": "domestic",
      "field": "사회·복지",
      "title": "내년 대학 등록금 최대 2.84% 인상…지역 ",
@@ -1138,7 +1188,7 @@
      ]
     },
     {
-     "key": "2026-12-27-d50",
+     "key": "2026-12-27-d53",
      "region": "domestic",
      "field": "사회·복지",
      "title": "위덕대, AI 시대 돌봄 인재 양성…정보 검증",
@@ -1171,79 +1221,56 @@
        "title": "위덕대, AI 시대 돌봄 인재 양성…정보 검증부터 학술연구까지"
       }
      ]
-    },
-    {
-     "key": "2026-12-27-d56",
-     "region": "domestic",
-     "field": "사회·복지",
-     "title": "[청년발언대] 취업 문턱 앞 경계선지능 청년들",
-     "summary": [
-      "[청년발언대] 취업 문턱 앞 경계선지능 청년들…고용과 복지 사이의 사각지대"
-     ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 27.5,
-     "score_parts": {
-      "확산도": 14.2,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 1,
-     "leans": [],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "청년일보",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15cjhIVkJYNUZJcHdzcVhic1I2NjdLblBVMjVZOHBIVE9WaHcwc2hjLXV1Qk1nZmFIR1lrempZWE5FTjNUUVlWM0NNY1RXMV9oc284OVZTSXZhcnpoQVZmdGc0ekRGMVE?oc=5",
-       "title": "[청년발언대] 취업 문턱 앞 경계선지능 청년들…고용과 복지 사이의 사각지대"
-      }
-     ]
     }
    ]
   }
  ],
  "topics": [
   {
-   "key": "2026-12-27-d26",
+   "key": "2026-12-27-d27",
    "label": "교육부, 전국 380개 대학에 ‘해외 IP 제",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d34",
+   "key": "2026-12-27-d35",
    "label": "교육부, 전국 대학에 긴급 보안권고…연세대·경",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d27",
+   "key": "2026-12-27-d28",
    "label": "경기도교육청, '올림픽 메달리스트 3명 배출'",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d41",
+   "key": "2026-12-27-d42",
    "label": "경기도 직업계고, 산업현장 문제 해결형 교육 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d67",
+   "key": "2026-12-27-d70",
    "label": "이 대통령 \"AI는 생존 도구‥교육 성과 비례",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d25",
+   "key": "2026-12-27-d24",
+   "label": "안민석 경기교육감 \"교육장관 공백 한 달 넘어",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-d26",
    "label": "안민석, 교육부 장관 공백 장기화 우려…AI ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-d63",
+   "label": "경기도교육청, ‘폰프리 100일’ 학생 100",
    "region": "domestic",
    "streak_days": 1
   },
@@ -1254,26 +1281,14 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d48",
+   "key": "2026-12-27-d51",
    "label": "안산 대부도 공립형 국제학교, 개교 2년 연기",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d23",
-   "label": "안민석 경기교육감 \"교육장관 공백 한 달 넘어",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-27-d24",
+   "key": "2026-12-27-d25",
    "label": "학생들 거리로…안민석 경기교육감 “장관 없는 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-27-d60",
-   "label": "경기도교육청, ‘폰프리 100일’ 학생 100",
    "region": "domestic",
    "streak_days": 1
   },
@@ -1284,7 +1299,7 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g35",
+   "key": "2026-12-27-g41",
    "label": "2027 Education Budget hit",
    "region": "global",
    "streak_days": 1
@@ -1296,85 +1311,79 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d57",
-   "label": "'고딩형사' 윤경호·김혜윤, 크리스마스 이브 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-27-d59",
+   "key": "2026-12-27-d62",
    "label": "이재명 대통령 “AI 활용 못하면 생존 어려워",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g11",
+   "key": "2026-12-27-g13",
    "label": "NDC Accuses Tinubu, APC O",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g61",
+   "key": "2026-12-27-g67",
    "label": "RTD coverage of the Virgi",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d20",
+   "key": "2026-12-27-d21",
    "label": "안민석 “장관 없는 교육부”…14개월짜리 장관",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d32",
+   "key": "2026-12-27-d33",
    "label": "안민석 “중고생까지 거리 나설 상황인데”…교육",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d64",
+   "key": "2026-12-27-d67",
    "label": "경기도교육청, 2028년 중학교 입학·배정 통",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d66",
+   "key": "2026-12-27-d69",
    "label": "경기도교육청, 직업계고 캡스톤디자인 수업 성과",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d100",
-   "label": "경기교육청, 전국 최초 벽깨기협력관 제도 본격",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-27-d111",
-   "label": "교육부, 2030년까지 국공립 4459개교에 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-27-d112",
-   "label": "경기도교육청, 경기도 영유아 체험정보 누리집 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-27-d113",
-   "label": "계명대 하지원 팀장, '대학 간 교류·협력' ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-27-d121",
+   "key": "2026-12-27-d98",
    "label": "대학 연구부정 발생부터 자체 판정까지 투명하게",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d124",
+   "key": "2026-12-27-d103",
+   "label": "경기교육청, 전국 최초 벽깨기협력관 제도 본격",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-d113",
+   "label": "교육부, 2030년까지 국공립 4459개교에 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-d114",
+   "label": "경기도교육청, 경기도 영유아 체험정보 누리집 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-d115",
+   "label": "계명대 하지원 팀장, '대학 간 교류·협력' ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-d145",
    "label": "경기도교육청, 사회서비스원과 '가족돌봄청소년 ",
    "region": "domestic",
    "streak_days": 1
@@ -1386,79 +1395,79 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d82",
+   "key": "2026-12-27-d87",
    "label": "영덕교육지원청, 문화예술 체험·상담 역량 강화",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g06",
+   "key": "2026-12-27-g08",
    "label": "NEW YORK: Teenager died b",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g10",
+   "key": "2026-12-27-g12",
    "label": "State launching pilot to ",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g21",
-   "label": "Bengal to upgrade 12,000 ",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-27-g22",
-   "label": "Himachal approves school-",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-27-g23",
-   "label": "Can Tho brings science, t",
+   "key": "2026-12-27-g20",
+   "label": "KICD begins Grade 11 text",
    "region": "global",
    "streak_days": 1
   },
   {
    "key": "2026-12-27-g28",
-   "label": "Teacher had ‘inappropriat",
+   "label": "Himachal approves school-",
    "region": "global",
    "streak_days": 1
   },
   {
    "key": "2026-12-27-g29",
+   "label": "Can Tho brings science, t",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-g34",
+   "label": "Teacher had ‘inappropriat",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-g36",
    "label": "Karua faults Ruto over ed",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g52",
+   "key": "2026-12-27-g59",
    "label": "Once-controversial grant ",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g55",
+   "key": "2026-12-27-g62",
    "label": "More than 12,000 assaults",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g58",
+   "key": "2026-12-27-g64",
    "label": "Meta data center brings h",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g63",
+   "key": "2026-12-27-g69",
    "label": "Google will turn off AI f",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-g101",
+   "key": "2026-12-27-g107",
    "label": "SEC warns schools that AI",
    "region": "global",
    "streak_days": 1
@@ -1566,62 +1575,62 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d21",
-   "label": "기존 지식을 바탕으로 학습 내용을 구성하고 수",
+   "key": "2026-12-27-d20",
+   "label": "외국어 능력을 향상시켜 전문적인 역량을 강화하",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-27-d22",
+   "label": "[데스크 칼럼] 방학이 두려운 부모들, 돌봄은",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-d23",
    "label": "시흥 함현고, 지역-학교 상생을 위한 정책을 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d28",
+   "key": "2026-12-27-d29",
    "label": "아산교육지원청, 교육공동체와 함께하는 아침 등",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d29",
+   "key": "2026-12-27-d30",
    "label": "특수교육 학부모들 \"장애학생 인권·이동권 보장",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d30",
+   "key": "2026-12-27-d31",
    "label": "대건高 장현갑 교사 `올해의 스승상`",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d31",
+   "key": "2026-12-27-d32",
    "label": "청평초교 막내들 수목원행, 언니 오빤 세금교육",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d33",
+   "key": "2026-12-27-d34",
    "label": "지방 정부는 여러 분교에서 가르치는 교사들의 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d35",
+   "key": "2026-12-27-d36",
    "label": "[기획] 충북 소년체전, 아 옛날이여… 그때가",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d36",
-   "label": "장애학생도 제약 없이 문화예술 즐긴다…서울시,",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
    "key": "2026-12-27-d37",
-   "label": "테슬라, 중국 내 AI 교육 센터 본격 가동…",
+   "label": "폴리텍대학, '피지컬 인공지능(AI) 센터가 ",
    "region": "domestic",
    "streak_days": 1
   },
@@ -1633,61 +1642,67 @@
   },
   {
    "key": "2026-12-27-d39",
-   "label": "\"AI가 다 해주는데 생각은 누가?\"…인천교육",
+   "label": "현대차그룹, ‘H-점프스쿨 인도네시아’1기 발",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-27-d40",
+   "label": "\"AI가 다 해주는데 생각은 누가?\"…인천교육",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-d41",
    "label": "李대통령 \"외국 AI에 목숨줄 맡길 수 없어\"",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d42",
+   "key": "2026-12-27-d43",
    "label": "평균 14개월짜리 장관으로 교육을 바꿀 수 있",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d43",
+   "key": "2026-12-27-d44",
    "label": "바둑뉴스 보도자료",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d44",
-   "label": "학습지 3사 지난해 모두 적자…웅진은 상조로 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
    "key": "2026-12-27-d46",
-   "label": "내년 대학 등록금 최대 2.84% 인상…지역 ",
+   "label": "[2026 송년 오비추어리③] 책임총리 이해찬",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-27-d47",
-   "label": "용인시의회 오수정 의원 대표 발의 ‘용인시 인",
+   "label": "내년 대학 등록금 최대 2.84% 인상…지역 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-27-d48",
+   "label": "진짜 리더는 조용한 엔지니어에 가깝다",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-27-d49",
-   "label": "사천시청소년상담복지센터 삼천포중앙고등학교에서 ",
+   "label": "용인시의회 오수정 의원 대표 발의 ‘용인시 인",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-27-d50",
-   "label": "위덕대, AI 시대 돌봄 인재 양성…정보 검증",
+   "label": "봉화경찰서-교육지원청, 봉화초등학교·통학로 합",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-27-d51",
-   "label": "AI 배우면 학습비 준다…이 대통령 \"국민에게",
+   "key": "2026-12-27-d52",
+   "label": "사천시청소년상담복지센터 삼천포중앙고등학교에서 ",
    "region": "domestic",
    "streak_days": 1
   }
