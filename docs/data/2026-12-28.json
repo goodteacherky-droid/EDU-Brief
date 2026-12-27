@@ -1,0 +1,1663 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T04:36+09:00",
+ "replayed_at": null,
+ "mode": "partial",
+ "site": {
+  "title": "교육·사회 데일리 브리핑",
+  "subtitle": "국내·해외 교육과 사회 이슈를 매일 아침 정리합니다"
+ },
+ "overview": [],
+ "stats": {
+  "articles": 420,
+  "sources": 305,
+  "issues": 366,
+  "domestic": 260,
+  "global": 160,
+  "by_lean": {
+   "보수": 7,
+   "미분류": 274,
+   "중도": 18,
+   "진보": 6
+  },
+  "by_type": {
+   "언론": 301,
+   "교육전문지": 4
+  },
+  "by_country": {
+   "한국": 42,
+   "미국": 9
+  }
+ },
+ "failures": [
+  {
+   "source": "The Guardian",
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/education/rss"
+  },
+  {
+   "source": "The Guardian",
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/society/rss"
+  }
+ ],
+ "llm_errors": [
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSo3Axpwj2DeA3yRWim6, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSo7kEvZeBthtvCqKFrk, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSo7ko9sTp7K6k5EszqW, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSo7mCih56ifcvtGhXj4, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSo7mcmwqS37A9PLnGDp, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSo7n2aLem4fT1XHJHnR, path: /v1/messages, type: authentication_error)",
+  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiSoCK1WzGFJQna76TfJd, path: /v1/messages, type: authentication_error)"
+ ],
+ "top": [
+  {
+   "key": "2026-12-28-d61",
+   "region": "domestic",
+   "field": "교육정책",
+   "title": "경기도교육청, 20여 년간 스노보드 꿈나무 키",
+   "summary": [
+    "경기도교육청, 20여 년간 스노보드 꿈나무 키워온 호산 스님에게 감사패",
+    "지자체기사 경기도교육청, ‘달마배 스노보드 대회’ 호산 스님에게 감사패 수여",
+    "경기도교육청, 체육인재 육성 호산 스님에 감사패…20여 년간 동계스포츠 지원"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 65.2,
+   "score_parts": {
+    "확산도": 39.9,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3,
+    "주요 기관": 12
+   },
+   "streak_days": 1,
+   "source_count": 6,
+   "leans": [],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "시사앤피플",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RYURmX1dQOTJlSzJNcExhVjM0NE5iaGhsRmRqQl9tMzJVXzk4Y0RoT2JSa3pDRU9mVThIeVRRemtUdjhEb1BIRWZfbEVwbFlDTWpKVNIBZEFVX3lxTE1yWTBfT2FMeUZOOGRVcnlSenVQQmJnVDFJNmFCNWhFUGRSN1RkZDN4ckJPOHB1a29Sdjhnd2RMVXZUNVFLQUtoUVRNRTRybWtWcWY4aW9nNWJyOFYxTmJuY3VtTTA?oc=5",
+     "title": "경기도교육청, 체육인재 육성에 헌신한 호산 스님에게 감사패 수여:시사앤피플"
+    },
+    {
+     "source": "선데이뉴스신문",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85VHROczIwa3pBY2J1cmEtU3g1T1VGa3NHUkoxYTlEeUtveEJGRkxyNUMwSDFfSEtXLURGMjRCRjMxVkxVbkJCdk4xZkdoUWgzRE04WkNRbFBDSGM?oc=5",
+     "title": "경기도교육청, ‘20년 스노보드 인재 육성’ 호산 스님에 감사패"
+    },
+    {
+     "source": "민중의소리",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NdjI2UENnU3AyRkpMd21RYTVlMFJhVUFpSXNsTVZQaUg3RURLcTF5U3FoMnhQejlLNGs1S1FWWFZGVXV2XzlORUp6SQ?oc=5",
+     "title": "지자체기사 경기도교육청, ‘달마배 스노보드 대회’ 호산 스님에게 감사패 수여"
+    },
+    {
+     "source": "발리볼코리아닷컴",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zUEJvRWlXRzZNR2lJekVKVksySHBhdTF1dE1tX2lHWmJlOWVjUkVvZlp0X0IwUnhEdVZaNC1kOFhud2ZwZTJJb2JxWl9kODBaMWpZQlNUUGVDZHFqUFk2cG5UNXNVZFA0cGxwbVdialJNeVHSAXZBVV95cUxNVVJ6RE5LNWFZYnNHdEhPZ2NQMUdwRUh2SFVNWjRockdnMWlnOFNxS2NtTkFMRzJ4VElFXzlleEMyd1lpOHVzNGJFTXFBNzMtN3E2dXcydXVNVVBwUEdMOUZnanhLcXZVaktuVmZHY2gwYmU1VXpB?oc=5",
+     "title": "경기도교육청, 체육인재 육성 호산 스님에 감사패…20여 년간 동계스포츠 지원"
+    },
+    {
+     "source": "글로벌경제신문",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBETmJlSElXcERvSV9oWXVSRE4taklMYUVEV3o2eXlTSlZZUHg1Q0oycUpDbnA0ME4xU0RIVWlPaDJzeFhfUGtpeDAzaFdxdV9PeXNrR1B2bHJOT011Rk9mR2M0RFlmQTNTYjFGTdIBcEFVX3lxTE1ZdG56YVlJQ0FYcFlQdlJWOTYyTFIwQmhBLVBjNmg1NHJpZzVYbHdENEdER2M4dnQ0M1g5bVZ1OUpweFVKNVJnVTlKWVJSTzZEWU1ERGR4TjJDbXY2RmJuRUFjMXROQl9ocjNwYUtQeG8?oc=5",
+     "title": "경기도교육청, 20여 년간 스노보드 꿈나무 키워온 호산 스님에게 감사패"
+    },
+    {
+     "source": "한스경제",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Vam01bEtWS0xXSzRJdldPS21HN0s4VHk0dHRNd2ZCbzlKZU4xTXcxVzVhREVYOVM1SEczWHFWZXRtU1dHalVhQVhrRXBJNGdPQ1oyMGtpbldkU2sxVmE1TmprbVgySjROaGI5btIBb0FVX3lxTE9aYVlDb0tVUnZUTDBwQmpaWlZOTjAwdlJvUVJQTlBKSENRa1dFdS0xTUJCVlQwZm5FaDJwRGxtX0pScUNYV1BjMzVmbTRzSlJOM210UW1kUkJ1TC1qdEFVeDlldWhRRHFLRWRhYVZtQQ?oc=5",
+     "title": "경기도교육청, ‘달마배 스노보드 대회’개최한 호산스님에게 감사패 전달"
+    }
+   ]
+  },
+  {
+   "key": "2026-12-28-d21",
+   "region": "domestic",
+   "field": "교육정책",
+   "title": "경기도교육청, 호산 스님께 '감사패' 수여…안",
+   "summary": [
+    "경기도교육청, 호산 스님에 감사패…유소년·청소년 체육인재 육성 공로",
+    "경기도교육청, 봉선사 주지 호산 스님 감사패 수여",
+    "경기도교육청, 호산 스님께 '감사패' 수여…안민석 \"청소년 체육인재 육성 감사\""
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 53.7,
+   "score_parts": {
+    "확산도": 28.4,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3,
+    "주요 기관": 12
+   },
+   "streak_days": 1,
+   "source_count": 3,
+   "leans": [
+    "중도"
+   ],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "베이비뉴스",
+     "lean": "중도",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJQWVoOXd3R19XNzFCV05zbm1ia0h6cGl5NjBqY054NU4yaUlsa1RVQVNFa3QzU0N1OUhocnp2cE9VV0ZQR0Y3cWlGakRfNFU1bTVUc1pKNTZJY0Y4bkNaNXhiNkhTYlV4T1E4cQ?oc=5",
+     "title": "경기도교육청, 호산 스님에 감사패…유소년·청소년 체육인재 육성 공로"
+    },
+    {
+     "source": "시사 앤 뉴스",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XOUpDR1RNdXpuQmg0T1BtQ0Roc1FXdFhqRnc3TjZEdVlVUE5ETUJUa1ktM2FMMVhIN1BfWWdVR2lrSzVHTUdCMW5ERk0?oc=5",
+     "title": "경기도교육청, 봉선사 주지 호산 스님 감사패 수여"
+    },
+    {
+     "source": "컨슈머타임스",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "한국",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwT0dzc3R3T281c3dKZGJIU29yTGZ3cXJEbEZBZUhBZVBpOWFuWU85VGMwcWl2a1BxMjdsU1djNmxDVDE0Q1FxdWlWSENTeXduemw5YUhGanI0VmU1eDBSM1h1TWR2N1NPb1E?oc=5",
+     "title": "경기도교육청, 호산 스님께 '감사패' 수여…안민석 \"청소년 체육인재 육성 감사\""
+    }
+   ]
+  },
+  {
+   "key": "2026-12-28-g37",
+   "region": "global",
+   "field": "교육정책",
+   "title": "DNA Test: Mike Ezuruonye ",
+   "summary": [
+    "It's unfair to abandon a child you've bonded with - Mike Ezuruonye on DNA brouhaha",
+    "DNA Test: Mike Ezuruonye Says It Is Unfair To Abandon A Child After Years Of Bonding",
+    "DNA: It’s unfair to abandon child you’ve bonded with – Mike Ezuruonye"
+   ],
+   "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+   "perspective": null,
+   "tags": [],
+   "score": 41.7,
+   "score_parts": {
+    "확산도": 28.4,
+    "논조 폭": 0.0,
+    "지속성": 0,
+    "공식성": 0,
+    "현장 관련성": 13.3
+   },
+   "streak_days": 1,
+   "source_count": 3,
+   "leans": [],
+   "official": false,
+   "title_only": true,
+   "sources": [
+    {
+     "source": "GhanaWeb",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa0RxSVhPbUItbE05dVJBekF2a1Fva0gzUGszRUVVaWVscHQ1WU9hT2VYOEVtQzZFSy1fSGJHbmViZUZhcDRVaXVrdWRsOXFTcWxVUk9oeWZTem50Mmk0ZW11eWZpUDQxd2x0c3dVdVNjY1NocjJFb2tRcFlSNzA1d3FQQktKeS1ydU01SDZTaGxVVjVsT2FQc0dEU3ktNHN1RExOUkFLZndYUmxYUmF1TDNHdDFyQWVfX2V5MjVEVUxjT3Nadmo0NXhQQ3F2QXJfcG9nd2E2QXI?oc=5",
+     "title": "It's unfair to abandon a child you've bonded with - Mike Ezuruonye on DNA brouhaha"
+    },
+    {
+     "source": "MyJoyOnline",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWS1zbW1UcVFkb0o5QnRTRDNuLS1WMDJOOU1PX3JZRjFYUUgxTVFTOG9sV2x2dlBBZExMeEV3UTFSSl9iazRhX05SU3Q0eWswekFFSUFnZEs0Y1NocFI0aENsemRYV0hycC1XNl9sVlhsSnJLb1lyMWlLUWM2UkVIaG5DdVlrdzZJc2VEZDJ0T1VVZnlIMTFCSQ?oc=5",
+     "title": "DNA: It’s unfair to abandon child you’ve bonded with – Mike Ezuruonye"
+    },
+    {
+     "source": "Modern Ghana",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSmhfNUEySEZ3bjQtaFJWU19nczlnTEJ3QzBIZHlfQ2N3UzVjSFJaUHVOcmVTSzBUeHhtOVpUUDIzTWYyM0FpSlZPdm1OSHhfMFpTSWh6RVlIZVZQeFlzeThLTzhPTTZMQk1sSnBvdzIwQ2taQl9QcnJ6UC1wMFZRSVd5SF9UMEpmSXZUOUhONzV3OXNkT2w1MVRvemZWNTTSAZ4BQVVfeXFMT1NCbVplMDlWcWlqOWJwWVJfWW1KNDVRbUxLNlVLaWlQc1ZCYktYYzJQV3JseEtEMG5RbGFGWXM1R1JMMkFPZnV1dW0waExMVDQyZ2MzT1pUc3VNRC1tUF94UGFobTNXTWR3WTU4X18yMy1NV3lpSW9sbHU2RjNPS3JFR1BzaHJfcVdab25kd2wzZW5NNGhpaUJpcTB2enc?oc=5",
+     "title": "DNA Test: Mike Ezuruonye Says It Is Unfair To Abandon A Child After Years Of Bonding"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "field": "교육정책",
+   "issues": [
+    {
+     "key": "2026-12-28-d54",
+     "region": "domestic",
+     "field": "교육정책",
+     "title": "충북대 물리학과 박동희씨, ‘2026 대한민국",
+     "summary": [
+      "충북대 물리학과 박동희 씨, ‘2026 대한민국 인재상’ 교육부장관상 수상",
+      "제주대 문승환씨 ‘대한민국 인재상’ 수상",
+      "충북대 물리학과 박동희씨, ‘2026 대한민국 인재상’ 교육부장관상 수상"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 53.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3,
+      "주요 기관": 12
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "삼다일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EOTRaUVkwRFdfM0JYRnNCb3Utd1M5TnlXR3pvbFpZQWtEcmtsVm9GZTZCbXRWQU5LZm5yM21WcXVGdXE3aWVZZGdRUFdBNEp5VUVZUFZFdkNra1NSTmlJVnJnSzZteVdhVjFPdtIBcEFVX3lxTFBlY3NCeENMcW40NlhiNW5ITWlQT202UFU1WHhobmVFTkhKVEd5X3lyU1JaV09iMVczRHZINFphRXF2Nk1ocVhhVHVwV09GRTJxUXhkWWNGX2ZIeC05T1JVbzczdEphOWg5cmVtSnc5OTQ?oc=5",
+       "title": "제주대 문승환씨 ‘대한민국 인재상’ 수상"
+      },
+      {
+       "source": "동양일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KeGZwZVZUTExuYlRYSFBQWnVUTEdTMEhzZ25Cd1lYYlVTdWVMdTdQMlZVazhRckFrVWYxbzNDZFFWMHJ1VzVkUFd3dk9oVW8tLThqQzhZM0t2OUZTLWFqc2UyNUtDeTEyTmVV?oc=5",
+       "title": "충북대 물리학과 박동희 씨, ‘2026 대한민국 인재상’ 교육부장관상 수상"
+      },
+      {
+       "source": "충청매일",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PYVBuaUw1eE1GdDhkUWRoNnFTSnF6bVdXQWstT3d6UnVUNkh6WEI1X05pZDE1S1dCcV84WlVSVzFEZTlmNG5yaks2NE5feVpUWVhNcm1GaDdWNlJaVGhQT0syQnVCcUtaSlE?oc=5",
+       "title": "충북대 물리학과 박동희씨, ‘2026 대한민국 인재상’ 교육부장관상 수상"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-g08",
+     "region": "global",
+     "field": "교육정책",
+     "title": "At last, some good news f",
+     "summary": [
+      "At last, some good news from the IRS | Teachers who bought classroom supplies in 2026 can deduct up to $350 from taxable income",
+      "Some good news in the AI doom era"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Northwest Arkansas Democrat-Gazette",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXJfM1plRnM2cVpIRzRGdUJQZzZBWjc1ZFI5NHh5dHEzbkx0QXdWZl9RSEx5TGZ6ejF1UnNGUVdDTURkQ1pyQjBQZG1mLUZDX3B1NVNwdHRFS3Z0N3hfYW9fcFlCUHctMmNwaGNQeWtBYjJNVTF6RE1aMElRYVlsZ3huUQ?oc=5",
+       "title": "Some good news in the AI doom era"
+      },
+      {
+       "source": "El Cronista",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOUtjT2RLZUp3R18wNVk0dDV5SWxLX2paUFFmZ05BTDNXMlQ5c210eXQ0dzFkU2s5NzVKdUNPeW0za0RzZjVEU1ktOElVTFFySTdWeHlvUHNWclRZbW5PSWNLWEJtTTNYanZGVUpVNUV6dHhid2VJaDAzWW5jQnZXZG5PbXphMmZLWjhYS19MWTBxODJCdWxjYW9OWnNubkpMWXhVekNMbl9ZaU1KYXYtOWJpaVJOVkZRT1o5cVdLU2x2X2RCNkdUVThXbHJqZkRUYmYydVY0YS04OXVRbFRmS25LNXNqeV9QV1h2S1dxZ3MzZw?oc=5",
+       "title": "At last, some good news from the IRS | Teachers who bought classroom supplies in 2026 can deduct up to $350 from taxable income"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-g25",
+     "region": "global",
+     "field": "교육정책",
+     "title": "UNESCO education chief me",
+     "summary": [
+      "New UNESCO chair on AI inaugurated",
+      "UNESCO education chief meets UGC chair"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Nessma TV",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQXzFURk9qQmtuWmRQbjdHX1c3RFR4cF9kU1Fhd1R4Z1I2Yi1kZ0lBdENPMkMxbXhxejZfdmVaUWhGUXFVWTVBOXZjQUJRTl9NVXVGWDl1Z3J2bUJfY0NPWFJGUGVENW1sU1phdVlIa29TTUkwdzNzV05QVHBLMjFNUXA3WU1yQdIBiwFBVV95cUxNdmF6ejlCdzN6LUk2cnZMb09USk81Q19BaDRrQUdVVlYxUVVyOV9HaldoRzBxQ3hvR2xONVVTZTkyY0k2RlFaalFzNHdLSDRjZzJHYUgxQWZYTkM2dVlPVzZ6TnBxMUQwWEZ0QThISl91STBuZU9xZFRLeXZvTmpLV05zc3phdXlvOUs4?oc=5",
+       "title": "New UNESCO chair on AI inaugurated"
+      },
+      {
+       "source": "New Age BD",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmVTNUR5MHRQVVNlS3hoWjAwaTg1THVsUko4SmFGdGNFYktZRWZMQWw5alFkNVJaZ2dfdkpjTUdtTEVRZUp5bUlRU3ZQM3dSU0NjeFFaQzRSYW5XNFVTY05xUFp6VzdrN25KOVBZZktsbkJkaHprM1p3TEx4SmNyNHZjRzMzaTdTam4zZTFPMVZFZw?oc=5",
+       "title": "UNESCO education chief meets UGC chair"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-g26",
+     "region": "global",
+     "field": "교육정책",
+     "title": "NDMC introduces AI educat",
+     "summary": [
+      "NDMC introduces AI education programme for school students"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "EdexLive",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeC1SZE52ZWxOUTYtYXFITnoybHFfOEFjczVNV2ZKRjh5dFNFMmxjdFp3dDFjOE1KVGwyT2RqaFNET2w5VUVhZ2dfWWtFUVVVZUZlaU13QnRpblNxVFpGR0VscXNzTnE0bjl2OTZWaS1IVHRFNWhRX3pOU1RJRGxEcHZMLXRmUGFaOHN0cUpTenBJQdIBnwFBVV95cUxNOWxBR01YblkyZGM0bWJKelVYTnNtakVoS05kdEFQN1VkU1pCdGRNMEVMaTZoUGU2YkpfLVdXSTFGYlBuek5QZlA1aV9oY3FheTNkWHRrVmJIMjR6WFJYRHh4dVg1UHFYT2gwSlhGTmhmclJhdld5bW8wcEhFNmRpRV83UkxreGFjLU8tZGdvVUZhNnFXVnpwWllTU2p6aE0?oc=5",
+       "title": "NDMC introduces AI education programme for school students"
+      },
+      {
+       "source": "Careers360",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "미국",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVTJZdHBmQzloY29Rc0FKMTRXZkFLMl9qd2RFTFB6NjBBaEVjWHdvQ1NsekFNWmZaWm83cF80d1k4WHozdDBmV0VKa0xMdXBpOFZmeWUwMzVGcm9ZdDloclBOZEtreGtGU3RwYUZ0QlFyNUtFVlVHZnpSem5XWnU0ZENTMGNuSGxDUmdaSGZjWVl3bG8zRDhlNmh5WDVxQUh5bXE0ampuNXZYT0lZdHU3eDR3Zm95Z2laU1Rua2JWMGs2T0HSAcgBQVVfeXFMUGdiYldWYjBlT0dVTDJqUEl5MUh0b2c4c014RE1lb3BhbFZ5bUo5bmJpanZjcm1mT2RUeWhsb3NVTXFkT1pFOFM4RzZyYWszT3hfNVFmLVI0dXJaTVA3SXhWQktBekpmYXp5TmZLY1dmM3ptOUtFNGJUY0pCZjlvblFTUUZ6UzBHa3ZsNTFJcHFLcE53R1RuVmVsT0xhbGVkQjlNNFRYd3F2TXZ1WGZSRTdDZUFMQXU4c0IwaFZkRE0wSzVXMnU5TDI?oc=5",
+       "title": "NDMC introduces AI education programme for school students"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "학생인권·생활지도",
+   "issues": [
+    {
+     "key": "2026-12-28-d103",
+     "region": "domestic",
+     "field": "학생인권·생활지도",
+     "title": "“교권추락과 교실붕괴를 야기하는 학생인권조례를",
+     "summary": [
+      "“교권추락과 교실붕괴를 야기하는 학생인권조례를 폐지하라”"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "스카이데일리",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OVW1MTzVES1FJczFySGFCQUo0Q2hjT2hiT0xhMUxqOG9iWm5YQmMwb0RLcFFSMjhBV2RDbUU4Z1JxWHBGampmR1d3SEZMT0ZMZUQ4dVpXeTZaTjNUcUVZWmpHUTdvbDJjWnFQa1FhVTg2Qmx1Rl9oa3ZlUi1NWUE?oc=5",
+       "title": "“교권추락과 교실붕괴를 야기하는 학생인권조례를 폐지하라”"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d168",
+     "region": "domestic",
+     "field": "학생인권·생활지도",
+     "title": "특수교사 42%, \"교육활동 침해 경험\"…피해",
+     "summary": [
+      "| 진보 | 한국] 특수교사 42%, \"교육활동 침해 경험\"…피해 교사 8%만 교권보호위 개최"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [
+      "진보"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "교육언론[창]",
+       "lean": "진보",
+       "type": "교육전문지",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrampjTDMxbmhZY0NkRV9SakNweUVsZWg1Y3FIeW9fWG9zYUcyMXZ1R1l1SVBMQkg1QVI1Q0tKYnk2MmxwckdMZjlXSWtZLVNYOUlCdFl5VnR3aUVfUG42TkZmc3d5Q1BjdjE3Tw?oc=5",
+       "title": "특수교사 42%, \"교육활동 침해 경험\"…피해 교사 8%만 교권보호위 개최"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "AI·에듀테크",
+   "issues": [
+    {
+     "key": "2026-12-28-d44",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "서울AI재단, 초등학생 3493명 AI교육 마",
+     "summary": [
+      "윤리에서 응용까지, 서울시 초등학생 3,493명 AI교육 수료",
+      "서울AI재단, 초등학생 3493명 AI·SW 교육…참여 인원 전년比 3배",
+      "서울AI재단, 초등학생 3493명 AI교육 마무리"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 50.0,
+     "score_parts": {
+      "확산도": 36.7,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 5,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "연합뉴스",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jU2R4NWlMSG9wTU9PYW5mU3E1bWpFV3dhVmU3VDczcFJsYXBvbmhGMEp5VjYwTGxSVjNrU0FuQ0tlSFdCQzRLMnpOMmR1RzVqb0xESDdyWmVuVEnSAWBBVV95cUxPWEh6aHh3MFAxNFJVRkQ4ZEVvOElOdlV4Z2hzOS1nY2FKOXdLY3JwRXpfNlY1MUpjOWxUWjlXeUc4TnBhVUwwaF9KMnpPU1hoajZVODdMOERLb0Fzckh0VWo?oc=5",
+       "title": "서울AI재단, 올해 초등학생 3천493명에 AI 활용역량 교육"
+      },
+      {
+       "source": "THE 복지타임즈",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5INmlnMHpiTHY2NEVwdWpxM0tpVmcyeENqQWNvNS1VNkd1NGNTblZwV2g1QWlUUmpVREE3YmI3SnJQNy0tN1YwVDg1OFdMbUNmZDFQa25xRG1LMzh2LXM4LVhoSWgzejNaUkhQZg?oc=5",
+       "title": "윤리에서 응용까지, 서울시 초등학생 3,493명 AI교육 수료"
+      },
+      {
+       "source": "한국미디어창업뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41cWRkTGg4OVhhMDdPWjFkT3lRcncwczlaRTJNUjVkYVNkYVVMTTFmc201V1RDSmJKTW9Qd3FpdURRNkhRbU9zcHJ2amJOVDVqSEY4RG9vcXNFSnZ2ZW9vNTdKbUhvMFA4eDI0YdIBcEFVX3lxTE9aUXJvVm1CbUc3a09VZlp1WXFyUlVyWUpXREhqTVhoYjRIQTFtbG1lZDZHTXItRi1rNmcwUkdpN2tIWmFRTVhrWHVlUTNpODkyQk1rSEhsdWU4X2ZGQ05rYVE3ZDFFemRyMnVIR0dGbjc?oc=5",
+       "title": "서울AI재단, 초등학생 3493명 AI·SW 교육 마무리…참여 인원 3배"
+      },
+      {
+       "source": "뉴스아이이에스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44X2F2YjMwRHdweDBUQkhFaFJKQ19naFBud2MxemIxUUdZa0l0VHN5Z2ZVN0NSTTNRT3dOY1RtWUU4UWpBQ2FNdXc4U2pUY1M2Zk8zUUpRUVRzb3pZbXBneHdBczg5U2g5bXNhQldn0gFyQVVfeXFMT0ZlX0xWWU1TVmd3cVk3d0V3T2dPYktNMVZpMzJXMzlNV1dfN3RvVlBQcjlGa1RVc0VHY2JjRFY5MnpzREd0ZHpoY01FQWMtMFNsdnlHTm1BZ1JrVUR6V2dnRlYycUhsazhPUGFqRVQ4V3l3?oc=5",
+       "title": "서울AI재단, 초등학생 3493명 AI·SW 교육…참여 인원 전년比 3배"
+      },
+      {
+       "source": "브레이크뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBELWxuN3I1d0E0S080TnowSVRld2xlR0Y1dUtIVDZxOFEySGx4QzJzNFJZRXB3VEhWOTZmYzF0QW1jUQ?oc=5",
+       "title": "서울AI재단, 초등학생 3493명 AI교육 마무리"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d27",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "의왕시, 2027년 미래교육협력지구 독립 운영",
+     "summary": [
+      "의왕시, 2027년 미래교육협력지구 독립 운영",
+      "의왕미래교육협력지구, 내년 독립 운영",
+      "의왕시, 미래교육협력지구 내년부터 경기공유학교와 분리 운영"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "뉴시스",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPXzNnZU5ZZU9HTWU1T0I2dmMzWXNua3dsOVVKVmExLWd2NUNyMVJVM0lBRDJkYnc5dlFYMm1WdzVKVUFPUG5Zd3NiWFBwTm8yeFE1Ul80NWsxMnZhWjJtZdIBeEFVX3lxTE5HcXNmNHI0SkhOd2tWTmN3bVNoOE5iakFsSVRyRTdtX19xMUU3MFM0LUtyd2daRzltRmIxUTk5b2Nkc2VKOFRpZjE0YmMyVUdIbDRHQmRYdEFIVVBrbGtQV3BZY2hnX2FSMzdNNmZnZ0xmUTZQQVQtLQ?oc=5",
+       "title": "의왕미래교육협력지구, 내년 독립 운영"
+      },
+      {
+       "source": "오늘경제",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NWVV5S1dfN1g4RWtmQ2NqWldpcEc3SE9XYUFDMnJHWktnd2ZOMkhjdV9BaDI2R0pkcUJoQjdoYzN2ZnVENFZYU0ZzU2FidTJJS21pdzJYcmllWFlRUFJtRGc3NFpBMHpMdVNwZjRWVkxkRTQ?oc=5",
+       "title": "의왕시, 미래교육협력지구 내년부터 경기공유학교와 분리 운영"
+      },
+      {
+       "source": "뉴스타운",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DQkZmN01mS05FNE1rSmZfR01McXBKdzRwcnREZ0J4UjgyNzFBLTBXTFpUR3dOOFlQYlNCWWxkZmhrbFJjUjVJV0VSbGJic2ZqdkdsMFZBb1VhWkhBcG9HZHVHa2pDbVVxODJ6VzBB?oc=5",
+       "title": "의왕시, 2027년 미래교육협력지구 독립 운영"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d65",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "광산구 이주배경 청소년 상생교육, 전국 평가 ",
+     "summary": [
+      "광산구, 이주배경 청소년 상생교육 ‘2관왕’",
+      "광산구, 이주배경 청소년 교육정책 전국 평가서 잇단 수상…특교세 2000만원 확보",
+      "광산구 이주배경 청소년 상생교육, 전국 평가 2관왕…특교세 2000만 원 확보"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "베타뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DQXpIX2hlRFljMUNDYWZuZFYySTBKOE5RdU0yaTBUbm9EbXEtRVp5dXNrdjFGdXZUenJEdlVMbU9Id2dJeEJDMVo4N20yRmFCQzJnZmRJZFY4T3JWRmo0bDlHREg?oc=5",
+       "title": "광산구, 이주배경 청소년 교육정책 전국 평가서 잇단 수상…특교세 2000만원 확보"
+      },
+      {
+       "source": "일등방송",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BQS1VdXpCT052aWE1MW5vX3NhNkQzWmlZM0U5V1NleWplSS1OLWRGQnJlSmVyd0thVl9GMVFnUF9ia2VXTFE?oc=5",
+       "title": "광산구 이주배경 청소년 상생교육, 전국 평가 2관왕…특교세 2000만 원 확보"
+      },
+      {
+       "source": "남도일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsSXNxV012VlFRQVVQNVVZQTNKSlZjeUFmdThrN215MEYwdjlIeHhwa3NRVW5Gb3o1LTlFRGMyd0daNDFUNUpGczNKVnRfWkNVcF9nMGU5RGwzZUM2aHloU1luMG9qbUlWcWFzQ9IBcEFVX3lxTE5NR2lfSjMwdy1kR3hkdmlZOG1HaU52UG9Eb19mWFM5QktHcTlETmdOalNnNHlzenVQOTUxYk44VTU3TnRuRmFubDJENTV1a2NkT041UDBPU29zR2NTUUNQNWdvVzNpcWgxbXVWVk1tVXI?oc=5",
+       "title": "광산구, 이주배경 청소년 상생교육 ‘2관왕’"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d70",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "2026 전국 교육자 바둑대회 성황리 개최",
+     "summary": [
+      "광양교육지원청, ‘2026. 광양의 배움 나눔 페스타’ 성황리 개최",
+      "밀양교육지원청, 2026년 12월 학교장 회의 개최",
+      "2026 전국 교육자 바둑대회 성황리 개최"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "영남신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0Ym9id25iR3MtblBVNWNzUldwZ1o1cldjb3Z4b3dRd2FTTDZPWUUzQ3dKOUw4Q2JoaDlEdW1YdF9uR3NSVWV4TXFvQ3B2YWpDWmtUNC0xNmtzXzlFTV9aMVJxZjBFUVBFLWI4dWpn?oc=5",
+       "title": "밀양교육지원청, 2026년 12월 학교장 회의 개최"
+      },
+      {
+       "source": "타이젬바둑",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rZGlabjhSYzNqeExsQTZueDJwX2NDQWlUcTJpUHF4b2RxSnN0Sm1Uc1lFQVdSLUpoYUYzODRKbFdfM3dHOVZHRkwzNjhleExNQ3plRmM3b0ZUZ25LSU5YT2lRLTBiQ25J?oc=5",
+       "title": "2026 전국 교육자 바둑대회 성황리 개최"
+      },
+      {
+       "source": "세계로컬타임즈",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ad01IN3VhSTRFa0o0amZPakJzSk9vOGktd01aTV9EeVJhbVhfQ2xKWnc2UlR3YlR0R0tNN3l6RFhDQWtoTTRXRzdOdkVNR09WZ1pFOURIeDY0Y01OQ2fSAV5BVV95cUxOWndNSDd1YUk0RWtKNGpmT2pCc0pPbzhpLXdNWk1fRHlSYW1YX0NsSlp3NlJUd2JUdEdLTTd5ekRYQ0FraE00V0c3TnZFTUdPVmdaRTlESHg2NGNNTkNn?oc=5",
+       "title": "광양교육지원청, ‘2026. 광양의 배움 나눔 페스타’ 성황리 개최"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "사회정서·청소년",
+   "issues": [
+    {
+     "key": "2026-12-28-d105",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "약물중독 위험 청소년 63% 우울감 경험…불안",
+     "summary": [
+      "약물 중독 위험 청소년, 불안·우울 더 커‥42%는 식욕억제제 경험",
+      "약물중독 위험 청소년 63% 우울감 경험…불안도 높아",
+      "약물 중독위험 청소년, 우울감 호소 많아…42% 식욕억제제 경험"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 41.7,
+     "score_parts": {
+      "확산도": 28.4,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 3,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "연합뉴스",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SVjhsWTh0ay1iMF9SMENvUURMWkY3U0dUMVRFcWhUX3FlR0R5RWlkUGp1d1l1eUtmZERIbjUxSHY1bHk4c3UyNXdGaDlYYWxsM3dEM2VjcFBkRnfSAWBBVV95cUxPaWUwX0lLQ0oyN1NEZHRTWXVxaHY5QmdTYTVuOTZSZWw2RXh4QmJTdU5yd2J5Q1oxNzQ5UFVtNG8yYjVVM2gxd1VHREhnRWhZZjg3RWRzckxOTWRxdjg5Sng?oc=5",
+       "title": "약물 중독위험 청소년, 우울감 호소 많아…42% 식욕억제제 경험"
+      },
+      {
+       "source": "MBC",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjTkItNXdUUlUxUzlhRllsQmFfSkpiZ3BYbk5aQXJQRHdKbkl6S3dLNnNMVXFNNjd2WFY4ZFhsd3VuOGRHMjhhZVdnREg3TTNuT0pmWS14SEF1T0xBX2R1LTlLRjc4ZURPMUw0ZmJ2LXRHZnI2Ulo4dtIBeEFVX3lxTE5JME9XbnIwRDNYcklqbzlNbmRsU2RnVWd1ZFA5dDJENjU2cDExTEtRdTJSak5rN3k4eFAySFVXY2FHblp3dXFCaUZVRXh4UGNVZmM4SHA1NmFvSDZiRWRQRWRCVVljM1R1b0F0Z0I1LWFjdVNxZzdTbA?oc=5",
+       "title": "약물 중독 위험 청소년, 불안·우울 더 커‥42%는 식욕억제제 경험"
+      },
+      {
+       "source": "노컷뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HSGZjdlNBdjdHSmtiekJDX0YtaGg1OFU2eTNEdUZRMkQ0RkdFakFXZzM0UUYxQmp1WXdoR0FTVlliSWZNQllkNFRnVUdpb2hfNWc?oc=5",
+       "title": "약물중독 위험 청소년 63% 우울감 경험…불안도 높아"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d13",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "청소년 약물 위험군 5명 중 1명꼴…'불안·우",
+     "summary": [
+      "약물 위험 청소년 5명 중 1명꼴…불안·자살 생각 더 많았다",
+      "청소년 약물 위험군 5명 중 1명꼴…'불안·우울·외로움도 높았다'"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "재경일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80bFNUdkxUMVNxWHFpYkdhdUI4aGFGV0JKdHN3NS1ncHdiRUFCcWxLRUhiODRlbkI1Q1ZnQXZZck1uUW1lMjNOTGl5Zw?oc=5",
+       "title": "약물 위험 청소년 5명 중 1명꼴…불안·자살 생각 더 많았다"
+      },
+      {
+       "source": "한국NGO신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96ZlVwZHN1Nl9naHV4emFhZDNzTTh5Um9FODYtTEZXcl9uMGpuY3ZXUjlGMFRBNEMxaklLbzRqb28xSFctWFZCYkQ3OFU2RjZLaWJwVzJ2QTdYWU1uY3R3RUN4bzY3NDZ3?oc=5",
+       "title": "청소년 약물 위험군 5명 중 1명꼴…'불안·우울·외로움도 높았다'"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d38",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "노년기 정신건강의 변화, 정서적 위기 신호와 ",
+     "summary": [
+      "노년기 정신건강의 변화, 정서적 위기 신호와 예방적 대응 전략 : 라이프"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "의약일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lVjBHTUlpZmtDcmM3aEp3WjROQ1hYOU8yeVVtZk13NHRYUWt0eHJEWUZpQmx4VDlEbEdINWtyTVJwRFBNLThIVzFlbFZHNkxoRWlLNA?oc=5",
+       "title": "노년기 정신건강의 변화, 정서적 위기 신호와 예방적 대응 전략 : 라이프"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d77",
+     "region": "domestic",
+     "field": "사회정서·청소년",
+     "title": "한국미래농업고 김태현, 2026년 대한민국인재",
+     "summary": [
+      "한국미래농업고 김태현, 2026년 대한민국인재상 청소년 부문 수상"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "뉴스미터",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xODUzcDhIb3duakNHNGFwNEdEYUplR0Z3bE1MUi1MNndmNV9sUUZxMFJlVmhIYWFEcW1nODBmYmJzbS1scS01R0I3YjZxQXRS?oc=5",
+       "title": "한국미래농업고 김태현, 2026년 대한민국인재상 청소년 부문 수상"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "특수교육·포용",
+   "issues": [
+    {
+     "key": "2026-12-28-d37",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "8개 센터 한 곳 모은 인천⋯ 학생 검사·부모",
+     "summary": [
+      "8개 센터 한 곳 모은 인천⋯ 학생 검사·부모 설득도 함께"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [
+      "보수"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "국민일보",
+       "lean": "보수",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PWThyMmZBOUlSVmMwSmxUZGJILUc0Zm80NFotM1NkSnpOSkl5QTgwdlNTRGdKSHpmNzd5ZVNmZmVtVzZZUGpYZFZwcGc5NUt6elJEOUZKdjI?oc=5",
+       "title": "8개 센터 한 곳 모은 인천⋯ 학생 검사·부모 설득도 함께"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d68",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "김포 나비초, 연말 맞아 장애인 연주자 초청 ",
+     "summary": [
+      "김포 나비초, 연말 맞아 장애인 연주자 초청 공연…음악으로 장애 인식 개선"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [
+      "중도"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "경기일보",
+       "lean": "중도",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjNmp0Y2JRa2hzTzk1UlZPTElEa3c3R1N2WUZCdXl3WXlSZGhidlhOWkxRSzkzdnFfcFRsLWlBQ04wZDdtaGNlSDV1cFVrcmV2MW9xclVhWFNCS28?oc=5",
+       "title": "김포 나비초, 연말 맞아 장애인 연주자 초청 공연…음악으로 장애 인식 개선"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d83",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "서울시, 장애학생 박물관·미술관 관람 지원 사",
+     "summary": [
+      "서울시, 장애학생 박물관·미술관 관람 지원 사업에 5902명 참여"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "한국장애인신문",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aaU5BU0RTMEd4M0pMSkpzQU9BU3FNLXE3ekV0UEtHN3ZqTDNLVlBmRnBoMUp6RWk2UDNxQkhFOG84TWVmMnpuUkExMkdjOTdwZ1lyWUktcURRRDdWc1ZFLWNmOHN0NWFRNWlkX1hOeTdqekNSZ3fSAXhBVV95cUxQcm5MT0JSdDk3Wk9PNW81eDN5cXNIS1E5RVdjNWltVXZUN1VBOTdVZjQ0THNIYjlSRjd1SHF2dTBlR050WEpVQnVqS0pONUJwSFVyMFltZS1tbU1ZUnRhZExtT0N4NTJiNF95SDF2aTk2bjBjQk5VWW8?oc=5",
+       "title": "서울시, 장애학생 박물관·미술관 관람 지원 사업에 5902명 참여"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d116",
+     "region": "domestic",
+     "field": "특수교육·포용",
+     "title": "전북대 총학생회, ‘서울대 10개 만들기’ 추",
+     "summary": [
+      "전북대 총학생회, ‘서울대 10개 만들기’ 추가 선정 국민청원"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "전북금강일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1RUzNuMHJnTi1VR2FqZWtZVl83aXUzVXVpTXZhR1JWSkJ0aW9GNXV0MUVHQ2VDd0xUal9rZGhwVlk?oc=5",
+       "title": "전북대 총학생회, ‘서울대 10개 만들기’ 추가 선정 국민청원"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "field": "사회·복지",
+   "issues": [
+    {
+     "key": "2026-12-28-d64",
+     "region": "domestic",
+     "field": "사회·복지",
+     "title": "[이슈 포커스] 李, 지지율 하락에도 '엑스'",
+     "summary": [
+      "[이슈 포커스] 李, 지지율 하락에도 '엑스'로 정면 돌파 의지…신년 국정 구상 고심"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "m.ajuabc.co.kr",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mYXNHVWdvNmx2dEJmd1lMUmk3V2poM2R1Z2Z4Sm5oVmJ4ZWlMdXZPX1ZoaDVjZlBrMmVSb2RjV2x6Yk9pNGxuQVZkNTQxandkR1FiVVFNclpkbGlvd3ZZWk8ybWw0SUVxNGNRYW5mRQ?oc=5",
+       "title": "[이슈 포커스] 李, 지지율 하락에도 '엑스'로 정면 돌파 의지…신년 국정 구상 고심"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d100",
+     "region": "domestic",
+     "field": "사회·복지",
+     "title": "'테레사'라 불렸던 26세 청년 노동자 고 이",
+     "summary": [
+      "'테레사'라 불렸던 26세 청년 노동자 고 이선규 씨, 51일 만에 영면"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [
+      "진보"
+     ],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "오마이뉴스",
+       "lean": "진보",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6TERuVTRabEZZZUJLVW5MZ3VkeHktMjYxaXFPOTJvQjd3NV9QLXBYR2c3SU9vcHdqQXpVNmtDTDFGN3BTcHVxcmNrQTFhbk9UY3A1LWhPUDJUNnBBYlExUDFDSFVkRXU1WlQ4WVpRTW9GYmRxNnBZ0gF0QVVfeXFMTklJVGpFYWxJT3NNZWF1dkFlb3dRellWUXRrYk84bnM1aXZ2aXhfZUVaV3R1T3UyQUtIc29SMkFXRDFzOGI3UGRtVlZqOVdpRi1WbGtJbVlsYW9vRV9PSEFDNFlCd3pJcng4UFNaSHJkOVlQa00?oc=5",
+       "title": "'테레사'라 불렸던 26세 청년 노동자 고 이선규 씨, 51일 만에 영면"
+      }
+     ]
+    },
+    {
+     "key": "2026-12-28-d122",
+     "region": "domestic",
+     "field": "사회·복지",
+     "title": "국내 핫이슈 5가지(12월 26일): 28일 ",
+     "summary": [
+      "국내 핫이슈 5가지(12월 26일): 28일 연말 배당 마감과 에너지바우처 신청 - 돈이 되는 세상 이야기"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 27.5,
+     "score_parts": {
+      "확산도": 14.2,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 1,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "Howl.link",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jQUJaNGxmUUJpQlJwTTJ6RlktampKVnhRMHBGSjJlRXJjdER3c3F3U0pmb3NzdkRqUzFr?oc=5",
+       "title": "국내 핫이슈 5가지(12월 26일): 28일 연말 배당 마감과 에너지바우처 신청 - 돈이 되는 세상 이야기"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "key": "2026-12-28-d61",
+   "label": "경기도교육청, 20여 년간 스노보드 꿈나무 키",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d21",
+   "label": "경기도교육청, 호산 스님께 '감사패' 수여…안",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d54",
+   "label": "충북대 물리학과 박동희씨, ‘2026 대한민국",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d44",
+   "label": "서울AI재단, 초등학생 3493명 AI교육 마",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d149",
+   "label": "경기도교육청·사회서비스원, 교육과 돌봄 연계 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d20",
+   "label": "전남광주통합특별시 광산구, 이주배경 청소년 교",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d27",
+   "label": "의왕시, 2027년 미래교육협력지구 독립 운영",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d56",
+   "label": "전남광주교육청, 외국 국적 아동 초등학교 입학",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d65",
+   "label": "광산구 이주배경 청소년 상생교육, 전국 평가 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d70",
+   "label": "2026 전국 교육자 바둑대회 성황리 개최",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d105",
+   "label": "약물중독 위험 청소년 63% 우울감 경험…불안",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d145",
+   "label": "내년 대학 등록금 법정 인상 한도 2.84%…",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g37",
+   "label": "DNA Test: Mike Ezuruonye ",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d02",
+   "label": "학원비 돌려준다며 결제 요구…중국 교육부가 짚",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d26",
+   "label": "사월초, 학교예술교육 공모전 ‘교육부장관상’",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d39",
+   "label": "경기도교육청, 내년 1월 고등학교 신입생 추가",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d73",
+   "label": "교사는 가르치고, 학생은 성장, 행정은 변화…",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d102",
+   "label": "동국대 WISE캠퍼스, 교육부 교육국제화역량 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d104",
+   "label": "거제 신산업 진로교육 전국 최우수…교육부 장관",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d117",
+   "label": "사학연금, 2026년도 을지연습 최우수기관 선",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d119",
+   "label": "아주대학교 심태섭 교수, 산학협력 활성화 공로",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d123",
+   "label": "부처님 도량에 ‘특설 슬로프’…내년엔 경기교육",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d127",
+   "label": "AI 시대 과학수업 미래는…새해 1월, 글로벌",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d147",
+   "label": "안민석 경기교육감 \"차기 교육부 장관, AI ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d154",
+   "label": "교권보호국이 학폭 업무까지?…경기도교육청 조직",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d195",
+   "label": "\"AI시대 우리아이들 미래교육!\" 도성훈 인천",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d203",
+   "label": "경기교육청, 경기형 유보통합 내일 함께 그리다",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d205",
+   "label": "대학 연구부정 발생부터 자체 판정까지 투명하게",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d213",
+   "label": "대전시교육청, ‘2026 디지털새싹 문제해결 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d216",
+   "label": "경기교육청, 사립학교 시설지원 고도화",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d04",
+   "label": "세종청년미래센터, 위기 청년 지원 첫발",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d07",
+   "label": "남양주시, 초등학교 앞 사거리 2곳에 AI '",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d10",
+   "label": "“고소하겠다” 학폭 피해 알렸다가 가해자 낙인",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d13",
+   "label": "청소년 약물 위험군 5명 중 1명꼴…'불안·우",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d22",
+   "label": "경기도의회 차유미 의원, 다문화 보육정책 토론",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d36",
+   "label": "세종교육청, 내년 3월 첫 세종형 '자율형 공",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d55",
+   "label": "사천청소년상담복지센터, 학교폭력 예방",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d75",
+   "label": "충북교육청, AI로 업무는 줄이고 수업은 다채",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d94",
+   "label": "서천군자원봉사센터, 22년 교육봉사 결실…대통",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d129",
+   "label": "채명신 경기도의원, 학교 무대시설 활용 높일 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d171",
+   "label": "안민석 교육감 “교육계 수장까지 없어 답답”",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g08",
+   "label": "At last, some good news f",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g25",
+   "label": "UNESCO education chief me",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g26",
+   "label": "NDMC introduces AI educat",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g40",
+   "label": "Indian-origin NYC teen's ",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g54",
+   "label": "West Bengal plans major s",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g61",
+   "label": "DNA result shouldn’t eras",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g68",
+   "label": "School budget trends we'r",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g70",
+   "label": "First Minister hails ‘rem",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g87",
+   "label": "Fern Frank Obituary - Gle",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g122",
+   "label": "FG, UK To Begin Education",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-g146",
+   "label": "Kansas Students’ AI Surve",
+   "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d00",
+   "label": "오늘까지 수도권 최대 7cm 눈… “출근길 빙",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d01",
+   "label": "폐교 4037 곳, 그 뒤는 장부에 없다 [도",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d03",
+   "label": "“수익률 떨어지면 어쩌나”…교직원공제회 이전에",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d05",
+   "label": "대학교육연구소, ‘2026년 대학교육 10대 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d06",
+   "label": "전국 교육자들, 바둑으로 소통과 화합",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d08",
+   "label": "여러 국가의 수많은 공공 서비스 웹사이트가 사",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d09",
+   "label": "포천 아침 -14.3℃…계량기·수도관 동파",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d11",
+   "label": "[자치칼럼]장애학생, 교육권을 보장해야",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d12",
+   "label": "의정부시의회, AI 활용 의정활동 역량 강화 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d14",
+   "label": "학폭 심의위원회에서 가벼운 처분 받는 방법은",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d15",
+   "label": "“정답만 가르치는 대학 그만… 스스로 질문하는",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d16",
+   "label": "[의정톡톡] 경기도의회 손성익 의원",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d17",
+   "label": "전남광주교육청, 내년 기획조정실 업무체계 일원",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d18",
+   "label": "전남광주 북구의회, 초등학교 통학로 개선방안 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d19",
+   "label": "경상국립대, '피지컬 AI' 실습 교육 운영",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d23",
+   "label": "최신 세계지도·대한민국전도 제작…전국 초등학교",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d24",
+   "label": "국어 두 교시 연속이어도 쉬는 시간은 학교별로",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d25",
+   "label": "전주시, 초등학교 앞 횡단보도에 AI 안전시스",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d28",
+   "label": "장철민 의원, '기다릴 수 없는 2년, 대전 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d29",
+   "label": "AI교육을 따로 배우는 대학이 아니라",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d30",
+   "label": "서사초, 27년만에 새 옷 갈아입고 힘찬 출발",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d31",
+   "label": "학교폭력 처리 개선안 발표…피해 학생 후속 보",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d32",
+   "label": "사교육비 27조 기울어진 운동장, AI 격차가",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d33",
+   "label": "AI 격차 줄이는 평생학습…교육 일자리·지역 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d34",
+   "label": "경북도, 내년 공직자 AI 교육 전면 확대…매",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d35",
+   "label": "[아침을 열며]‘일회성’에 머무는 한국 스포츠",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d37",
+   "label": "8개 센터 한 곳 모은 인천⋯ 학생 검사·부모",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-28-d38",
+   "label": "노년기 정신건강의 변화, 정서적 위기 신호와 ",
+   "region": "domestic",
+   "streak_days": 1
+  }
+ ]
+}
