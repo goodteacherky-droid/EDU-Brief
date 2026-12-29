@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T06:47+09:00",
+ "generated_at": "2026-12-30T06:54+09:00",
  "replayed_at": null,
  "mode": "partial",
  "site": {
@@ -10,24 +10,25 @@
  "overview": [],
  "stats": {
   "articles": 420,
-  "sources": 378,
-  "issues": 299,
+  "sources": 374,
+  "issues": 301,
   "domestic": 260,
   "global": 160,
   "by_lean": {
-   "미분류": 342,
+   "미분류": 337,
    "중도": 25,
-   "보수": 7,
+   "보수": 8,
    "진보": 4
   },
   "by_type": {
-   "언론": 371,
+   "언론": 367,
    "교육전문지": 7
   },
   "by_country": {
-   "한국": 71,
+   "한국": 73,
+   "미국": 6,
    "영국": 4,
-   "미국": 8
+   "싱가포르·아시아": 1
   }
  },
  "failures": [
@@ -38,16 +39,24 @@
   {
    "source": "The Guardian",
    "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/society/rss"
+  },
+  {
+   "source": "구글 뉴스 'education policy' (싱가포르·아시아)",
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=education+policy+when%3A2d&hl=en-SG&gl"
+  },
+  {
+   "source": "구글 뉴스 'special education' (싱가포르·아시아)",
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=special+education+when%3A2d&hl=en-SG&g"
   }
  ],
  "llm_errors": [
-  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWkeq98HqFVKL7k1cb37, path: /v1/messages, type: authentication_error)",
-  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWkjQHHqpkD5LZnnXvn1, path: /v1/messages, type: authentication_error)",
-  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWkjRxFJxAzfWCoRJ26J, path: /v1/messages, type: authentication_error)",
-  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWkjSHMX23FqqFj5BQXx, path: /v1/messages, type: authentication_error)",
-  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWkjSaxBEzZ4zeRADCBT, path: /v1/messages, type: authentication_error)",
-  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWkoyDp44rRwjmQdPxW8, path: /v1/messages, type: authentication_error)",
-  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWkoyZPkowd7TQHvn23U, path: /v1/messages, type: authentication_error)"
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWmAi45VJrAksaRxC6Wr, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWmFGzqCfpjnH1CazQWa, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWmFJuvM82agtk7vDdDU, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWmFKFWtGdEtFEuA3ifM, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWmFKbbtTdeBCwFe1k3D, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWmKr5XX6Ah1KowTAuo2, path: /v1/messages, type: authentication_error)",
+  "요약 5묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CiWmKrQsBBdV7qywAxatb, path: /v1/messages, type: authentication_error)"
  ],
  "top": [
   {
@@ -241,13 +250,14 @@
    ]
   },
   {
-   "key": "2026-12-30-g102",
+   "key": "2026-12-30-g25",
    "region": "global",
    "field": "교육정책",
-   "title": "Special educational needs",
+   "title": "Five education policy bat",
    "summary": [
-    "Special educational needs reform rollout 'patchy', minister says",
-    "Special educational needs overhaul in England is postcode lottery, minister says"
+    "2026: The year of change in Wales",
+    "Five education policy battles to watch in 2027",
+    "Ghana's Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026"
    ],
    "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
    "perspective": null,
@@ -262,43 +272,41 @@
    },
    "streak_days": 1,
    "source_count": 4,
-   "leans": [
-    "중도"
-   ],
+   "leans": [],
    "official": false,
-   "title_only": false,
+   "title_only": true,
    "sources": [
     {
-     "source": "BBC News",
-     "lean": "중도",
-     "type": "언론",
-     "country": "영국",
-     "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
-     "title": "Special educational needs reform rollout 'patchy', minister says"
-    },
-    {
-     "source": "Yahoo",
+     "source": "Bevan Foundation",
      "lean": "미분류",
      "type": "언론",
      "country": "미국",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFJINDlQZWpZNkpUN0YtVkFBQ1RfU1RIX1FnQ3Byc3ZRaVhtOUg2WWJDRlM0WHBSeFh4ekxxTU1TOThiQ1B5dHRoVHFDc0R6Xy1QSE5VeXNzSmtVSzhjYXl1QmxvYWRUZFdmQUw5M1dkUGp6Y3pxZ2RqVTYyWE5TcTZVZG0tR0wydGdhRmdIOUY5WU9idk9QXzFB?oc=5",
-     "title": "Special educational needs reform rollout 'patchy', minister says"
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZTkxhRTdZSnB4NFlnVkJDdEpsWEYyNnBzUzFxVUEtMkhjOXZrazloQnJjekQxdnpGNHhWS3VtRndwbGNET0NkclNFVW1mMFJJcGNBaGJmYWFubmF3eEt0VEk0ZnNsX0lfbEtnMTg5Ulk0VVY2QkJaRndOVQ?oc=5",
+     "title": "2026: The year of change in Wales"
     },
     {
-     "source": "BBC",
-     "lean": "중도",
-     "type": "언론",
-     "country": "영국",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6TFd3TEpqVDZfa0pSZ1p0UDVlbzdjZWVzV01vVnlUTE5ndGJoNEhYZEhWOG1FYmpmcER2dEhCR3BwanROM190VjRLS2tYWUdPRTdocnFpak8wRFgyUEE?oc=5",
-     "title": "Special educational needs reform rollout 'patchy', minister says"
-    },
-    {
-     "source": "inkl",
+     "source": "The Hill",
      "lean": "미분류",
      "type": "언론",
      "country": "영국",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWRWcjJrRFlacmpJV19jLTc4OWI0aVlySWdOQ3laTWxnWG4zUlpzM3FwaTlMVV9uNjJ4MFpnZEx2aGoxNklRQWtjS3pEdEYwbWxxNDJ6Y0JfMy1aZ2p3cy1WcmhqYzBncFlLV0d3Q2J0Qm9ZbjNYY2NOTWdHV20tdUZjNEpyREJhTzNMMWVGcWw1T2N0WjZSVFRFUl9CcEtzYnBNSEFDSjg?oc=5",
-     "title": "Special educational needs overhaul in England is postcode lottery, minister says"
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVTNKc3dSWjcyalY4RDlZdG1BZWZvQlJMSzFhVGxZckQtTS05MWpZX3Y0MDA2ZEJKLWtUMmQ3VmRlTHl0UzN4SmpwX1hFa0ExSGI4S0RqSXNCRFNTM3ZSc19WVm1YcW56Rm9lRktYWnljcm9sLTlhVU0wb25RSnpYZmg2S1kwYkRoTVE?oc=5",
+     "title": "5 education policy battles to watch in 2027"
+    },
+    {
+     "source": "MyJoyOnline",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONzM3cHJYT09leVRac1p5c1Z3VGVGd0gzQmtjUWw1UWJIeWVDTFFtOVFOak5qMlZDdF9sY3dSWGtWb25HVjJ6c21MUFFwUzNRVlBGZ29KQmFsWVp4QlpfdGxwVEl0eTV4dEVncVlGOGlzQVV2VDh0MlJwRG5EcjRtTjFKNnhNUXlqWGt0VElVWUZyV25KTHBhcDU1T3BMTlBEZko3Q1MxUmJmZ1JyQktsanpjdTJCa0NmYXZjWmVPSXdfclNGR2hfVWIyQ2U?oc=5",
+     "title": "Ghana's Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026"
+    },
+    {
+     "source": "FOX8 WGHP",
+     "lean": "미분류",
+     "type": "언론",
+     "country": "미국",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ybGdEY3RGdDhRcmMxUzZGc3BKRk5LajgyUXJzOTRrOXhVcTYzRXdENXJ4b01UNWtqNGdmQUNxZWs1a2hCeUV1NVk5V2RTb3RxczZiQ2JVUkNmOWxOUHd1Ymk0Sl8wVWhiNHFGZkpsdzBOMWkyNExlaGY0RQ?oc=5",
+     "title": "Five education policy battles to watch in 2027"
     }
    ]
   }
@@ -320,9 +328,9 @@
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
      "tags": [],
-     "score": 65.2,
+     "score": 67.9,
      "score_parts": {
-      "확산도": 39.9,
+      "확산도": 42.6,
       "논조 폭": 0.0,
       "지속성": 0,
       "공식성": 0,
@@ -330,7 +338,7 @@
       "주요 기관": 12
      },
      "streak_days": 1,
-     "source_count": 6,
+     "source_count": 7,
      "leans": [],
      "official": false,
      "title_only": true,
@@ -360,6 +368,14 @@
        "title": "경기도교육청, 특성화고 인력양성사업 성과공유회 개최"
       },
       {
+       "source": "미디어와이",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50RWhNUVB3NHJ1V2lwLS1vczlubkIwVUJJRmpVM0dDa2NsTHZXVDh3cVUzU2dpaFFLSk9ZQkQ3SzVCX1VnVVRqbnQzaWNUdE5jUmQzNFcxVHBYa2R6bklKYVEyTzhweXljLVI00gFuQVVfeXFMTjZSa1hzdlpEWlR4UkhWSmVmV2ZBcWhHVFNWUVRuN0hvVklNUFpVZWlSMldId0ZORHRocXBYUFduV3A5bVQza212TE1qTnZqVVlOSnBrNTB1WGl1cTE0ZFVBc2lJZUF0UUo2WlYxalE?oc=5",
+       "title": "경기교육, 특성화고·중소기업 연계 맞춤형 인재 양성 강화"
+      },
+      {
        "source": "국제뉴스",
        "lean": "미분류",
        "type": "언론",
@@ -386,14 +402,12 @@
      ]
     },
     {
-     "key": "2026-12-30-g13",
+     "key": "2026-12-30-g141",
      "region": "global",
      "field": "교육정책",
-     "title": "OECD Internships 2026–202",
+     "title": "Special educational needs",
      "summary": [
-      "2026: The year of change in Wales",
-      "OECD Internships 2026–2027: Applications Open for International Student Opportunities with €1,000 Monthly Contribution",
-      "Organisation for Economic Co-operation and Development (OECD) Internships 2027"
+      "Special educational needs reform rollout 'patchy', minister says"
      ],
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
@@ -408,91 +422,40 @@
      },
      "streak_days": 1,
      "source_count": 3,
-     "leans": [],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "Bevan Foundation",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZTkxhRTdZSnB4NFlnVkJDdEpsWEYyNnBzUzFxVUEtMkhjOXZrazloQnJjekQxdnpGNHhWS3VtRndwbGNET0NkclNFVW1mMFJJcGNBaGJmYWFubmF3eEt0VEk0ZnNsX0lfbEtnMTg5Ulk0VVY2QkJaRndOVQ?oc=5",
-       "title": "2026: The year of change in Wales"
-      },
-      {
-       "source": "Opportunity Desk",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsM1ZFTHVaMmlFdWgybUNreXFwR2hrZlNWa2tWOTc5cHY3bnIzTVpOUU85aHRXU01UWUtmclhRaGhXSGdfaFBSZW11MnRRTHVCZklLV0hZZk84a2JjSFVvV1czWFZ2ZFN6R2o3eE5B?oc=5",
-       "title": "Organisation for Economic Co-operation and Development (OECD) Internships 2027"
-      },
-      {
-       "source": "Global South Opportunities",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qbE9UN0dReUw2VmhQa1VkLWxmQ3dJQkFEM1IwWWd2NU9LYklvZHg3UWF6UXFYNFo3LVhMMkgtaE1IaGdKTGRhZlFqZmhkZVJDcU5IcGZtZlY0ZVI5RjFuODVNSFVkMDV4VmFfQg?oc=5",
-       "title": "OECD Internships 2026–2027: Applications Open for International Student Opportunities with €1,000 Monthly Contribution"
-      }
-     ]
-    },
-    {
-     "key": "2026-12-30-g25",
-     "region": "global",
-     "field": "교육정책",
-     "title": "Five education policy bat",
-     "summary": [
-      "Five education policy battles to watch in 2027",
-      "Ghana's Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026",
-      "5 education policy battles to watch in 2027"
+     "leans": [
+      "중도"
      ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 41.7,
-     "score_parts": {
-      "확산도": 28.4,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 3,
-     "leans": [],
      "official": false,
-     "title_only": true,
+     "title_only": false,
      "sources": [
       {
-       "source": "The Hill",
-       "lean": "미분류",
+       "source": "BBC News",
+       "lean": "중도",
        "type": "언론",
        "country": "영국",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVTNKc3dSWjcyalY4RDlZdG1BZWZvQlJMSzFhVGxZckQtTS05MWpZX3Y0MDA2ZEJKLWtUMmQ3VmRlTHl0UzN4SmpwX1hFa0ExSGI4S0RqSXNCRFNTM3ZSc19WVm1YcW56Rm9lRktYWnljcm9sLTlhVU0wb25RSnpYZmg2S1kwYkRoTVE?oc=5",
-       "title": "5 education policy battles to watch in 2027"
+       "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+       "title": "Special educational needs reform rollout 'patchy', minister says"
       },
       {
-       "source": "MyJoyOnline",
+       "source": "Yahoo",
        "lean": "미분류",
        "type": "언론",
        "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONzM3cHJYT09leVRac1p5c1Z3VGVGd0gzQmtjUWw1UWJIeWVDTFFtOVFOak5qMlZDdF9sY3dSWGtWb25HVjJ6c21MUFFwUzNRVlBGZ29KQmFsWVp4QlpfdGxwVEl0eTV4dEVncVlGOGlzQVV2VDh0MlJwRG5EcjRtTjFKNnhNUXlqWGt0VElVWUZyV25KTHBhcDU1T3BMTlBEZko3Q1MxUmJmZ1JyQktsanpjdTJCa0NmYXZjWmVPSXdfclNGR2hfVWIyQ2U?oc=5",
-       "title": "Ghana's Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026"
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOFJINDlQZWpZNkpUN0YtVkFBQ1RfU1RIX1FnQ3Byc3ZRaVhtOUg2WWJDRlM0WHBSeFh4ekxxTU1TOThiQ1B5dHRoVHFDc0R6Xy1QSE5VeXNzSmtVSzhjYXl1QmxvYWRUZFdmQUw5M1dkUGp6Y3pxZ2RqVTYyWE5TcTZVZG0tR0wydGdhRmdIOUY5WU9idk9QXzFB?oc=5",
+       "title": "Special educational needs reform rollout 'patchy', minister says"
       },
       {
-       "source": "FOX8 WGHP",
-       "lean": "미분류",
+       "source": "BBC",
+       "lean": "중도",
        "type": "언론",
-       "country": "미국",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ybGdEY3RGdDhRcmMxUzZGc3BKRk5LajgyUXJzOTRrOXhVcTYzRXdENXJ4b01UNWtqNGdmQUNxZWs1a2hCeUV1NVk5V2RTb3RxczZiQ2JVUkNmOWxOUHd1Ymk0Sl8wVWhiNHFGZkpsdzBOMWkyNExlaGY0RQ?oc=5",
-       "title": "Five education policy battles to watch in 2027"
+       "country": "영국",
+       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6TFd3TEpqVDZfa0pSZ1p0UDVlbzdjZWVzV01vVnlUTE5ndGJoNEhYZEhWOG1FYmpmcER2dEhCR3BwanROM190VjRLS2tYWUdPRTdocnFpak8wRFgyUEE?oc=5",
+       "title": "Special educational needs reform rollout 'patchy', minister says"
       }
      ]
     },
     {
-     "key": "2026-12-30-g06",
+     "key": "2026-12-30-g08",
      "region": "global",
      "field": "교육정책",
      "title": "Surging healthcare costs ",
@@ -534,6 +497,50 @@
        "title": "Surging healthcare costs force schools to hike teachers' premiums and cut positions"
       }
      ]
+    },
+    {
+     "key": "2026-12-30-g18",
+     "region": "global",
+     "field": "교육정책",
+     "title": "Primary schools to introd",
+     "summary": [
+      "Primary schools to introduce ‘one teacher, one class’ system",
+      "Bengal govt issues notification on ‘One Class, One Teacher’ policy for primary schools from next academic ..."
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "The Hans India",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "영국",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZHJEMllkSElEQjB0UFlYOF9PZmJ1d3RiaXV5MlVFMzdpY0VqR1A1R0huWjhtYmlfTDRrMWgtRmhZdnVscGptUzFEd1FRUnU3eC13SVRob3g5T2dIR2lwNjBJeEVLZHV4eFBlY1phWmIxbDhya0poc3JDZmo3VXZZbV9BaDFRT3NObGNYbWdhSGROdFlUYVFySnNIYm1DQXR4ME4xUGM4Sy05M2ZaaFoxOTBGWVRYaEEwbjJIM2NVQi1Da3V3TW1kWkZacVJGbWZ2T1JhcEtvdXA3Wjk1RWVQcGZmQXhPTHfSAewBQVVfeXFMTWw3Q1RTQzBOZG9WbXVKaFFzLWg1WnhrdU1EdTVKYzdaS1lyR2MzWXhqc2RLWFNLYWhhNkRDV0NETFhDT005Mk1LTFRyV0hTRHFzdGNkU1M0cDZoSVVEYnRmRDlib2pLOVZMMzJhbkVubUgxeEZqTlJfRVhUaEhvWV85U3ByVm1Nak42aFZCOUJaemlPcXFDakxfX1ItMXNuVjRQR2R5TTlOUU9mcnNQdHlJRXhOSUp0WkJYaWZMZWxxWDU4dWtiUjk0TDQwNjZ6QU95SjNVbEc2NGZXcGVwV1lOeVcxaDRib1N2RXA?oc=5",
+       "title": "Bengal govt issues notification on ‘One Class, One Teacher’ policy for primary schools from next academic ..."
+      },
+      {
+       "source": "MillenniumPost",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "싱가포르·아시아",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGdUQTdqQW54Y0N3Ty1TY3hwVkNKUm1zX21EUVNrdjVNYkhxSUN2bkowNlpmRERucnZid1lBYjh2VzBKSHN3SHdtTkRwMU1FNVBVRjdna1RkZzhCdm1WWVpubGhieV90clNKNHN6UDJaOFNHTnVSRzFWdXNrZ0g5bm9OMnRzYy1uUDV5QjJDVjA3dXJrUGpmbVdjQmliQm1CbHRr0gGoAUFVX3lxTE5PUW1SMHBQdkdETF9tMklaVmQ3WUdOaFlwV1MzYTRyVzU0MmtYUE4zd2R5VU9KN0hkb25jQS1kdkdfenN0WmVxWUp3MGJTWFMxR3dkUmRGWVZoaUZGNWp0d1N6aGYzazk0U1BDeUNISHFxRUptOFBZUjhJVUVmLUV3MnFXdlZNQWQxeVJRQmd0eUJKM1ZqdnJQMnJxTlpwVjU5YldHVXQwOA?oc=5",
+       "title": "Primary schools to introduce ‘one teacher, one class’ system"
+      }
+     ]
     }
    ]
   },
@@ -541,7 +548,7 @@
    "field": "학생인권·생활지도",
    "issues": [
     {
-     "key": "2026-12-30-d109",
+     "key": "2026-12-30-d107",
      "region": "domestic",
      "field": "학생인권·생활지도",
      "title": "주먹 대신 ‘협력’…‘참교육’ 교권보호국, 현",
@@ -578,7 +585,7 @@
      ]
     },
     {
-     "key": "2026-12-30-d134",
+     "key": "2026-12-30-d132",
      "region": "domestic",
      "field": "학생인권·생활지도",
      "title": "제주도, 방학 중 평일 아동 '온종일 돌봄' ",
@@ -618,7 +625,7 @@
    "field": "AI·에듀테크",
    "issues": [
     {
-     "key": "2026-12-30-d06",
+     "key": "2026-12-30-d07",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "[강대웅의 정문일침(頂門一鍼)] 안민석의 '응",
@@ -630,9 +637,9 @@
      "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
      "perspective": null,
      "tags": [],
-     "score": 65.2,
+     "score": 67.9,
      "score_parts": {
-      "확산도": 39.9,
+      "확산도": 42.6,
       "논조 폭": 0.0,
       "지속성": 0,
       "공식성": 0,
@@ -640,7 +647,7 @@
       "주요 기관": 12
      },
      "streak_days": 1,
-     "source_count": 6,
+     "source_count": 7,
      "leans": [
       "진보"
      ],
@@ -680,6 +687,14 @@
        "title": "안민석 경기도교육감 “2027년 대한민국 교육의 새판 열겠다”"
       },
       {
+       "source": "재경일보",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5MUUQ3aDV1czJ4R3V5Mk1JT3NLVC1jOXFDbTFxSlJMWTBiZ0ZvVFhWdXlRVEZKV2x1Q3duWFVDNkZlbDB5X2RVSDNCRQ?oc=5",
+       "title": "경기교육, AI·교권 회복 두 축으로 2027년 새판 짠다"
+      },
+      {
        "source": "한스경제",
        "lean": "미분류",
        "type": "언론",
@@ -698,7 +713,7 @@
      ]
     },
     {
-     "key": "2026-12-30-d89",
+     "key": "2026-12-30-d88",
      "region": "domestic",
      "field": "AI·에듀테크",
      "title": "강은희 대구교육감, “\\'한국형 바칼로레아\\'",
@@ -1217,7 +1232,7 @@
    "field": "사회·복지",
    "issues": [
     {
-     "key": "2026-12-30-d93",
+     "key": "2026-12-30-d92",
      "region": "domestic",
      "field": "사회·복지",
      "title": "해남군-서울특별시농수산식품공사, 저출생 위기 ",
@@ -1268,7 +1283,7 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d06",
+   "key": "2026-12-30-d07",
    "label": "[강대웅의 정문일침(頂門一鍼)] 안민석의 '응",
    "region": "domestic",
    "streak_days": 1
@@ -1310,7 +1325,7 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d89",
+   "key": "2026-12-30-d88",
    "label": "강은희 대구교육감, “\\'한국형 바칼로레아\\'",
    "region": "domestic",
    "streak_days": 1
@@ -1376,13 +1391,13 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-g102",
-   "label": "Special educational needs",
+   "key": "2026-12-30-g25",
+   "label": "Five education policy bat",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d07",
+   "key": "2026-12-30-d08",
    "label": "포스코, ‘함께 자라는 교실’ 사례집 발간…특",
    "region": "domestic",
    "streak_days": 1
@@ -1424,14 +1439,8 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-g13",
-   "label": "OECD Internships 2026–202",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-30-g25",
-   "label": "Five education policy bat",
+   "key": "2026-12-30-g141",
+   "label": "Special educational needs",
    "region": "global",
    "streak_days": 1
   },
@@ -1479,109 +1488,97 @@
   },
   {
    "key": "2026-12-30-d87",
-   "label": "경기도교육청, 학교급식 로봇보다 사람먼저",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-30-d88",
    "label": "교육부 '서·논술형 평가 담당' 조직 만든다.",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d90",
+   "key": "2026-12-30-d89",
    "label": "교육부, 학교 민원 전담과 신설…학폭 대응·심",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d94",
-   "label": "안민석 경기교육감 “객관식 평가 시대 끝내야…",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-30-d95",
+   "key": "2026-12-30-d93",
    "label": "경기도교육청-경기도사회서비스원, 교육과 돌봄의",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d98",
+   "key": "2026-12-30-d96",
    "label": "건양대 AI·정보보호영재교육원장, 교육부장관 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d99",
+   "key": "2026-12-30-d97",
    "label": "학교 AI 활용 어디까지? 교육부, 학생·교사",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d103",
+   "key": "2026-12-30-d101",
    "label": "학교폭력·정서위기 대응, 한 부서로 통합…교육",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d104",
+   "key": "2026-12-30-d102",
    "label": "학교 민원·학폭 챙기는 교육부 조직 새로 생긴",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d107",
+   "key": "2026-12-30-d105",
    "label": "교육부, 고교학점제지원과 없애고 수업평가혁신과",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d127",
+   "key": "2026-12-30-d124",
    "label": "교육부, 국제교육협력 확대…교육협력 양해각서 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d138",
+   "key": "2026-12-30-d136",
    "label": "교육부, 올해 해외 교육협력 MOU 13건…지",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d141",
+   "key": "2026-12-30-d139",
    "label": "청와대ㆍ교육부 “대학 총장들에 학생총회 저지 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d146",
+   "key": "2026-12-30-d144",
    "label": "배경훈 장관, 카자흐스탄 과학고등교육부 장관 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d147",
+   "key": "2026-12-30-d145",
    "label": "교총, 교육부 교육공동체협력과 신설에 “교권 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d148",
+   "key": "2026-12-30-d146",
    "label": "세계시민교육 앞장선 인천산곡초 교사 등 26명",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d150",
+   "key": "2026-12-30-d148",
    "label": "경기교육 행정권한 지역으로 이동하나…교육지원청",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d15",
-   "label": "대구군위교육지원청, 특수교육대상학생 ‘온(溫)",
+   "key": "2026-12-30-d153",
+   "label": "교육부 조직개편 인력 충원으로 이어져야",
    "region": "domestic",
    "streak_days": 1
   },
@@ -1634,13 +1631,13 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d110",
+   "key": "2026-12-30-d108",
    "label": "군포의왕교육지원청, '특수교육 학부모 타운홀 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-g06",
+   "key": "2026-12-30-g08",
    "label": "Surging healthcare costs ",
    "region": "global",
    "streak_days": 1
@@ -1658,37 +1655,31 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-g65",
+   "key": "2026-12-30-g69",
    "label": "VIDEO | From a new school",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-g66",
+   "key": "2026-12-30-g70",
    "label": "MINNEAPOLIMEDIA NEWS | Un",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-g75",
+   "key": "2026-12-30-g78",
    "label": "Tripura taps Google and I",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-g79",
+   "key": "2026-12-30-g83",
    "label": "Inverclyde charity gives ",
    "region": "global",
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-g105",
-   "label": "Kansas spends billions on",
-   "region": "global",
-   "streak_days": 1
-  },
-  {
-   "key": "2026-12-30-g134",
+   "key": "2026-12-30-g133",
    "label": "School choice advocate Ru",
    "region": "global",
    "streak_days": 1
@@ -1712,14 +1703,14 @@
    "streak_days": 1
   },
   {
-   "key": "2026-12-30-d08",
-   "label": "4년만에 직장인 소득세 낮추기로… 연봉 850",
+   "key": "2026-12-30-d06",
+   "label": "SNS학교폭력, 명확한 증거가 남아 더 높은 ",
    "region": "domestic",
    "streak_days": 1
   },
   {
    "key": "2026-12-30-d09",
-   "label": "학교폭력 변호사 선임, 꼭 필요할까? 학폭위 ",
+   "label": "4년만에 직장인 소득세 낮추기로… 연봉 850",
    "region": "domestic",
    "streak_days": 1
   },
@@ -1732,6 +1723,30 @@
   {
    "key": "2026-12-30-d12",
    "label": "[교육타파] 멈췄던 교원평가, 내년 '역량개발",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-30-d13",
+   "label": "하남 단샘초등학교, 대만 예류초와 컬쳐박스로 ",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-30-d15",
+   "label": "대구군위교육지원청, 특수교육대상학생 ‘온(溫)",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-30-d17",
+   "label": "“가해 학생 고소하겠다” 말했다가 학폭 가해자",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
+   "key": "2026-12-30-d18",
+   "label": "시민정보화교육, 내년부터 AI·디지털 교육 전",
    "region": "domestic",
    "streak_days": 1
   }
