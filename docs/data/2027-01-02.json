@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-02T06:39+09:00",
+ "generated_at": "2027-01-02T06:47+09:00",
  "replayed_at": null,
  "mode": "partial",
  "site": {
@@ -11,7 +11,7 @@
  "stats": {
   "articles": 420,
   "sources": 255,
-  "issues": 356,
+  "issues": 355,
   "domestic": 260,
   "global": 160,
   "by_lean": {
@@ -28,7 +28,7 @@
    "연구·국제기구": 1
   },
   "by_country": {
-   "한국": 39,
+   "한국": 38,
    "미국": 16,
    "영국": 1
   }
@@ -44,12 +44,12 @@
   }
  ],
  "llm_errors": [
-  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicRTLgrh1Q3cVUDgDNRy, path: /v1/messages, type: authentication_error)",
-  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicRXuyxYPxBJshZ4ehmN, path: /v1/messages, type: authentication_error)",
-  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicRY4oH8Jw9SvQx4GJco, path: /v1/messages, type: authentication_error)",
-  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicRY53R4aKC5jjJWwYzT, path: /v1/messages, type: authentication_error)",
-  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicRY5HJZCp33dbtLJZ9A, path: /v1/messages, type: authentication_error)",
-  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicRY5Wh9XcfjcgwwUxtv, path: /v1/messages, type: authentication_error)"
+  "사안 묶기(domestic) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicS7Q9nR7TUV2XLaPegf, path: /v1/messages, type: authentication_error)",
+  "사안 묶기(global) 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicSByCjsNduGFUXtyTRa, path: /v1/messages, type: authentication_error)",
+  "요약 1묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicSC5AuLXU9g3iivLQ2V, path: /v1/messages, type: authentication_error)",
+  "요약 2묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicSC5aDFr3xSmdzfnymf, path: /v1/messages, type: authentication_error)",
+  "요약 3묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicSC5xHgqALze2rzxmSZ, path: /v1/messages, type: authentication_error)",
+  "요약 4묶음 실패: AuthenticationError: 401 invalid x-api-key (request_id: req_011CicSC6Mqm848QSv11P94P, path: /v1/messages, type: authentication_error)"
  ],
  "top": [
   {
@@ -465,7 +465,7 @@
      ]
     },
     {
-     "key": "2027-01-02-g77",
+     "key": "2027-01-02-g78",
      "region": "global",
      "field": "교육정책",
      "title": "United States Leaves UNES",
@@ -624,61 +624,6 @@
      ]
     },
     {
-     "key": "2027-01-02-d82",
-     "region": "domestic",
-     "field": "AI·에듀테크",
-     "title": "[신년사] 이병도 충남교육감 \"사람의 온기로 ",
-     "summary": [
-      "[신년사] 이병도 충남교육감 \"사람의 온기로 모두가 성장하는 충남교육 열겠다\" | 프린트 | CC 뉴데일리",
-      "[신년사] 이병도 충남교육감 \"미래교육 혁신, 출발점은 아이들\"",
-      "이병도 충남교육감 \"모두의 성장을 꽃피우는 충남교육 열 것\"[신년사]"
-     ],
-     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
-     "perspective": null,
-     "tags": [],
-     "score": 41.7,
-     "score_parts": {
-      "확산도": 28.4,
-      "논조 폭": 0.0,
-      "지속성": 0,
-      "공식성": 0,
-      "현장 관련성": 13.3
-     },
-     "streak_days": 1,
-     "source_count": 3,
-     "leans": [
-      "중도"
-     ],
-     "official": false,
-     "title_only": true,
-     "sources": [
-      {
-       "source": "뉴데일리 충청세종",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MenR4cnozcDRrLVc3bXVlTFY5UUFTVTNjMjJTTVdfaVRCM1Naa0V5ZE9QWWVDNUw0Wmc3ZDVSYmFPZkk1QmM1VGZhSTZKbU9KYmdzVm9RSzJLRzJvU0o5eFRWWUxCSDFuTm1ySVVoX1IyVFk?oc=5",
-       "title": "[신년사] 이병도 충남교육감 \"사람의 온기로 모두가 성장하는 충남교육 열겠다\" | 프린트 | CC 뉴데일리"
-      },
-      {
-       "source": "뉴시스",
-       "lean": "중도",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OVVFRM3Z6aHFldXdWQks3Snd5VVowcWVQeXFWTFo3R0NEZHZJaGxsMWplelZ4VXg5a29GckhLLU1sMVpHbHdxOG8zU2hxZTNxNk1uMUQwalJuODlXQy01dNIBeEFVX3lxTFBsSkRWQmRVeER2bURBTVBpZ25Yd2lnMnZRaXJNajRHbktnb3VOanNHZkNBOC1SR3Q3TFB2azV2TkRocVhfOXNmWG9lMVBkWnhhLVBEa2ZJMWw5dWhlQ1BlOG9IdDhYMDJhVjB5Q21FXzN1TXBDdk5tQg?oc=5",
-       "title": "이병도 충남교육감 \"모두의 성장을 꽃피우는 충남교육 열 것\"[신년사]"
-      },
-      {
-       "source": "뉴스핌",
-       "lean": "미분류",
-       "type": "언론",
-       "country": "한국",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMQTBFSnpnQ0szQWlGMnl0dXpTOGxpbUhNX1hGUnVQYXV2bVlnQUVMSkxHOG8tQldHYm9jUXZDZHlMaU94MVI5UEo5RU83SWI1R0pncmoxNDlxejZl?oc=5",
-       "title": "[신년사] 이병도 충남교육감 \"미래교육 혁신, 출발점은 아이들\""
-      }
-     ]
-    },
-    {
      "key": "2027-01-02-d55",
      "region": "domestic",
      "field": "AI·에듀테크",
@@ -755,6 +700,50 @@
        "country": "한국",
        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oRDM4N2VJQmZLeEFNZXh2YjB6aElGcE9GR29HN1ZQLWlGRW1CNjdqRnl0c0Nza01rOE9tQ1hxa3FiNHJVdXVhNnplODZlVXZoZFZSY2dhaU91SE0?oc=5",
        "title": "모두가 빛나는 강원교육, 교실의 변화와 아이들의 성장으로 답하겠습니다!"
+      }
+     ]
+    },
+    {
+     "key": "2027-01-02-d07",
+     "region": "domestic",
+     "field": "AI·에듀테크",
+     "title": "고신대 AI교육혁신원, ACE 전담교수 역량 ",
+     "summary": [
+      "고신대 AI교육혁신원, ACE 전담교수 역량 강화 워크숍 개최",
+      "고신대 AI교육혁신원, '2026 ACE 전담교수제 역량 강화 워크숍'"
+     ],
+     "implication": "요약 생성 실패 — 원문 링크에서 내용을 확인하세요.",
+     "perspective": null,
+     "tags": [],
+     "score": 35.8,
+     "score_parts": {
+      "확산도": 22.5,
+      "논조 폭": 0.0,
+      "지속성": 0,
+      "공식성": 0,
+      "현장 관련성": 13.3
+     },
+     "streak_days": 1,
+     "source_count": 2,
+     "leans": [],
+     "official": false,
+     "title_only": true,
+     "sources": [
+      {
+       "source": "파이낸셜뉴스",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GM0tYZXVHNDl1MWNZcVJYS3dsNU5FNFZSNk9LTzhLclFPUWVPdXk1Z3ZyNnpHOVlsVGFQOF9yYXZFRWVBajlKZ21udXB6NExfSG00bDd6VFI2UQ?oc=5",
+       "title": "고신대 AI교육혁신원, '2026 ACE 전담교수제 역량 강화 워크숍'"
+      },
+      {
+       "source": "고신뉴스 KNC",
+       "lean": "미분류",
+       "type": "언론",
+       "country": "한국",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtTEMyYnl0cERETFlQUm0tVUE1VVVCeTFualo3LXpZdEViclo0T1ZnY2p0VnhLTHA1YUtkdU9XX2E1TmhWM29HQ3VQcDNralN3WGR1ZjBhYUtPaE1XRXZkWmlTUXQ1YW9zeE8w?oc=5",
+       "title": "고신대 AI교육혁신원, ACE 전담교수 역량 강화 워크숍 개최"
       }
      ]
     }
@@ -1106,12 +1095,6 @@
    "streak_days": 1
   },
   {
-   "key": "2027-01-02-d82",
-   "label": "[신년사] 이병도 충남교육감 \"사람의 온기로 ",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
    "key": "2027-01-02-g42",
    "label": "These education policies ",
    "region": "global",
@@ -1124,9 +1107,15 @@
    "streak_days": 1
   },
   {
-   "key": "2027-01-02-g77",
+   "key": "2027-01-02-g78",
    "label": "United States Leaves UNES",
    "region": "global",
+   "streak_days": 1
+  },
+  {
+   "key": "2027-01-02-d124",
+   "label": "김장훈 “기름 닦으러 제주 갑시다! 점심 20",
+   "region": "domestic",
    "streak_days": 1
   },
   {
@@ -1250,6 +1239,12 @@
    "streak_days": 1
   },
   {
+   "key": "2027-01-02-d84",
+   "label": "[신년사] 이병도 충남교육감 \"미래교육 혁신,",
+   "region": "domestic",
+   "streak_days": 1
+  },
+  {
    "key": "2027-01-02-d93",
    "label": "R]대구교육청, 2027년 ‘한국형 바칼로레아",
    "region": "domestic",
@@ -1316,7 +1311,7 @@
    "streak_days": 1
   },
   {
-   "key": "2027-01-02-g106",
+   "key": "2027-01-02-g105",
    "label": "Five Million AI Leaders: ",
    "region": "global",
    "streak_days": 1
@@ -1534,12 +1529,6 @@
   {
    "key": "2027-01-02-d49",
    "label": "SNS에 올라온 생활통지표 해석 요청…교사 \"",
-   "region": "domestic",
-   "streak_days": 1
-  },
-  {
-   "key": "2027-01-02-d50",
-   "label": "경기지역 대졸 취업률, 전국 평균 밑돌아…11",
    "region": "domestic",
    "streak_days": 1
   }
